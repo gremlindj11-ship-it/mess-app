@@ -13,3 +13,5 @@ Written by GPT (Codex) on 7 Dec 2026; the statements' writer was GPT (through Co
 9. **Which teaching moves, and why?** Mechanism first and sequence in step 1 follow the impulse through slow conduction and reactivation of recovered tissue (13, 14). Tell apart in step 2 uses dependence on the cavotricuspid isthmus to distinguish typical from atypical circuits (6, 8). Illness script in step 4 connects symptoms and atrial ECG findings without relying on ventricular regularity (19–22).
 
 **Statements not used:** Row 15 gives a hypothesis about a functional line of block and the transition from atrial fibrillation. Row 16 lists additional remodelling-related findings beyond the ECG recognition needed here. Row 16 appears only in a question. All 23 rows were agreed.
+
+**Guess-first question (30 Dec, rules G1 to G5):** Atrial flutter goes round one circuit in the atria. So why can the pulse be irregular? Answered in step 4 (rows 44). The big idea no longer gives the answer away.

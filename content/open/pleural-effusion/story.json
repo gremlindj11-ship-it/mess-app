@@ -5,7 +5,7 @@
  "from": "open-access papers",
  "covers": "It covers malignant and tuberculous pleural effusions, reasons fluid tests can miss their causes, thoracoscopy, and some treatment considerations.",
  "not_covered": "The gaps list general effusion assessment and treatment outside the agreed statements.",
- "idea": "Malignant and tuberculous pleural effusions can cause breathlessness and chest pain. Pleural fluid tests can miss the cause when a tumour sheds few cells or the mycobacterial load is low.",
+ "idea": "Malignant and tuberculous pleural effusions can cause breathlessness and chest pain. In both, tests on the pleural fluid can miss the cause.",
  "idea_rows": [
   6,
   7,
@@ -291,17 +291,18 @@
   ]
  ],
  "predict": {
-  "q": "Why can pleural fluid cytology miss a malignant effusion?",
+  "q": "Tuberculosis is causing fluid around someone's lung, yet the fluid often grows no bacteria. Why?",
   "opts": [
-   "Few malignant cells may reach the fluid from a tumour below the pleural surface",
-   "The pleural layers cannot come together enough for pleurodesis"
+   "Tuberculosis cannot be grown in a laboratory",
+   "The bacteria never get into the space around the lung",
+   "The fluid comes from an immune reaction, so it holds few bacteria"
   ],
-  "a": 0,
-  "step": 2,
-  "why": "A tumour can involve tissue below the serosal layer, so only a few malignant cells reach the pleural fluid.",
+  "a": 2,
+  "step": 3,
+  "why": "An immune reaction draws fluid into the pleural space. The T cells that gather there explain both the low number of bacteria and the low yield of cultures.",
   "rows": [
-   14,
-   18
+   29,
+   30
   ]
  },
  "explain": {

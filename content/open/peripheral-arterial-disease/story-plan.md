@@ -13,3 +13,5 @@ Written by GPT (Codex) on 7 Dec 2026; the statements' writer was GPT (through Co
 9. **Which teaching moves, and why?** Cause first in step 1 links narrowed arteries and insufficient muscle oxygen to exertional pain (3, 4). Illness script and tell apart in step 2 distinguish symptom-free disease, exertional pain that eases with rest and the features grouped under limb-threatening disease (4–7, 10).
 
 **Statements not used:** None of the 17 agreed rows. Held row 19 was ineligible.
+
+**Guess-first question (30 Dec, rules G1 to G5):** Leg pain on walking turns out to come from narrowed leg arteries. What else does that warn you about? Answered in step 5 (rows 16, 17). The big idea no longer gives the answer away.

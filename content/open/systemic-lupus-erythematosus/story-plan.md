@@ -13,3 +13,5 @@ Written by GPT (Codex) on 7 Dec 2026; the statements' writer was Claude.
 9. **Which teaching moves, and why?** Cause first in step 1 connects lupus with the immune system attacking healthy body tissues (3). Illness script in step 2 groups symptoms, photosensitive skin features and symptom course (7–10). Tell apart in step 3 compares levels of severity by organs affected and extent of damage (11).
 
 **Statements not used:** None. All 20 agreed rows appear in the story.
+
+**Guess-first question (30 Dec, rules G1 to G5):** Someone with lupus feels well. Why is their urine still tested at check-ups? Answered in step 4 (rows 15, 22). The big idea no longer gives the answer away.

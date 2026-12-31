@@ -14,4 +14,7 @@ Written by GPT (Codex) on 7 Dec 2026; the statements' writer was GPT (through Co
 
 **Statements not used:** Row 19 adds an elective angiography estimate and coronary syndrome classification beyond the mechanism and presentation in the story. Row 23 adds cell-level and focal versus multivessel vasospasm detail. Row 25 adds longer-term mechanisms and prognostic uncertainty specific to vasospastic angina. Row 25 appears only in a card. Three held rows were ineligible.
 
+**Guess-first question (30 Dec, rules G1 to G5):** Angina usually comes on with activity. How can some people get it at night, while resting? Answered in step 2 (rows 21, 24). The big idea no longer gives the answer away.
 **Changed 30 Dec: headings that ask only what the open lines answer.** "Which medicines, and when not?" is now "Medicines for angina". The answers to the old questions wait behind the "UK practice not checked yet" tap.
+
+**Drafted 30 Dec, waiting for both reads.** The 999 closing line is worded for a student. Step 3 keeps the full NHS advice.

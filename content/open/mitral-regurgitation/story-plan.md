@@ -13,3 +13,5 @@ Written by GPT (Codex) on 7 Dec 2026; the statements' writer was GPT (through Co
 9. **Which teaching moves, and why?** Cause first in step 1 connects the backward flow to the meaning of the ejection fraction (2). Tell apart in step 2 separates leaflet disease from functional changes in the chambers (3, 4). Sequence in step 6 takes the reader from recognising a severe breathing problem to seeking immediate help and bringing their medicines (21).
 
 **Statements not used:** Row 10 gives additional atrial contraction and annular-motion mechanisms. Row 12 gives detailed regurgitant-jet Doppler findings. Row 13 adds the full intake examination and how some patients limit activity. Row 15 sets out the performance and components of three grading methods. Row 25 adds a registry-specific postsurgical prognosis finding. Rows 12 and 13 appear only in questions or cards. All 25 rows were agreed.
+
+**Guess-first question (30 Dec, rules G1 to G5):** In mitral regurgitation the ejection fraction can look normal while the heart muscle is weakening. Why? Answered in step 1 (rows 2). The big idea no longer gives the answer away.

@@ -13,3 +13,5 @@ Written by GPT (Codex) on 7 Dec 2026; the statements' writer was GPT (through Co
 9. **Which teaching moves, and why?** Cause first in step 1 follows entry through the mouth or skin to the heart (2, 5). Illness script in step 3 links variable onset and the range of symptoms to seeking help (10, 12, 14, 22). Tell apart in step 4 contrasts the roles of the two echocardiographic tests (15). Sequence in step 5 connects recognising possible stroke symptoms to calling 999 immediately and needing immediate treatment (23).
 
 **Statements not used:** None of the 19 agreed rows. The six held rows were ineligible.
+
+**Guess-first question (30 Dec, rules G1 to G5):** Someone with an infected heart valve suddenly has a drooping face and slurred speech. How could the valve be the cause? Answered in step 5 (rows 9, 23). The big idea no longer gives the answer away.

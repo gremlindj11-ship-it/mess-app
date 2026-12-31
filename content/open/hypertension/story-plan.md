@@ -12,3 +12,5 @@ Written by the statements' writer (Claude) on 24 Nov 2026, from the 95 open-sour
 8. **Not told by these sources.** Stages of hypertension, which drug to start first by age, ethnicity and diabetes and the steps after it, not combining an ACE inhibitor with an ARB, drug choice in diabetes and kidney disease, and blood tests after a drug change. They are the story's `gaps`, linked to where to read them. Rows 42 (patterns of raised blood pressure in young adults) and 55 (the NHS lifestyle list) are left out because their reworded versions have not been read by two checkers; the lifestyle step stands without 55.
 
 **Statements not used:** 7 (reworded on 24 Nov to carry its quote's cardiovascular-risk warning; it comes back once two checkers have read the new wording), 42, 55 (above), 59 (drug treatment below 160/100 at moderate to high risk, which overlaps the BIHS 2025 position in row 58 and would need explaining against it).
+
+**Guess-first question (30 Dec, rules G1 to G5):** A clinic blood pressure reading is raised and there is no hypertensive crisis. What should come next? Answered in step 1 (rows 10, 11). The big idea no longer gives the answer away.

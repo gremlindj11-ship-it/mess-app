@@ -13,3 +13,5 @@ Written by GPT (Codex) on 7 Dec 2026; the statements' writer was GPT (through Co
 9. **Which teaching moves, and why?** Cause first in step 1 starts with pericardial inflammation and its consequences (2, 5). Illness script in step 2 groups characteristic pain and associated symptoms (6, 8). Tell apart in step 3 separates first-line imaging from the role of cardiac MRI (11, 12). Sequence in step 4 shows why later treatment options depend on response or cause (13, 14).
 
 **Statements not used:** Row 15 (urgent advice), held until row 16 (999) clears the numbers check. The three held rows were ineligible.
+
+**Guess-first question (30 Dec, rules G1 to G5):** Fluid builds up in the sac around the heart. How can that put someone into shock? Answered in step 5 (row 36).

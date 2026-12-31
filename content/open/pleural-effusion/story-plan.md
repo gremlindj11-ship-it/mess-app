@@ -13,3 +13,5 @@ Written by GPT (Codex) on 7 Dec 2026; the statements' writer was Claude.
 9. **Which teaching moves, and why?** Mechanism first and sequence in step 2 connect the immune reaction in tuberculous pleural effusion with accumulation and impaired reabsorption of fluid (29). Tell apart in step 3 compares what CT, cytology and biopsy can establish (12, 13, 16, 22).
 
 **Statements not used:** Row 5 gives incidence and hospitalisation costs beyond symptom recognition and diagnostic reasoning. Row 44 gives the worldwide tuberculosis mortality context beyond tuberculous pleural effusion. The ten held and three unresolved rows were ineligible.
+
+**Guess-first question (30 Dec, rules G1 to G5):** Tuberculosis is causing fluid around someone's lung, yet the fluid often grows no bacteria. Why? Answered in step 4 (rows 29, 30). The big idea no longer gives the answer away.

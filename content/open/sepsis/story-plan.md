@@ -25,3 +25,5 @@ Rewritten by Claude on 24 Dec 2026 (first version 15 Dec). Claude wrote the stor
 **Changed 24 Dec, evening,** after a student-style read (an extra read, not a check): public-advice lines reworded or dropped, and points reordered.
 
 **Changed 30 Dec: headings that ask only what the open lines answer.** "Which fluid, and what if it is not enough?" is now "Supporting the blood pressure". The answers to the old questions wait behind the "UK practice not checked yet" tap.
+
+**Drafted 30 Dec, waiting for both reads.** Closing line 2 is now row 67 (NEWS2 or PEWS guide how fast antimicrobials start). The 999 line (63) stays in step 2. In step 3, row 67 comes before row 61, so "don't delay treatment in severe sepsis" is not read as delay being fine otherwise.

@@ -5,9 +5,10 @@
  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
  "covers": "It covers backward flow, primary and secondary mechanisms, changes over time, imaging and care.",
  "not_covered": "The gaps list examination, grading and treatment decisions outside the agreed statements.",
- "idea": "In isolated mitral regurgitation, left ventricular stroke volume includes forward flow into the aorta and backward flow through the mitral valve. Reduced afterload keeps ejection fraction normal or above normal until advanced disease, so ejection fraction can overestimate left ventricular contractility.",
+ "idea": "In mitral regurgitation, blood leaks backwards through the mitral valve. In the long-term primary form, the left ventricle gradually dilates to keep enough blood moving forwards.",
  "idea_rows": [
-  2
+  2,
+  11
  ],
  "steps": [
   {
@@ -205,15 +206,16 @@
   ]
  ],
  "predict": {
-  "q": "What makes up the total left ventricular stroke volume in isolated mitral regurgitation?",
+  "q": "In mitral regurgitation the ejection fraction can look normal while the heart muscle is weakening. Why?",
   "opts": [
-   "Forward aortic flow and mitral backflow",
-   "Forward aortic flow alone",
-   "Mitral backflow alone"
+   "Only the blood going forwards is counted",
+   "Blood leaking backwards is counted too, and is easier to push out",
+   "Echocardiography cannot see a leaking valve",
+   "Ejection fraction measures the valve, not the ventricle"
   ],
-  "a": 0,
+  "a": 1,
   "step": 0,
-  "why": "Some blood is ejected forwards into the aorta and some goes backwards through the mitral valve.",
+  "why": "Stroke volume includes the backward flow through the mitral valve, and reduced afterload keeps the ejection fraction normal or above normal until advanced disease. So it can overestimate how well the left ventricle contracts.",
   "rows": [
    2
   ]

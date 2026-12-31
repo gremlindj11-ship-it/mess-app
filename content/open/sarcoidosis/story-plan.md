@@ -13,3 +13,5 @@ Written by GPT (Codex) on 7 Dec 2026; the statements' writer was Claude.
 9. **Which teaching moves, and why?** Illness script in step 2 links symptoms to common sites and shows typical pulmonary symptoms alongside other organ findings (11–15). Tell apart in step 4 compares how symptoms begin and progress in acute and chronic disease (16, 17). Mechanism first in step 5 ties steroid effects on inflammation and scarring to symptom relief and organ protection (27).
 
 **Statements not used:** None. All 31 agreed rows appear in the story.
+
+**Guess-first question (30 Dec, rules G1 to G5):** Many people with sarcoidosis do not need treatment. Why not? Answered in step 5 (rows 24, 26). The big idea no longer gives the answer away.

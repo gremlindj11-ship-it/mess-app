@@ -72,11 +72,6 @@
     {
      "row": 49
     }
-   ],
-   "more": [
-    {
-     "row": 38
-    }
    ]
   },
   {
@@ -192,11 +187,16 @@
   {
    "h": "What can recur or complicate the illness",
    "section": "Complications",
-   "bridge": "Recurrent pericarditis is associated with substantial morbidity. Data on recurrence in autoimmune disease are limited.",
    "pts": [
     {
      "row": 18,
      "short": "Recurrence has substantial morbidity. Autoimmune data are limited. One centre’s recent letter reported 50% higher autoimmune than idiopathic recurrence."
+    },
+    {
+     "row": 36
+    },
+    {
+     "row": 38
     }
    ],
    "more": [
@@ -244,16 +244,18 @@
   ]
  ],
  "predict": {
-  "q": "Which position improves the chest pain of pericarditis?",
+  "q": "Fluid builds up in the sac around the heart. How can that put someone into shock?",
   "opts": [
-   "Leaning forward",
-   "Lying down on the left side"
+   "The heart loses blood into the lungs",
+   "The heart cannot fill properly between beats",
+   "The fluid blocks the coronary arteries",
+   "The heart beats too fast to be felt"
   ],
-  "a": 0,
-  "step": 1,
-  "why": "Pericarditis pain improves on leaning forward and is usually worse when lying down, especially on the left side.",
+  "a": 1,
+  "step": 4,
+  "why": "A pericardial effusion that causes obstructive shock does so by impairing diastolic filling, which reduces cardiac preload.",
   "rows": [
-   6
+   36
   ]
  },
  "explain": {
@@ -280,7 +282,7 @@
    "t": "Causes following myocardial injury or procedures, tuberculosis and pericarditis in kidney failure or pregnancy"
   },
   {
-   "t": "Recognition and emergency management of tamponade and the physiology of how an effusion impairs filling"
+   "t": "Recognition and emergency management of tamponade"
   },
   {
    "t": "Drug doses and duration, activity and return to exercise, and criteria for admission, drainage or surgery"
