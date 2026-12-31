@@ -1,0 +1,219 @@
+{
+  "topic": "Tiotropium",
+  "shape": "drug",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how tiotropium keeps airways open, its use in COPD, what it does and does not change, the heart cautions, and how it differs from relievers.",
+  "not_covered": "The gaps list doses, when to add a second long-acting drug, inhaler technique, and how it fits with inhaled steroids.",
+  "idea": "Tiotropium sits on the airway's receptors for a very long time. That makes it good for every day, and no good for sudden breathlessness.",
+  "idea_rows": [
+    5,
+    9,
+    22
+  ],
+  "predict": {
+    "q": "Someone with COPD is suddenly breathless and reaches for their tiotropium. What should they use instead?",
+    "opts": [
+      "Their salbutamol",
+      "A double puff of tiotropium",
+      "Nothing until the next dose is due"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "Tiotropium is a preventer, used every day. Salbutamol is a reliever, for quick relief when it is needed.",
+    "rows": [
+      9,
+      22
+    ]
+  },
+  "explain": {
+    "q": "Why isn't tiotropium used for sudden breathlessness?",
+    "check": [
+      "It is a preventer, used every day",
+      "No more than the recommended daily dose",
+      "Salbutamol is the reliever"
+    ],
+    "rows": [
+      9,
+      10,
+      22
+    ]
+  },
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It blocks muscarinic receptors in the airways, so acetylcholine can't narrow them."
+        },
+        {
+          "row": 4,
+          "short": "The same receptors sit on the mucus glands and make them secrete."
+        },
+        {
+          "row": 5,
+          "short": "It lets go of them very slowly, so it lasts."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Tiotropium is an inhaled long-acting muscarinic antagonist (LAMA)."
+        },
+        {
+          "row": 20,
+          "short": "Tiotropium leaves M1 and M3 receptors far more slowly than ipratropium does."
+        }
+      ]
+    },
+    {
+      "h": "When do you use it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 6,
+          "short": "As a daily inhaler to relieve the symptoms of COPD."
+        },
+        {
+          "row": 11,
+          "short": "In a large trial, it improved lung function and quality of life, with fewer exacerbations and admissions."
+        },
+        {
+          "row": 12,
+          "short": "But it did not significantly slow the loss of lung function, or reduce deaths."
+        },
+        {
+          "row": 7,
+          "short": "In asthma that is poorly controlled, it is an option too."
+        },
+        {
+          "row": 8,
+          "short": "There it is added to an inhaled steroid, not used instead of one."
+        }
+      ],
+      "more": [
+        {
+          "row": 23,
+          "short": "Salmeterol is a LABA; tiotropium was more effective in preventing COPD exacerbations."
+        }
+      ]
+    },
+    {
+      "h": "What is it not?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 9,
+          "short": "A reliever. It is a preventer, to be used every day."
+        },
+        {
+          "row": 22,
+          "short": "Salbutamol is the reliever."
+        },
+        {
+          "row": 24,
+          "short": "An asthma attack that gets worse at any time, or is no better after the most reliever they can take: call 999."
+        },
+        {
+          "row": 10,
+          "short": "They should not take more than the recommended daily dose."
+        },
+        {
+          "row": 21,
+          "short": "Ipratropium looks similar but is short-acting, so it can be repeated in an asthma attack."
+        }
+      ]
+    },
+    {
+      "h": "What goes wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 13,
+          "short": "A dry mouth, cough, hoarse voice and blurred vision."
+        },
+        {
+          "row": 14,
+          "short": "It can bring on or worsen urinary retention, especially with a big prostate."
+        },
+        {
+          "row": 15,
+          "short": "Glaucoma is a recognised problem too."
+        },
+        {
+          "row": 19,
+          "short": "Little of it is absorbed from the lungs, so effects elsewhere are mild."
+        }
+      ]
+    },
+    {
+      "h": "Who needs extra care?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Think about the heart risk after a recent heart attack, with an unstable arrhythmia, or after a recent admission for heart failure."
+        },
+        {
+          "row": 17,
+          "short": "Tell them to report any worsening of heart symptoms."
+        },
+        {
+          "row": 18,
+          "short": "If their heart risk is high, review it regularly."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "MHRA: Tiotropium delivered via Respimat compared with Handihaler",
+          "url": "https://www.gov.uk/drug-safety-update/tiotropium-delivered-via-respimat-compared-with-handihaler-no-significant-difference-in-mortality-in-tiospir-trial"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Every day, not for sudden breathlessness.",
+    "Dry mouth, urinary retention, glaucoma.",
+    "Take care after a recent heart attack or arrhythmia."
+  ],
+  "remember_rows": [
+    [
+      9,
+      22
+    ],
+    [
+      13,
+      14,
+      15
+    ],
+    [
+      16
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and inhaler technique"
+    },
+    {
+      "t": "When to add a LABA or an inhaled steroid in COPD"
+    },
+    {
+      "t": "How it compares with other LAMAs"
+    },
+    {
+      "t": "How common glaucoma and urinary retention are"
+    },
+    {
+      "t": "What to do if they can't pass urine, or get a painful red eye"
+    }
+  ],
+  "trim": true
+}

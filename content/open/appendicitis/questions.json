@@ -1,0 +1,336 @@
+{
+ "topic": "Appendicitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "append-sba-peritoneum",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Spotting it",
+   "stem": "A 19-year-old man has had cramping pain around his umbilicus since last night. This morning it became sharp and constant in the right iliac fossa, and is worse when he coughs. He feels sick and has a temperature of 37.9°C. He is tender with guarding in the right iliac fossa.",
+   "task": "What best explains the change in site and character of his pain?",
+   "options": [
+    {
+     "t": "Irritation of the parietal peritoneum",
+     "role": "key",
+     "rows": [
+      14,
+      3
+     ]
+    },
+    {
+     "t": "Pressure rising within the appendix",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "This happens early, when the lumen is blocked; the localised pain coincides with irritation of the parietal peritoneum."
+    },
+    {
+     "t": "Pus spreading through the abdomen",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      12
+     ],
+     "why": "After rupture, severe pain usually spreads throughout the abdomen; his is localised."
+    },
+    {
+     "t": "Obstruction of the bowel lumen",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      14
+     ],
+     "why": "Bowel obstruction can follow perforation; it does not explain pain settling in the right iliac fossa."
+    },
+    {
+     "t": "Stretching of the right ureter",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      14
+     ],
+     "why": "Kidney stones can mimic appendicitis, but pain moving from the umbilicus fits appendicitis."
+    }
+   ],
+   "idea": "Early appendicitis pain is colicky and around the umbilicus; localised pain coincides with irritation of the parietal peritoneum."
+  },
+  {
+   "id": "append-sba-pregnant-scan",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Tests",
+   "stem": "A 27-year-old woman who is 16 weeks pregnant has 18 hours of pain that began centrally and is now in the right lower abdomen. Her temperature is 37.8°C and she is tender in the right iliac fossa. White cell count is 15 × 10⁹/L. On ultrasound the pregnancy looks normal, but the appendix cannot be seen. The hospital has CT and MRI.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "MRI of the abdomen",
+     "role": "key",
+     "rows": [
+      39,
+      3
+     ]
+    },
+    {
+     "t": "CT of the abdomen",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      39
+     ],
+     "why": "A fair guess, as CT is often used when ultrasound is inconclusive. She is pregnant, and in pregnancy MRI is suggested if it is available."
+    },
+    {
+     "t": "Repeat ultrasound in two days",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      39
+     ],
+     "why": "Appendicitis needs urgent tests and treatment in hospital. MRI is the scan suggested after an inconclusive ultrasound in pregnancy."
+    },
+    {
+     "t": "Diagnostic laparoscopy",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      39
+     ],
+     "why": "Surgery without more tests may be advised when appendicitis is very likely, so this is tempting. MRI is suggested first here, and the hospital has it."
+    },
+    {
+     "t": "Urine culture and antibiotics",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      3
+     ],
+     "why": "A urinary infection can cause abdominal pain, but pain that starts centrally and moves to the right lower abdomen is the usual pattern of appendicitis."
+    }
+   ],
+   "idea": "Her pain has moved to the right lower abdomen, so appendicitis is still suspected, and the ultrasound has not settled it. She is 16 weeks pregnant. In pregnancy MRI is suggested after an inconclusive ultrasound if it is available, and this hospital has it."
+  },
+  {
+   "id": "append-sba-rupture",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "When the pain suddenly eases",
+   "stem": "A 34-year-old man is waiting for a scan after two days of worsening right iliac fossa pain. The pain suddenly eased half an hour ago. He says he feels better and asks to go home. His pulse is 118/min and temperature 38.9°C. He now has guarding on both sides of his lower abdomen.",
+   "task": "What is the most likely explanation for the change in his pain?",
+   "options": [
+    {
+     "t": "Rupture of the appendix",
+     "role": "key",
+     "rows": [
+      5,
+      12
+     ]
+    },
+    {
+     "t": "Appendicitis settling by itself",
+     "role": "do not",
+     "rows": [
+      5,
+      18
+     ],
+     "why": "This is the trap, because he feels better. Pain can improve suddenly when the appendix ruptures, and he now has guarding on both sides."
+    },
+    {
+     "t": "A walled-off appendix abscess",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      5
+     ],
+     "why": "A painful abscess can follow perforation. Sudden relief followed by wider guarding is the sequence of rupture itself."
+    },
+    {
+     "t": "A kidney stone that has passed",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      5
+     ],
+     "why": "Kidney stones can mimic appendicitis, but this does not account for his fever and guarding on both sides."
+    },
+    {
+     "t": "Bowel obstruction from the appendix",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      5
+     ],
+     "why": "Obstruction can follow a perforated appendix, but it is rupture that makes the pain improve suddenly."
+    }
+   ],
+   "idea": "Sudden relief is not always good news. When the appendix ruptures the pain may briefly improve, then usually becomes severe and spreads through the abdomen. His pain eased suddenly, yet his pulse is 118/min, his temperature is 38.9°C and the guarding is now on both sides."
+  },
+  {
+   "id": "append-sba-peritonitis",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When the pain suddenly eases",
+   "stem": "A 41-year-old woman has a four-day history of right-sided abdominal pain. She now has severe generalised pain with a rigid abdomen. Her pulse is 124/min and blood pressure 98/60 mmHg. CT shows a perforated appendix with free air and widespread fluid. Intravenous fluids and antibiotics have been started.",
+   "task": "What is the most appropriate definitive management?",
+   "options": [
+    {
+     "t": "Urgent appendicectomy",
+     "role": "key",
+     "rows": [
+      12,
+      56
+     ]
+    },
+    {
+     "t": "Percutaneous drainage",
+     "role": "elsewhere",
+     "rows": [
+      56,
+      12
+     ],
+     "why": "Her scan shows free perforation with widespread fluid, not a single abscess to drain. A perforated appendix with peritonitis needs urgent surgery."
+    },
+    {
+     "t": "Interval appendicectomy",
+     "role": "elsewhere",
+     "rows": [
+      56,
+      12
+     ],
+     "why": "This means an operation weeks later. She has free perforation with peritonitis, which needs urgent surgery."
+    },
+    {
+     "t": "Antibiotics without surgery",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      12
+     ],
+     "why": "Her disease is complicated: perforation and diffuse peritonitis. It needs urgent surgery as well as antibiotics."
+    },
+    {
+     "t": "Diagnostic peritoneal tap",
+     "role": "do not",
+     "rows": [
+      56,
+      12
+     ],
+     "why": "The CT has already shown the perforation. It needs urgent surgery, not another test."
+    }
+   ],
+   "idea": "Her CT shows a perforated appendix with free air and widespread fluid, and she has severe pain all over a rigid abdomen. That is perforation with peritonitis, not a contained abscess. The complications of a perforated appendix need urgent surgery and antibiotics, and the antibiotics have been started."
+  },
+  {
+   "id": "append-sba-appendicolith",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Surgery or antibiotics?",
+   "stem": "A 29-year-old man has 20 hours of right iliac fossa pain. He is stable, with a temperature of 37.7°C. CT confirms uncomplicated acute appendicitis. He is anxious about an anaesthetic and asks whether antibiotics alone would work. The surgeon looks again at the scan before replying.",
+   "task": "Which finding would most strongly predict failure of antibiotics alone?",
+   "options": [
+    {
+     "t": "A calcified deposit in the lumen",
+     "role": "key",
+     "rows": [
+      30,
+      15,
+      16
+     ]
+    },
+    {
+     "t": "Thickening of the appendix wall",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "A fair guess, but it is an appendicolith that is one of the most consistent predictors of failure, not a thick wall."
+    },
+    {
+     "t": "Fat stranding near the appendix",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "A fair guess, but it is an appendicolith that is one of the most consistent predictors of failure, not fat stranding."
+    },
+    {
+     "t": "Distension of the appendix lumen",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      30
+     ],
+     "why": "An appendicolith can raise the pressure inside the lumen. It is the deposit that predicts failure, not the distension."
+    },
+    {
+     "t": "An appendix lying behind the caecum",
+     "role": "elsewhere",
+     "rows": [
+      30
+     ],
+     "why": "Where the appendix lies is not what predicts failure. An appendicolith is one of the most consistent predictors."
+    }
+   ],
+   "idea": "His appendicitis is uncomplicated and he is stable, so antibiotics alone are a fair question. A calcified deposit in the lumen is an appendicolith, one of the most consistently reported predictors that antibiotics will fail. It can block the lumen, and the disease may go on to perforate even on antibiotics."
+  },
+  {
+   "id": "append-sba-older",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Older people: easy to miss",
+   "stem": "An 81-year-old woman has had three days of vague lower abdominal pain, vomiting and bloating. Her temperature is 37.6°C, pulse 96/min and blood pressure 134/76 mmHg. Her abdomen is distended and tender on the right, without guarding. White cell count is 13.8 × 10⁹/L and CRP is 92 mg/L.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "CT scan of the abdomen",
+     "role": "key",
+     "rows": [
+      20,
+      35,
+      36
+     ]
+    },
+    {
+     "t": "Ultrasound of the abdomen",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      20
+     ],
+     "why": "A fair guess, but ultrasound is used mainly in younger patients and in pregnancy, to avoid radiation. CT is the most accurate scan in adults."
+    },
+    {
+     "t": "Repeat the blood tests tomorrow",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      8
+     ],
+     "why": "Doctors do sometimes watch for a few hours. In older people, though, raised white cells and CRP should prompt further tests, not more of the same ones."
+    },
+    {
+     "t": "Laparoscopy without a scan",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      34
+     ],
+     "why": "Surgery without more tests may be advised when appendicitis is very likely. Hers is not clear-cut, and the diagnosis is less accurate in older people."
+    },
+    {
+     "t": "Alvarado score to decide on surgery",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      36
+     ],
+     "why": "This score is often used to decide on surgery, but her raised blood tests should prompt further tests first."
+    }
+   ],
+   "idea": "She is 81 with vomiting and a distended abdomen, and many older people with appendicitis look as if they have a bowel obstruction. Her raised white cells and CRP should not settle the diagnosis alone, but they should prompt more tests. CT is the most accurate scan for appendicitis in adults."
+  }
+ ]
+}

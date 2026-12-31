@@ -1,0 +1,196 @@
+{
+  "topic": "Labetalol",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers alpha and beta block, high blood pressure in pregnancy, hypertensive emergencies, asthma, effects on the baby, monitoring the newborn and changing treatment.",
+  "not_covered": "The gaps list liver injury, the blood pressure target in pregnancy, and how labetalol is stopped.",
+  "idea": "It is the beta blocker of choice for high blood pressure in pregnancy. It can make someone dizzy on standing.",
+  "idea_rows": [
+    5,
+    10
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It blocks alpha and beta receptors, beta more."
+        },
+        {
+          "row": 3,
+          "short": "Blood vessels widen, so blood pressure falls."
+        },
+        {
+          "row": 4,
+          "short": "Heart rate and output hardly change."
+        }
+      ]
+    },
+    {
+      "h": "What is it for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 5,
+          "short": "High blood pressure in pregnancy."
+        },
+        {
+          "row": 7,
+          "short": "Suddenly very high in pregnancy? Labetalol or hydralazine into a vein, or nifedipine by mouth."
+        },
+        {
+          "row": 8,
+          "short": "Malignant hypertension: labetalol into a vein is one of the main choices."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "By mouth, labetalol or nifedipine comes first in most guidelines."
+        }
+      ]
+    },
+    {
+      "h": "Who should not have it?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Asthma, heart failure or a bad arrhythmia: it is not recommended."
+        },
+        {
+          "row": 13,
+          "short": "In asthma, it can tighten the airways."
+        },
+        {
+          "row": 11,
+          "short": "A conduction problem already? It can slow the heart dangerously, above all with digoxin or some calcium channel blockers."
+        }
+      ]
+    },
+    {
+      "h": "What can it do?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Cold hands and feet, dizziness, tiredness, bad sleep, vivid dreams, erection problems."
+        },
+        {
+          "row": 10,
+          "short": "Dizzy on standing: it blocks the reflexes that hold blood pressure up."
+        }
+      ]
+    },
+    {
+      "h": "What about the baby?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Taken late in pregnancy, it may cause low sugar and a slow heart in the newborn."
+        },
+        {
+          "row": 15,
+          "short": "Some babies are smaller, but it isn't clear the drug is to blame."
+        },
+        {
+          "row": 19,
+          "short": "Little gets into breast milk, so it is widely used."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "So the baby is checked for low sugar."
+        }
+      ]
+    },
+    {
+      "h": "When do you switch?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Not tolerated, or not working? They should be offered a different kind, such as nifedipine."
+        },
+        {
+          "row": 22,
+          "short": "Just found out they are pregnant, on an ACE inhibitor or ARB? It should be stopped as soon as possible."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Beta blockers",
+          "url": "https://www.nhs.uk/medicines/beta-blockers/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Asthma? It is not recommended.",
+    "It can make them dizzy on standing.",
+    "Not suiting them? Nifedipine is an option."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Blood pressure targets in pregnancy"
+    },
+    {
+      "t": "How to give labetalol into a vein"
+    },
+    {
+      "t": "Liver damage, and stopping suddenly"
+    },
+    {
+      "t": "How the newborn's sugar is checked"
+    }
+  ],
+  "predict": {
+    "q": "A pregnant woman with high blood pressure also has asthma. Is labetalol a good choice?",
+    "opts": [
+      "Yes, it is always the first choice in pregnancy",
+      "No, it is not recommended in asthma",
+      "Yes, with an inhaler nearby"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "Labetalol is not recommended in people with asthma. When it doesn't suit, another kind of first-line medicine should be offered, such as nifedipine.",
+    "rows": [
+      12,
+      20
+    ]
+  },
+  "explain": {
+    "q": "Why ask about asthma before giving labetalol?",
+    "check": [
+      "Labetalol is not recommended in asthma",
+      "A different kind, such as nifedipine, is another option"
+    ],
+    "rows": [
+      12,
+      20
+    ]
+  },
+  "remember_rows": [
+    [
+      12
+    ],
+    [
+      10
+    ],
+    [
+      20
+    ]
+  ],
+  "trim": true
+}
