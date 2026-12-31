@@ -1,0 +1,232 @@
+{
+  "topic": "Carbimazole",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how carbimazole blocks thyroid hormone production, its uses, agranulocytosis, liver injury, pancreatitis, contraception and pregnancy, interactions and monitoring.",
+  "not_covered": "The gaps list doses, test intervals, length of treatment and relapse.",
+  "idea": "It stops the thyroid making hormone. Stop taking it too soon, and the hormone climbs again.",
+  "idea_rows": [
+    2,
+    26
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "The body quickly turns it into thiamazole, which blocks new thyroid hormone."
+        },
+        {
+          "row": 3,
+          "short": "It blocks the enzyme that adds iodine."
+        },
+        {
+          "row": 4,
+          "short": "Propylthiouracil also stops T4 turning into T3."
+        }
+      ]
+    },
+    {
+      "h": "What is it for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 5,
+          "short": "An overactive thyroid, also before surgery and around radioiodine."
+        },
+        {
+          "row": 6,
+          "short": "Sometimes with a beta blocker, for the racing heart and anxiety."
+        },
+        {
+          "row": 7,
+          "short": "Block and replace: carbimazole stops the thyroid, levothyroxine puts back what they need."
+        }
+      ]
+    },
+    {
+      "h": "A fever or a sore throat?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 10,
+          "short": "They must stop it and call their doctor or 111 now. Mouth ulcers and easy bruising count too."
+        },
+        {
+          "row": 27,
+          "short": "It can mean agranulocytosis: hardly any white cells to fight infection. It is rare, and can start suddenly."
+        },
+        {
+          "row": 11,
+          "short": "Do blood tests immediately."
+        },
+        {
+          "row": 28,
+          "short": "After a serious reaction, a similar drug can do the same."
+        },
+        {
+          "row": 15,
+          "short": "Yellow skin, dark urine or sudden bad tummy pain: medical advice straight away."
+        },
+        {
+          "row": 17,
+          "short": "If it is pancreatitis, stop it, and do not use it again."
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "Common and mild: sickness, headache, itchy rash, joint pain."
+        },
+        {
+          "row": 16,
+          "short": "Liver damage is rare, and usually worse with propylthiouracil."
+        },
+        {
+          "row": 14,
+          "short": "After agranulocytosis: radioactive iodine or surgery."
+        }
+      ]
+    },
+    {
+      "h": "What about pregnancy?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Anyone who could get pregnant should use effective contraception."
+        },
+        {
+          "row": 22,
+          "short": "Pregnant already? They should keep taking it and speak to their doctor as soon as possible."
+        },
+        {
+          "row": 21,
+          "short": "It is usually switched to propylthiouracil."
+        },
+        {
+          "row": 20,
+          "short": "If it has to stay: the lowest dose that works, without levothyroxine."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "Birth defects are more likely early in pregnancy, and at high doses."
+        }
+      ]
+    },
+    {
+      "h": "What else do you check?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "Thyroid blood tests before and during."
+        },
+        {
+          "row": 26,
+          "short": "They should not stop it without speaking to a doctor."
+        },
+        {
+          "row": 24,
+          "short": "Warfarin, digoxin, theophylline and steroids may need a new dose."
+        },
+        {
+          "row": 23,
+          "short": "Past pancreatitis from it, liver problems or a blood problem? It may not suit them."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Carbimazole",
+          "url": "https://www.nhs.uk/medicines/carbimazole/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Swollen lips, throat or tongue, a tight throat, or struggling to breathe: call 999."
+        },
+        {
+          "row": 30,
+          "short": "Taken extra doses: contact NHS 111 now."
+        },
+        {
+          "row": 29,
+          "short": "Missed a dose: take it when they remember. If the next is due, take both together."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Fever, sore throat, mouth ulcers or bruising: they must stop it, and call a doctor or 111 now.",
+    "Any other reason to stop? They should speak to a doctor first.",
+    "Blood tests before and during."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and how often to test thyroid function"
+    },
+    {
+      "t": "How long treatment lasts"
+    },
+    {
+      "t": "How often the condition returns after stopping"
+    },
+    {
+      "t": "Who should have surgery or radioactive iodine first"
+    }
+  ],
+  "predict": {
+    "q": "Someone on carbimazole finds out they are pregnant. Should they stop it?",
+    "opts": [
+      "No, keep taking it and speak to their doctor soon",
+      "Yes, straight away",
+      "Yes, and wait for the next clinic"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "They should keep taking it and speak to their doctor as soon as possible. It is usually switched to propylthiouracil.",
+    "rows": [
+      22,
+      21
+    ]
+  },
+  "explain": {
+    "q": "Someone on carbimazole becomes pregnant. What should happen?",
+    "check": [
+      "They should keep taking it and speak to their doctor as soon as possible",
+      "It is usually switched to propylthiouracil"
+    ],
+    "rows": [
+      22,
+      21
+    ]
+  },
+  "remember_rows": [
+    [
+      10
+    ],
+    [
+      26
+    ],
+    [
+      25
+    ]
+  ],
+  "trim": true
+}
