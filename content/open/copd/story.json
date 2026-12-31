@@ -1,0 +1,349 @@
+{
+  "topic": "COPD",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and an open-access review paper",
+  "covers": "It covers how air gets trapped, who gets COPD, testing, which inhaler suits whom, long-term oxygen, flare-ups that need ventilation, and why too much oxygen can be dangerous.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "COPD brings progressive airflow limitation that is not fully reversible. It is caused by damage to the airways and lungs.",
+  "idea_rows": [
+    2,
+    3
+  ],
+  "predict": {
+    "q": "Someone with COPD is given too much oxygen and their carbon dioxide rises. Is losing their hypoxic drive the whole reason?",
+    "opts": [
+      "No, blood flow in the lungs and haemoglobin matter too",
+      "Yes, low oxygen is the only thing that makes them breathe",
+      "No, extra oxygen never affects breathing"
+    ],
+    "a": 0,
+    "step": 6,
+    "why": "Less hypoxic drive can lower ventilation, but it is only one of the proposed mechanisms. Extra oxygen also worsens ventilation-perfusion mismatch and makes haemoglobin carry less carbon dioxide.",
+    "rows": [
+      46,
+      48,
+      50
+    ]
+  },
+  "explain": {
+    "q": "Why does COPD make someone breathless?",
+    "check": [
+      "Air is hard to push out: airway resistance is raised, and in emphysema the lungs have lost elastic recoil",
+      "There is not enough time to empty before the next breath, so air is trapped (hyperinflation)",
+      "With more air left in the lungs, each breath in takes more effort",
+      "Hyperinflation also puts the diaphragm at a mechanical disadvantage"
+    ],
+    "rows": [
+      6,
+      7,
+      43,
+      44,
+      45
+    ],
+    "full": "In COPD it is hard to push air out, so the lungs have not emptied before the next breath starts. Trapped air builds up. Breathing in from already full lungs takes more effort, with the diaphragm at a mechanical disadvantage.",
+    "step": 0
+  },
+  "explain2": {
+    "q": "Why can too much oxygen be dangerous in COPD?",
+    "check": [
+      "Low oxygen in part of the lung normally narrows the blood vessels there, sending blood to lung that is ventilated. Extra oxygen can undo this, so air and blood no longer match up (V/Q mismatch)",
+      "Haemoglobin full of oxygen carries less carbon dioxide (the Haldane effect), and in severe COPD they cannot breathe more to clear it",
+      "Less hypoxic drive can also lower breathing, but it is not the whole reason",
+      "So carbon dioxide can rise. Oxygen is still the treatment for low oxygen levels: the danger is too much"
+    ],
+    "rows": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      52
+    ],
+    "step": 6
+  },
+  "steps": [
+    {
+      "h": "Why is breathing in so hard?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Airflow limitation is the hallmark, but breathlessness is the main symptom. Dynamic hyperinflation progressively raises the volume left after breathing out, making it harder to breathe in."
+        },
+        {
+          "row": 43,
+          "short": "Air is hard to push out. Airway resistance is raised, and in emphysema the lungs have also lost the elastic recoil that helps drive air out."
+        },
+        {
+          "row": 44,
+          "short": "The next breath starts before the lungs have emptied, so gas is trapped and more air is left behind each time (dynamic hyperinflation). Breathing faster on exercise makes it worse."
+        },
+        {
+          "row": 45,
+          "short": "With the lungs already this full, each breath in takes more effort."
+        },
+        {
+          "row": 7
+        }
+      ],
+      "table": {
+        "cap": "Two processes in the lungs",
+        "head": [
+          "",
+          "Emphysema",
+          "Bronchitis"
+        ],
+        "rows": [
+          [
+            "What happens",
+            "Destroys alveoli",
+            "Increases mucus production"
+          ],
+          [
+            "What it does",
+            "Reduces lung function",
+            "Narrows the airways and reduces airflow"
+          ]
+        ],
+        "claims": [
+          4
+        ],
+        "rule": "Emphysema destroys alveoli, and bronchitis increases mucus."
+      },
+      "more": [
+        {
+          "row": 5
+        }
+      ]
+    },
+    {
+      "h": "Never smoked: can it be COPD?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Yes. In developing countries, biomass exposure can be a risk factor for COPD unrelated to smoking."
+        },
+        {
+          "row": 8,
+          "short": "COPD may be more likely in smokers and former smokers, with dust, fumes or chemicals at work, after childhood asthma, or with regular exposure to other people’s cigarette smoke."
+        },
+        {
+          "row": 9
+        },
+        {
+          "row": 10,
+          "short": "Symptoms usually start gradually and get worse over time. In advanced COPD, breathlessness may be constant."
+        },
+        {
+          "row": 19
+        }
+      ]
+    },
+    {
+      "h": "How do you check?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Tests may include spirometry, a chest X-ray and blood tests."
+        },
+        {
+          "row": 21,
+          "short": "Assess breathlessness (MRC scale), symptom burden (CAT), walking distance, oxygen saturation, and past admissions and exacerbations. Also check for comorbidities and alpha-1 antitrypsin deficiency."
+        }
+      ],
+      "more": [
+        {
+          "row": 14,
+          "short": "COPD is underdiagnosed. Reasons include a lack of robust diagnostic standards, variation in lung function tests and inconsistent terminology (more in the full wording)."
+        }
+      ]
+    },
+    {
+      "h": "Inhalers for COPD",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 40
+        },
+        {
+          "row": 15,
+          "short": "Inhalers containing bronchodilators, which help widen the airways, may be offered for symptoms."
+        },
+        {
+          "row": 26
+        },
+        {
+          "row": 27
+        },
+        {
+          "row": 22,
+          "short": "Severe COPD should be managed by a multidisciplinary team, with a holistic assessment. When stable, a long-acting beta-agonist with a long-acting muscarinic antagonist, and pulmonary rehabilitation, are recommended."
+        },
+        {
+          "row": 24,
+          "short": "Regimens with an inhaled corticosteroid carry a higher risk of pneumonia than long-acting bronchodilators alone, and more oral thrush, mycobacterial and upper respiratory tract infections."
+        }
+      ],
+      "more": [
+        {
+          "row": 16
+        },
+        {
+          "row": 25,
+          "short": "COPD inflammation is mostly neutrophilic, so steroids work poorly in the majority of patients. Asthma's is eosinophilic in most people, and low-dose inhaled corticosteroids are highly effective."
+        },
+        {
+          "row": 23
+        },
+        {
+          "row": 35,
+          "short": "In severe COPD, pulmonary rehabilitation helps breathlessness, fatigue, mood, symptom mastery and quality of life, and reduces readmissions. It does not improve mortality, and results vary."
+        },
+        {
+          "row": 36
+        }
+      ]
+    },
+    {
+      "h": "Oxygen at home",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 29
+        },
+        {
+          "row": 38
+        }
+      ]
+    },
+    {
+      "h": "What happens in a bad flare?",
+      "answers": [
+        32
+      ],
+      "section": "Management",
+      "pts": [
+        {
+          "row": 32,
+          "short": "In a flare, airway inflammation may increase hyperinflation. This flattens and weakens the diaphragm, causing alveolar hypoventilation, impaired gas exchange and breathlessness."
+        },
+        {
+          "row": 28,
+          "short": "In severe COPD, systemic corticosteroids are recommended for acute exacerbations. They improve symptoms and lung function and cut treatment failure, relapse and hospital stay, but raise the risk of hyperglycaemia."
+        },
+        {
+          "row": 34
+        },
+        {
+          "row": 33
+        },
+        {
+          "row": 31,
+          "short": "With hypercapnia and acidosis, non-invasive ventilation is strongly recommended first. If not contraindicated, prefer it to high-flow nasal oxygen, which failed more often first line."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "Flare-ups are periods when symptoms may worsen. Triggers can include chest infections, smoke, strong smells such as cleaning products, extreme weather and high pollen (more in the full wording)."
+        },
+        {
+          "row": 30
+        }
+      ]
+    },
+    {
+      "h": "Why can too much oxygen be dangerous?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 52,
+          "short": "Oxygen is still the treatment for low oxygen levels in the blood. It does not ease breathlessness in someone whose oxygen is not low."
+        },
+        {
+          "row": 47,
+          "short": "Low oxygen in part of the lung normally makes the blood vessels there constrict, which sends blood to lung that is ventilated (hypoxic pulmonary vasoconstriction)."
+        },
+        {
+          "row": 46,
+          "short": "In COPD, extra oxygen can undo this. Air and blood no longer match up (V/Q mismatch) and carbon dioxide rises. Less hypoxic drive can also lower ventilation."
+        },
+        {
+          "row": 48,
+          "short": "Haemoglobin full of oxygen also carries less carbon dioxide. This is the Haldane effect."
+        },
+        {
+          "row": 49,
+          "short": "The Haldane effect raises carbon dioxide in the blood. In severe COPD, people cannot increase their breathing to bring it back to normal."
+        }
+      ],
+      "more": [
+        {
+          "row": 50,
+          "short": "The older view was that some people with COPD breathe only on hypoxic drive. Later studies did not confirm it."
+        },
+        {
+          "row": 51,
+          "short": "In acute respiratory failure, a high carbon dioxide level lowers the ratio of bicarbonate to carbon dioxide, which leads to acidaemia."
+        }
+      ],
+      "answers": [
+        46,
+        48
+      ]
+    }
+  ],
+  "remember": [
+    "Airflow limitation is the hallmark of COPD, but the main symptom is breathlessness.",
+    "Symptoms usually start gradually and get worse over time. In advanced COPD, breathlessness may be constant.",
+    "Inhalers containing bronchodilators, which help widen the airways, may be offered for symptoms."
+  ],
+  "remember_rows": [
+    [
+      6
+    ],
+    [
+      10
+    ],
+    [
+      15
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    },
+    {
+      "move": "tell apart",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The oxygen saturation target in a flare"
+    },
+    {
+      "t": "The oxygen level that qualifies for oxygen at home"
+    },
+    {
+      "t": "Which long-acting inhalers to start with"
+    },
+    {
+      "t": "Pulmonary rehabilitation"
+    },
+    {
+      "t": "Spirometry values used for diagnosis"
+    },
+    {
+      "t": "The spirometry pattern that shows airflow obstruction"
+    },
+    {
+      "t": "Bronchodilators and antibiotics in a flare"
+    }
+  ],
+  "trim": true
+}
