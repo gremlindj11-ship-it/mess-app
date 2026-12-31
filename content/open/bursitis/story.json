@@ -1,0 +1,209 @@
+{
+  "topic": "Bursitis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what bursae do, common sites, septic bursitis against septic arthritis, testing the fluid, self-care, antibiotics, steroid injection and lateral hip pain.",
+  "not_covered": "The gaps list antibiotic choice, fluid cell counts and shoulder bursitis.",
+  "idea": "A cushion of fluid over a joint gets inflamed. What you want to know is whether it is infected.",
+  "idea_rows": [
+    2,
+    5
+  ],
+  "steps": [
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "A joint that is sore, tender, warm and swollen. Moving or pressing makes it worse."
+        },
+        {
+          "row": 7,
+          "short": "Kneecap: housemaid's knee, from a lot of kneeling."
+        },
+        {
+          "row": 10,
+          "short": "Elbow and kneecap are the most common places for infection, because those bursae sit just under the skin."
+        }
+      ]
+    },
+    {
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Injury, gout, pseudogout, rheumatoid arthritis or infection."
+        },
+        {
+          "row": 5,
+          "short": "Germs usually get in through broken skin or cellulitis."
+        },
+        {
+          "row": 6,
+          "short": "Mostly Staphylococcus aureus."
+        }
+      ]
+    },
+    {
+      "h": "Bursa or joint?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 30,
+          "short": "Sudden, severe joint pain, or a painful joint with a high temperature: an urgent GP appointment or NHS 111. It could be septic arthritis."
+        },
+        {
+          "row": 31,
+          "short": "High temperature, can't move the joint, or very severe, sharp or shooting pain? They should see a GP."
+        },
+        {
+          "row": 14,
+          "short": "Septic bursitis: moving the joint for them typically doesn't hurt."
+        },
+        {
+          "row": 11,
+          "short": "Over the kneecap, the knee can normally still bend and straighten."
+        },
+        {
+          "row": 17,
+          "short": "No fever? It can still be infected."
+        },
+        {
+          "row": 15,
+          "short": "Also think of gout, rheumatoid arthritis and osteoarthritis."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Suspect infection? Fluid from the bursa should go for cell count, Gram stain, culture and crystals."
+        },
+        {
+          "row": 20,
+          "short": "MRI helps to show how far infection has spread, and whether bone is involved."
+        }
+      ]
+    },
+    {
+      "h": "What helps?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Infected: antibiotics."
+        },
+        {
+          "row": 24,
+          "short": "Many also drain it. That can ease the pain and cut the number of germs."
+        },
+        {
+          "row": 28,
+          "short": "Left alone, bursitis over the kneecap can spread infection to the bone."
+        },
+        {
+          "row": 21,
+          "short": "Rest, a wrapped ice pack, and paracetamol or ibuprofen."
+        },
+        {
+          "row": 25,
+          "short": "A steroid injection is an option, but not if it is infected."
+        }
+      ]
+    },
+    {
+      "h": "What about pain on the outside of the hip?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Sore over the bony point, worse with standing on it: greater trochanteric pain syndrome."
+        },
+        {
+          "row": 26,
+          "short": "The first treatment is exercises at home, guided by a physiotherapist."
+        },
+        {
+          "row": 27,
+          "short": "A steroid injection helps for a short time. Many relapse if that is all they get."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Bursitis",
+          "url": "https://www.nhs.uk/conditions/bursitis/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Infected? No steroid injection.",
+    "Send the fluid for Gram stain, culture and crystals.",
+    "Kneeling for work can do it."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which antibiotic to use and for how long"
+    },
+    {
+      "t": "Cell counts that suggest infection"
+    },
+    {
+      "t": "Shoulder (subacromial) bursitis"
+    },
+    {
+      "t": "When to operate on lateral hip pain"
+    },
+    {
+      "t": "What to do when moving the joint does hurt, or you can't be sure"
+    }
+  ],
+  "predict": {
+    "q": "A swollen, hot knee. How can you tell an infected bursa from an infected joint?",
+    "opts": [
+      "The skin is redder over a joint",
+      "Move the joint for them: with a bursa it typically doesn't hurt",
+      "Only a bursa gets hot"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "In septic bursitis, moving the joint for them typically doesn't cause pain. In septic arthritis it does.",
+    "rows": [
+      14
+    ]
+  },
+  "explain": {
+    "q": "How does moving the joint help tell septic bursitis from septic arthritis?",
+    "check": [
+      "You move the joint for them",
+      "With an infected bursa it typically does not hurt"
+    ],
+    "rows": [
+      14
+    ]
+  },
+  "remember_rows": [
+    [
+      25
+    ],
+    [
+      19
+    ],
+    [
+      7
+    ]
+  ],
+  "trim": true
+}
