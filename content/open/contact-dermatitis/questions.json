@@ -1,0 +1,274 @@
+{
+ "topic": "Contact dermatitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "contderm-sba-patch",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How do you find the cause?",
+   "stem": "A 29-year-old hairdresser has had intensely itchy, blistered hands for four months. The rash spreads past her wrists with a blurred edge. It clears on holiday and returns within days of colouring hair. Emollients and a topical steroid have helped only briefly. Her back is clear.",
+   "task": "What is the most appropriate investigation?",
+   "options": [
+    {
+     "t": "Patch testing",
+     "role": "key",
+     "rows": [
+      18,
+      5
+     ]
+    },
+    {
+     "t": "Skin prick testing",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      18
+     ],
+     "why": "A fair guess, as it is also an allergy test. Allergic contact dermatitis is a delayed, T cell reaction, and the patch test is what reproduces it."
+    },
+    {
+     "t": "Specific IgE blood tests",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      18
+     ],
+     "why": "Allergic contact dermatitis works through T cells. The patch test is the gold standard."
+    },
+    {
+     "t": "Skin testing under ultraviolet light",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "This is for a photoallergic reaction, which affects sun-exposed skin. Hers follows hair colouring, on her hands."
+    },
+    {
+     "t": "Skin biopsy",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "The patch test is the gold standard, as it tries the suspected allergens on her skin."
+    }
+   ],
+   "idea": "Her rash clears on holiday and comes back within days of colouring hair, so an allergen at work is likely. Allergic contact dermatitis is a delayed, T cell reaction. A patch test holds the suspected allergen against the skin to reproduce that delayed reaction, and is the gold standard."
+  },
+  {
+   "id": "contderm-sba-irritant",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Irritant or allergic?",
+   "stem": "A 46-year-old hospital cleaner has had sore, burning hands for six weeks. They have not changed in that time. The skin over the finger webs and backs of the hands is dry, red and cracked, with a clear, sharp edge. Itch is slight. He washes his hands many times each shift and does not wear gloves. He has never had eczema.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Irritant contact dermatitis",
+     "role": "key",
+     "rows": [
+      14,
+      15,
+      7
+     ]
+    },
+    {
+     "t": "Allergic contact dermatitis",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "The one to tell apart. The allergic type usually has a blurred edge that spreads past the contact site, and itch is the main symptom. His edge is sharp and his itch is slight."
+    },
+    {
+     "t": "A contact rash triggered by sunlight",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "This needs ultraviolet light to set it off and affects sun-exposed skin. His follows repeated hand washing."
+    },
+    {
+     "t": "Infected contact dermatitis",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      14
+     ],
+     "why": "Infection is suggested by rapid worsening, discharge or feeling unwell. His has been the same for six weeks."
+    },
+    {
+     "t": "A flare of atopic eczema",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      14
+     ],
+     "why": "Atopic eczema raises the risk of irritant dermatitis, but he has no history of it, and the sharp edge and burning fit an irritant."
+    }
+   ],
+   "idea": "His hands burn more than they itch, and the rash has a clear, sharp edge. Burning and a well-defined margin are more typical of irritant contact dermatitis. He also washes his hands many times a shift, and jobs with a lot of wet work raise the risk."
+  },
+  {
+   "id": "contderm-sba-sensitised",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Why does skin react?",
+   "stem": "A 19-year-old woman has worn the same brand of cheap earrings since having her ears pierced. For the first months she had no problem. Now each time she wears them her earlobes become itchy, red and blistered about a day later.",
+   "task": "What best explains the symptom-free early months?",
+   "options": [
+    {
+     "t": "She was becoming sensitised to nickel",
+     "role": "key",
+     "rows": [
+      6,
+      11,
+      5
+     ]
+    },
+    {
+     "t": "Nickel was slowly damaging her outer skin",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      6
+     ],
+     "why": "Direct damage to the outer layer is how irritants act; itch and blisters on re-exposure suggest allergy."
+    },
+    {
+     "t": "Sunlight was needed to trigger the reaction",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Ultraviolet radiation is needed in photoallergic disease, which affects sun-exposed skin."
+    },
+    {
+     "t": "Her skin had to become lichenified first",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Lichenification is a late change when an allergen is not removed."
+    },
+    {
+     "t": "Bacterial infection had to develop first",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Infection can complicate dermatitis; it is not needed for an allergic reaction."
+    }
+   ],
+   "idea": "The first contact with an allergen sensitises without a reaction; the immune system reacts on later exposure."
+  },
+  {
+   "id": "contderm-sba-prepatch",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "How do you find the cause?",
+   "stem": "A 38-year-old metal worker is referred for patch testing for suspected allergic contact dermatitis of the hands. At his appointment the hand rash is mild. He mentions that he has been putting a potent topical steroid on an itchy patch on his upper back, most recently this morning.",
+   "task": "What is the most appropriate plan?",
+   "options": [
+    {
+     "t": "Postpone the test until his back is clear",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Apply the patches to the upper back today",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Recent topical steroid and dermatitis of the upper back both contraindicate the test."
+    },
+    {
+     "t": "Start prednisolone and test him next week",
+     "role": "do not",
+     "rows": [
+      20,
+      26
+     ],
+     "why": "Systemic immunosuppressive treatment is itself a reason not to patch test."
+    },
+    {
+     "t": "Treat his back with ultraviolet before testing",
+     "role": "do not",
+     "rows": [
+      20
+     ],
+     "why": "Recent ultraviolet exposure of the test area is a contraindication."
+    },
+    {
+     "t": "Rely on a single early reading instead",
+     "role": "do not",
+     "rows": [
+      19
+     ],
+     "why": "Most allergic reactions take days to develop, so one early reading can miss them."
+    }
+   ],
+   "idea": "He has an itchy patch on his upper back, where the test patches go, and he put a potent steroid on it this morning. Dermatitis of the upper back and recent topical steroid both count against patch testing, so it has to wait."
+  },
+  {
+   "id": "contderm-sba-palm",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How do you treat it?",
+   "stem": "A 52-year-old caterer has irritant contact dermatitis of both palms. He now wears gloves for wet work and uses an emollient through the day, but the palms are still sore, thickened and inflamed. He has not used any other treatment.",
+   "task": "What is the most appropriate next treatment?",
+   "options": [
+    {
+     "t": "A stronger topical corticosteroid",
+     "role": "key",
+     "rows": [
+      25,
+      24
+     ]
+    },
+    {
+     "t": "A weaker topical corticosteroid",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "The right kind of drug at the wrong strength. A weaker cream suits thinner skin, such as the face or neck."
+    },
+    {
+     "t": "A course of corticosteroid tablets",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Tablets are rarely needed. They are for a severe episode over a large area, and his is only on his palms."
+    },
+    {
+     "t": "A course of alitretinoin capsules",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      24
+     ],
+     "why": "A fair guess, as it is licensed for severe hand eczema. It is a specialist option once GP treatment has failed, and he has not tried a steroid cream."
+    },
+    {
+     "t": "A course of phototherapy",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      24
+     ],
+     "why": "This is a specialist option once GP treatment has failed, and he has not tried a steroid cream."
+    }
+   ],
+   "idea": "He already avoids the irritant and uses an emollient, but his palms are still sore and inflamed, so a topical corticosteroid is the next step. The skin of the palms is thick, so a stronger cream may be prescribed there."
+  }
+ ]
+}
