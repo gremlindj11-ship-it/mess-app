@@ -1,0 +1,214 @@
+{
+  "trim": true,
+  "topic": "Adrenaline",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how adrenaline works, how it is given in anaphylaxis, its place in cardiac arrest, the harm from too much, and what to tell someone with an auto-injector.",
+  "not_covered": "The gaps list doses for children, its use in croup, and what happens in people taking beta-blockers.",
+  "idea": "In anaphylaxis it tightens slack vessels, opens the airways and brings down swelling.",
+  "idea_rows": [
+    2
+  ],
+  "steps": [
+    {
+      "h": "Anaphylaxis",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Give it into the muscle. Do not give it under the skin."
+        },
+        {
+          "row": 11,
+          "short": "Still not breathing well, or still shocked, after repeat doses: get expert help for an IV infusion."
+        },
+        {
+          "row": 30,
+          "short": "Symptoms not settling? Repeat it into the muscle."
+        },
+        {
+          "row": 12,
+          "short": "Give IV fluids too, if the first adrenaline hasn't worked."
+        },
+        {
+          "row": 13,
+          "short": "Antihistamines are not for the acute treatment. Steroids are no longer routine."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "Not better after 5 minutes: repeat it."
+        },
+        {
+          "row": 25,
+          "short": "Adults: 500 micrograms (0.5 mL of 1 in 1,000) into the muscle."
+        }
+      ]
+    },
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "It tightens vessels, opens the airways and shrinks swelling."
+        },
+        {
+          "row": 3,
+          "short": "In higher doses it squeezes vessels hard, and the heart beats faster and stronger."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "It opens the airways through beta receptors."
+        }
+      ]
+    },
+    {
+      "h": "They have an auto-injector",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Use it without delay, even if you're not sure how bad it is."
+        },
+        {
+          "row": 21,
+          "short": "Then call an ambulance and say \"anaphylaxis\"."
+        },
+        {
+          "row": 22,
+          "short": "Lie flat with legs up, and don't stand up, even if they feel better. Struggling to breathe? Sit up gently."
+        },
+        {
+          "row": 23,
+          "short": "They should carry two, and use the second if the first hasn't helped."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Anaphylaxis",
+          "url": "https://www.nhs.uk/conditions/anaphylaxis/"
+        }
+      ]
+    },
+    {
+      "h": "Cardiac arrest",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 14,
+          "short": "It is the only recommended vessel-tightening drug in CPR."
+        },
+        {
+          "row": 15,
+          "short": "It pushes blood into the heart's own arteries, to get it beating again."
+        },
+        {
+          "row": 31,
+          "short": "Shockable rhythm: adrenaline should not delay the shock."
+        },
+        {
+          "row": 16,
+          "short": "Non-shockable rhythm: give it as early as possible."
+        },
+        {
+          "row": 18,
+          "short": "Arrest from anaphylaxis: then it does go into a vein or bone."
+        }
+      ],
+      "more": [
+        {
+          "row": 17,
+          "short": "Shockable rhythm: shock first, and don't let adrenaline delay it."
+        }
+      ]
+    },
+    {
+      "h": "What can too much do?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 8,
+          "short": "A fast rhythm, very high blood pressure, a heart attack or a stroke, above all by vein."
+        },
+        {
+          "row": 7,
+          "short": "So the vein is not for the first treatment of anaphylaxis, except around surgery in expert hands."
+        },
+        {
+          "row": 9,
+          "short": "Given by vein for a simple allergy, it has killed people."
+        },
+        {
+          "row": 19,
+          "short": "It makes the heart work harder and use more oxygen."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Suspect anaphylaxis: use it now, even if you're not sure how bad it is.",
+    "First dose in anaphylaxis: not into a vein.",
+    "Lie flat, legs up, and don't stand."
+  ],
+  "moves": [
+    {
+      "move": "sequence",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses for children"
+    },
+    {
+      "t": "Its use in croup"
+    },
+    {
+      "t": "Anaphylaxis in people taking beta-blockers"
+    },
+    {
+      "t": "How long to observe someone after anaphylaxis"
+    }
+  ],
+  "predict": {
+    "q": "Someone with a mild itchy rash and normal breathing is offered IV adrenaline. Safe?",
+    "opts": [
+      "No, it has killed people",
+      "Yes, it works fastest",
+      "Yes, any allergy needs it"
+    ],
+    "a": 0,
+    "step": 4,
+    "why": "IV adrenaline given for allergic reactions that weren't anaphylaxis has caused deaths in the UK.",
+    "rows": [
+      9
+    ]
+  },
+  "explain": {
+    "q": "Why shouldn't you give IV adrenaline for a simple allergic reaction?",
+    "check": [
+      "It has caused deaths",
+      "Too much can cause a fast rhythm, very high blood pressure, a heart attack or stroke"
+    ],
+    "rows": [
+      8,
+      9
+    ]
+  },
+  "remember_rows": [
+    [
+      20
+    ],
+    [
+      7
+    ],
+    [
+      22
+    ]
+  ]
+}

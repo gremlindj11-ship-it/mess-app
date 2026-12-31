@@ -1,0 +1,251 @@
+{
+  "topic": "Pulmonary hypertension",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what raises the pressure, the main groups of causes, symptoms and signs, echocardiography, the lung scan for chronic clots, right heart catheterisation and treatment by cause.",
+  "not_covered": "The gaps list referral routes, pregnancy, transplant and end-of-life care.",
+  "idea": "High pressure in the lung arteries makes the right side of the heart work until it weakens. The treatment that saves one patient is wrong for another, so finding the cause comes first.",
+  "idea_rows": [
+    3,
+    19,
+    20
+  ],
+  "predict": {
+    "q": "You find pulmonary hypertension. Which scan is required to rule out old clots?",
+    "opts": [
+      "A ventilation/perfusion scan",
+      "A chest X-ray",
+      "An echocardiogram"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "A ventilation/perfusion lung scan is required to rule out chronic thromboembolic pulmonary hypertension.",
+    "rows": [
+      16
+    ]
+  },
+  "explain": {
+    "q": "Why look for old clots in everyone with pulmonary hypertension?",
+    "check": [
+      "A ventilation/perfusion scan is required to rule them out",
+      "If found, they need lifelong anticoagulation",
+      "If operable, pulmonary endarterectomy is the treatment of choice"
+    ],
+    "rows": [
+      16,
+      27,
+      28
+    ]
+  },
+  "steps": [
+    {
+      "h": "What does it look like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Breathlessness, tiredness, dizziness, chest pain and ankle swelling, often worse with exercise."
+        },
+        {
+          "row": 11,
+          "short": "Later: oedema, distended neck veins, ascites and a big liver, as the right heart fails."
+        },
+        {
+          "row": 10,
+          "short": "Listen for a loud second heart sound and a tricuspid murmur."
+        },
+        {
+          "row": 12,
+          "short": "It is often found late, because so many heart and lung conditions feel the same."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "The first presenting symptoms include dyspnoea on exertion, fatigue and rapid exhaustion."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it, and find why?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 13,
+          "short": "The ECG may show right ventricular strain and right axis deviation."
+        },
+        {
+          "row": 14,
+          "short": "Echo is the screening test, and shows whether the left heart is the reason."
+        },
+        {
+          "row": 15,
+          "short": "Lung function with gas transfer, and blood gases."
+        },
+        {
+          "row": 16,
+          "short": "A ventilation/perfusion scan, to rule out old clots."
+        },
+        {
+          "row": 17,
+          "short": "Right heart catheterisation is the gold standard."
+        },
+        {
+          "row": 18,
+          "short": "In some types, test whether the vessels relax: responders can have a calcium channel blocker."
+        }
+      ],
+      "more": [
+        {
+          "row": 30,
+          "short": "Pulmonary hypertension is defined by a mean pulmonary arterial pressure above 20 mmHg at rest, estimated with right heart catheterisation."
+        }
+      ]
+    },
+    {
+      "h": "What causes it?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Disease of the small lung arteries, left heart disease, lung disease or low oxygen, or old clots."
+        },
+        {
+          "row": 6,
+          "short": "The arterial type goes with connective tissue disease, HIV, congenital heart disease and some drugs."
+        },
+        {
+          "row": 3,
+          "short": "Thick, stiff arteries make the right heart strain, and it can gradually weaken and fail."
+        },
+        {
+          "row": 31,
+          "short": "Most people with the kind caused by old clots have had a pulmonary embolism."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Pulmonary hypertension is high blood pressure in the blood vessels that supply the lungs (the pulmonary arteries)."
+        },
+        {
+          "row": 5,
+          "short": "Pulmonary hypertension associated with left heart disease is the most common type."
+        },
+        {
+          "row": 7,
+          "short": "Most people with chronic thromboembolic pulmonary hypertension have had an acute pulmonary embolism."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "Treat the cause first. It can prevent permanent damage."
+        },
+        {
+          "row": 20,
+          "short": "In left heart disease, treat the heart. Drugs for the arterial type aren't generally recommended."
+        },
+        {
+          "row": 21,
+          "short": "Diuretics help fluid from right heart failure, in the arterial type."
+        },
+        {
+          "row": 22,
+          "short": "Home oxygen if the level is low."
+        },
+        {
+          "row": 27,
+          "short": "Old clots: lifelong anticoagulation."
+        },
+        {
+          "row": 28,
+          "short": "If they are fit for it, surgery to clear the clots (pulmonary endarterectomy) is the treatment of choice."
+        }
+      ]
+    },
+    {
+      "h": "What about the arterial type?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "If the vessels relaxed on testing: high-dose calcium channel blockers."
+        },
+        {
+          "row": 25,
+          "short": "If not, with no other heart or lung disease and at low or intermediate risk: combination therapy from the start."
+        },
+        {
+          "row": 26,
+          "short": "With other heart or lung disease, consider starting with a single drug."
+        },
+        {
+          "row": 23,
+          "short": "ACE inhibitors and beta blockers are not recommended here."
+        }
+      ]
+    },
+    {
+      "h": "What happens without treatment?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 29,
+          "short": "It usually gets worse, and can end in fatal heart failure, so start early."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Pulmonary hypertension",
+          "url": "https://www.nhs.uk/conditions/pulmonary-hypertension/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Rule out old clots with a ventilation/perfusion scan.",
+    "Right heart catheterisation is the gold standard.",
+    "If another condition is causing it, treat that first."
+  ],
+  "remember_rows": [
+    [
+      16
+    ],
+    [
+      17
+    ],
+    [
+      19
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "When to refer to a specialist centre"
+    },
+    {
+      "t": "Pregnancy with pulmonary hypertension"
+    },
+    {
+      "t": "When lung transplant is considered"
+    },
+    {
+      "t": "Palliative and end-of-life care"
+    },
+    {
+      "t": "High-risk disease and drugs given by infusion"
+    }
+  ],
+  "trim": true
+}
