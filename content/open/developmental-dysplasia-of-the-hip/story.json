@@ -1,0 +1,229 @@
+{
+  "topic": "Developmental dysplasia of the hip",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the range of hip abnormalities, risk factors, newborn hip tests, choice of scan, harness treatment and the effects of late diagnosis.",
+  "not_covered": "The gaps list the timing of the scan, ages for closed and open reduction, ultrasound grading and follow-up after treatment.",
+  "idea": "When the ball of the hip doesn't sit properly, the socket tends to flatten. The later it is found, the worse the outcome tends to be.",
+  "idea_rows": [
+    3,
+    28
+  ],
+  "steps": [
+    {
+      "h": "Test the newborn hip",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Barlow: can you push the hip out of joint?"
+        },
+        {
+          "row": 12,
+          "short": "Ortolani: is it already out, and does it clunk back in?"
+        },
+        {
+          "row": 13,
+          "short": "A clunk or felt instability is positive. A click is not significant."
+        },
+        {
+          "row": 14,
+          "short": "Uneven creases are no longer regarded as a positive finding."
+        },
+        {
+          "row": 15,
+          "short": "Newborn ligaments are loose, so a normal hip can test positive and settle by itself."
+        }
+      ]
+    },
+    {
+      "h": "What if it was missed?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 7,
+          "short": "It is not usually painful, so many parents don't realise."
+        },
+        {
+          "row": 9,
+          "short": "Legs of different lengths, one leg dragged when crawling, or a limp when they start to walk."
+        },
+        {
+          "row": 29,
+          "short": "Clues: legs of different lengths, knees at different levels when bent, or a hip that moves out less than the other."
+        },
+        {
+          "row": 10,
+          "short": "A mild one sometimes first shows as hip or groin pain in late childhood, puberty or adulthood."
+        }
+      ]
+    },
+    {
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "If the ball isn't lined up, the socket tends to flatten."
+        },
+        {
+          "row": 32,
+          "short": "It may be linked with breech, girls, a family history, firstborns, a high birth weight and low amniotic fluid."
+        },
+        {
+          "row": 5,
+          "short": "Late breech still counts, even if the baby was turned."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "The UK screen counts: a close relative treated for it early in life, or breech at or after 36 weeks."
+        }
+      ]
+    },
+    {
+      "h": "Which scan?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 16,
+          "short": "An abnormal hip or a risk factor: ultrasound."
+        },
+        {
+          "row": 17,
+          "short": "Twins or more, with any risk factor: scan all of them."
+        },
+        {
+          "row": 18,
+          "short": "In a young baby, use ultrasound. The hip is still mostly cartilage, which X-rays don't show well."
+        },
+        {
+          "row": 19,
+          "short": "Older children and adults: X-ray."
+        }
+      ]
+    },
+    {
+      "h": "Hold it in place",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "It can get better by itself, but most babies need treatment."
+        },
+        {
+          "row": 21,
+          "short": "First: a soft Pavlik harness, left on even for nappy changes and baths."
+        },
+        {
+          "row": 22,
+          "short": "It keeps the hip bent and apart, so the ball sits in the socket."
+        },
+        {
+          "row": 23,
+          "short": "If that fails, or the baby is older: a rigid brace."
+        },
+        {
+          "row": 24,
+          "short": "Surgery is rarely needed."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 27,
+          "short": "Left alone: long-term pain, arthritis and an odd walk."
+        },
+        {
+          "row": 26,
+          "short": "A harness can press on a nerve. In one study it recovered fully once loosened or stopped."
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "Uncommon harness problems: loss of blood supply to the ball, femoral nerve palsy and sore skin."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Developmental dysplasia of the hip",
+          "url": "https://www.nhs.uk/conditions/developmental-dysplasia-of-the-hip/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Barlow pushes a hip out. Ortolani brings it back.",
+    "Clunk: positive. Click: not.",
+    "A Pavlik harness stays on, even in the bath."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "When the hip scan should be done"
+    },
+    {
+      "t": "Ages at which closed or open reduction is chosen"
+    },
+    {
+      "t": "How ultrasound findings are graded"
+    },
+    {
+      "t": "Follow-up after harness treatment"
+    },
+    {
+      "t": "The later repeat of the newborn hip check"
+    }
+  ],
+  "predict": {
+    "q": "At a newborn check, a hip gives a soft click but no clunk. The thigh creases are uneven. Is that a positive test?",
+    "opts": [
+      "No, only a clunk or felt instability counts",
+      "Yes, both are positive signs",
+      "Yes, because of the creases"
+    ],
+    "a": 0,
+    "step": 0,
+    "why": "A clunk or felt instability is positive. Clicks don't count, and uneven creases are no longer a positive finding.",
+    "rows": [
+      13,
+      14
+    ]
+  },
+  "explain": {
+    "q": "What counts as a positive newborn hip test?",
+    "check": [
+      "A clunk or felt instability on Barlow or Ortolani",
+      "Not a routine click",
+      "Not uneven skin creases"
+    ],
+    "rows": [
+      13,
+      14
+    ]
+  },
+  "remember_rows": [
+    [
+      11,
+      12
+    ],
+    [
+      13
+    ],
+    [
+      21
+    ]
+  ],
+  "trim": true
+}
