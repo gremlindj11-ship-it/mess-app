@@ -1,0 +1,5 @@
+row,figure,where,verdict,why
+5,five minutes,pmc8139870 b1.s4,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.043, below 0.15; not sent to the judge"
+40,0.5 mg,pmc12328063 b20.s2,rejected,"gemini: The source states 0.5 mg is an upper limit per dose (up to a total of 0.5 mg), whereas the statement presents it as a fixed recommended dose for adults."
+40,1 mg,pmc12328063 b20.s2,rejected,"gemini: The figure 1 mg in the statement refers to the concentration (1 mg/mL) or a different dose context, whereas the source states a maximum dose of 0.5 mg."
+53,1 mg,pmc12328063 b23.s1,rejected,"gemini: The figure checked is 1 mg, but the source lists 1 mg as an IV dose for cardiac arrest, not the IM dose for anaphylaxis stated in the note."
