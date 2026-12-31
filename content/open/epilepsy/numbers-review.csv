@@ -13,3 +13,5 @@ row,figure,where,verdict,why
 39,5 mg,mhra-antiepileptics-pregnancy b10.s1,rejected,"llama: The source sentence only mentions taking folic acid before pregnancy, not during the first months of pregnancy."
 32,5 minutes,pmc6352402 b3.s3,accepted,two checkers: gemini and llama
 48,5 minutes,pmc3948384 b22.s3,accepted,two checkers: gemini and llama
+37,55 years,mhra-valproate-reproductive-risks b50.s3,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.066, below 0.15; not sent to the judge"
+37,55 years,mhra-valproate-reproductive-risks b55.s1,rejected,"gemini: The source sentence specifies female patients only, whereas the statement implies a broader group including men."
