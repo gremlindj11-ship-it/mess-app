@@ -1,0 +1,196 @@
+{
+  "topic": "Consent",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "open-access articles",
+  "covers": "It covers which risks and options to discuss, how to discuss them, and the limited exceptions.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Consent is more than a signature on a form. It is a conversation that the patient can follow, about the risks and about the other options.",
+  "idea_rows": [
+    2,
+    11,
+    14
+  ],
+  "predict": {
+    "q": "A complication is rare. How do you decide whether to tell the patient about it?",
+    "opts": [
+      "By whether other doctors usually mention it",
+      "By whether this patient would think it matters",
+      "By its percentage alone"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "A risk is material if a reasonable person in the patient's position, or this particular patient, would be likely to attach significance to it.",
+    "rows": [
+      3,
+      4,
+      8
+    ]
+  },
+  "explain": {
+    "q": "Why can a rare risk still need to be discussed?",
+    "check": [
+      "A risk is material if a reasonable person in the patient's position would be likely to find it significant",
+      "So is one that the doctor knows, or should reasonably know, would matter to this patient",
+      "It cannot be reduced to percentages"
+    ],
+    "rows": [
+      3,
+      8
+    ]
+  },
+  "steps": [
+    {
+      "h": "The duty",
+      "pts": [
+        {
+          "row": 2,
+          "short": "After Montgomery, professionals have a duty to take reasonable care to make the patient aware of material risks, and of reasonable alternative or variant treatments."
+        },
+        {
+          "row": 16,
+          "short": "For legally valid consent, the patient needs to be informed in broad terms of the nature of the procedure. This is what separates battery from negligence."
+        }
+      ]
+    },
+    {
+      "h": "Which risks count?",
+      "bridge": "The duty is about material risks, so the word \"material\" carries all the weight.",
+      "pts": [
+        {
+          "row": 3,
+          "short": "A risk is material if a reasonable person in the patient's position, or this particular patient, would be likely to attach significance to it."
+        },
+        {
+          "row": 4,
+          "short": "What decides it is what the patient would think important, no longer whether other doctors would have disclosed it (the Bolam test)."
+        },
+        {
+          "row": 8,
+          "short": "Whether a risk is material under Montgomery cannot be reduced to percentages."
+        },
+        {
+          "row": 10,
+          "short": "Example: a speech and language therapist should have been warned of possible nerve damage from wisdom tooth removal, because of what it would do to their job."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "Under Montgomery, very low percentage risks will likely not be material (a risk of 1 in 100,000 was not), whereas anything in single-digit percentages may well be."
+        }
+      ]
+    },
+    {
+      "h": "Which options?",
+      "bridge": "Risks are judged from the patient's side. The list of options is judged differently.",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Present the clinically appropriate (reasonable) options, including ones you may not prefer. You do not have to present every possible treatment."
+        },
+        {
+          "row": 6,
+          "short": "What counts as reasonable is still decided by the professional test (Bolam, as modified by Bolitho)."
+        },
+        {
+          "row": 7,
+          "short": "Patients have no right in English law to demand treatment, or to be offered options that are professionally unacceptable."
+        }
+      ],
+      "table": {
+        "cap": "Two different tests",
+        "head": [
+          "",
+          "Risks to disclose",
+          "Options to offer"
+        ],
+        "rows": [
+          [
+            "Who decides?",
+            "The reasonable patient, or this patient",
+            "The professional test"
+          ],
+          [
+            "Legal case",
+            "Montgomery",
+            "McCulloch (Bolam, as modified by Bolitho)"
+          ]
+        ],
+        "claims": [
+          3,
+          4,
+          6
+        ],
+        "rule": "Risks are judged by what matters to the patient, and options by the professional test."
+      }
+    },
+    {
+      "h": "How do you say it?",
+      "bridge": "Knowing what to say is not the same as being understood.",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Material risks must be explained in a way that the patient can comprehend, and as part of a dialogue."
+        },
+        {
+          "row": 15,
+          "short": "Patients should not be bombarded with technical information."
+        },
+        {
+          "row": 11,
+          "short": "A signature is not enough. Courts say patients should get a leaflet while they wait, and a further consultation with a meaningful chance to ask questions."
+        }
+      ]
+    },
+    {
+      "h": "The exceptions",
+      "bridge": "The duty to tell is strong, but it is not absolute.",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Montgomery has exceptions: people unable to consent in an emergency, patients with capacity who waive their right to be told, and the therapeutic exception."
+        },
+        {
+          "row": 13,
+          "short": "The therapeutic exception is limited. It applies where telling the patient would, in the professional's reasonable view, be seriously detrimental to their health."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Ask what would matter to this patient, not only how common the risk is.",
+    "Offer the reasonable options, including ones you may not prefer.",
+    "A signature on a form is not informed consent."
+  ],
+  "remember_rows": [
+    [
+      3,
+      8
+    ],
+    [
+      5
+    ],
+    [
+      11
+    ]
+  ],
+  "moves": [
+    {
+      "move": "tell apart",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The three parts of valid consent together: voluntary, informed and with capacity"
+    },
+    {
+      "t": "Ways of giving consent, and changing your mind"
+    },
+    {
+      "t": "Who should take consent"
+    }
+  ]
+}
