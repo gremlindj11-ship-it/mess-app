@@ -1,0 +1,276 @@
+{
+  "topic": "Prednisolone",
+  "shape": "drug",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how prednisolone works, its uses, side effects, bone and stomach protection, cautions, interactions, monitoring and why it is not stopped suddenly.",
+  "not_covered": "The gaps list doses, tapering schedules and the length of treatment that raises risk.",
+  "idea": "Prednisolone switches off genes for inflammation. The same steroid raises sugar, thins bone, and leaves the adrenal glands with no reason to make their own.",
+  "idea_rows": [
+    3,
+    10,
+    11,
+    24
+  ],
+  "predict": {
+    "q": "Someone on long-term prednisolone stops it suddenly and collapses. What has most likely happened?",
+    "opts": [
+      "They are allergic to it",
+      "Their potassium is too high from the tablets",
+      "Their adrenal glands can't make enough cortisol"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "Steroids suppress ACTH, so the adrenal cortex shrinks and releases less cortisol. Stopping abruptly can cause an adrenal crisis.",
+    "rows": [
+      24,
+      27
+    ]
+  },
+  "explain": {
+    "q": "Why can stopping long-term prednisolone suddenly be dangerous?",
+    "check": [
+      "Steroids suppress CRH and ACTH",
+      "The adrenal cortex shrinks and makes less cortisol",
+      "Abrupt withdrawal can cause an adrenal crisis"
+    ],
+    "rows": [
+      24,
+      27
+    ]
+  },
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It binds a receptor that moves into the nucleus and changes which genes are switched on, including those for inflammation."
+        },
+        {
+          "row": 24,
+          "short": "Too much steroid turns off CRH and ACTH. With no signal, the adrenal cortex shrinks and releases less cortisol."
+        }
+      ]
+    },
+    {
+      "h": "When do you use it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Asthma, COPD, allergies, lupus, rheumatoid arthritis, inflammatory bowel disease and eczema."
+        },
+        {
+          "row": 5,
+          "short": "To stop the body rejecting a transplant, or to replace what is missing in Addison's disease."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Prednisolone is a steroid, a type of medicine that helps reduce swelling and inflammation."
+        }
+      ]
+    },
+    {
+      "h": "What goes wrong?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 10,
+          "short": "High blood sugar: less insulin, more resistance to it, and a liver making more glucose."
+        },
+        {
+          "row": 11,
+          "short": "Thin bones: less is built, more is broken down, and the gut takes in less calcium."
+        },
+        {
+          "row": 9,
+          "short": "Cushing's syndrome: weight gain, a puffy face and weak muscles."
+        },
+        {
+          "row": 7,
+          "short": "Low mood, suicidal thoughts, or mania."
+        },
+        {
+          "row": 14,
+          "short": "Glaucoma and cataracts are the most frequent eye changes."
+        },
+        {
+          "row": 8,
+          "short": "Skin changes, peptic ulcers, myopathy and more infections come with long use too."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "Common side effects of prednisolone include anxiety, irritability, a bigger appetite, weight gain, insomnia, headaches, nausea and indigestion."
+        }
+      ]
+    },
+    {
+      "h": "Who needs extra care?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Take care with an untreated infection, heart failure, a recent heart attack, diabetes, epilepsy or past mental health problems."
+        },
+        {
+          "row": 19,
+          "short": "With an NSAID, the risk of a gut ulcer or bleed rises considerably."
+        },
+        {
+          "row": 20,
+          "short": "So anyone on both should have stomach protection, preferably a PPI."
+        },
+        {
+          "row": 17,
+          "short": "It can be used in pregnancy if needed."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "Prednisolone can be taken while breastfeeding, after checking with a doctor first."
+        },
+        {
+          "row": 21,
+          "short": "It may not mix well with erythromycin, rifampicin, insulin, metformin or warfarin."
+        },
+        {
+          "row": 22,
+          "short": "People taking prednisolone should not eat real liquorice, as it can increase the amount of the medicine in the body and the risk of side effects."
+        }
+      ]
+    },
+    {
+      "h": "What do you keep an eye on?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Blood glucose. Tell them the symptoms of diabetes too, such as thirst and passing a lot of urine."
+        },
+        {
+          "row": 15,
+          "short": "Blurred vision: they should report it. Consider an ophthalmologist."
+        },
+        {
+          "row": 12,
+          "short": "A past fragility fracture: start bone protection with the steroid, without waiting for a bone scan."
+        },
+        {
+          "row": 13,
+          "short": "First choices for bones are oral alendronate or risedronate, or zoledronate into a vein."
+        }
+      ]
+    },
+    {
+      "h": "How do you stop it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 25,
+          "short": "They should not stop without talking to a doctor. Stopping suddenly can cause withdrawal or make the illness worse."
+        },
+        {
+          "row": 26,
+          "short": "Coming off too fast: weakness, tiredness, nausea, vomiting, tummy pain and weight loss."
+        },
+        {
+          "row": 27,
+          "short": "An adrenal crisis: low blood pressure, drowsiness, seizures, low sugar and coma."
+        },
+        {
+          "row": 28,
+          "short": "If their adrenals are suppressed, they should take more steroid when ill, and have it by injection if they keep vomiting."
+        }
+      ],
+      "bridge": "The adrenals have been asleep. Don't pull the steroid before they wake up."
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 33,
+          "short": "Taken too much and passed out, stopped breathing, badly struggling to breathe, or having a seizure: 999 or A&E."
+        },
+        {
+          "row": 35,
+          "short": "Addison's disease and suddenly worse, very drowsy or confused, having a seizure or passed out: call 999. It could be an adrenal crisis."
+        },
+        {
+          "row": 34,
+          "short": "An adrenal crisis is an emergency. It is usually treated with a steroid injection."
+        },
+        {
+          "row": 31,
+          "short": "Possible anaphylaxis: call 999."
+        },
+        {
+          "row": 32,
+          "short": "Thoughts of harming themselves, or a serious side effect other than anaphylaxis: call NHS 111."
+        },
+        {
+          "row": 30,
+          "short": "Too much, with new symptoms: a pharmacist as soon as possible, or NHS 111 if they can't. If it was on purpose, NHS 111."
+        },
+        {
+          "row": 29,
+          "short": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Prednisolone",
+          "url": "https://www.nhs.uk/medicines/prednisolone/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Never stop it suddenly after long use.",
+    "Protect the bones and, with an NSAID, the stomach.",
+    "Check the sugar, and ask about mood and eyes."
+  ],
+  "remember_rows": [
+    [
+      25,
+      27
+    ],
+    [
+      12,
+      20
+    ],
+    [
+      23,
+      7,
+      14
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Doses and tapering schedules"
+    },
+    {
+      "t": "How long treatment lasts before adrenal suppression is likely"
+    },
+    {
+      "t": "Age limits for bone protection"
+    },
+    {
+      "t": "How often to check blood glucose"
+    }
+  ],
+  "trim": true
+}
