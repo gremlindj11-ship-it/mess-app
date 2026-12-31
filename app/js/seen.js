@@ -74,6 +74,6 @@ Object.assign(act, {
   seenscore: (n) => { if (!seenCan(n)) return; const x = seenAll().find(y => y.n === n); if (x && !x.w && x.on === seenDay()) seenPut(n, null); else seenPut(n, { on: seenDay(), s: 1 }); render(); const b = [...document.querySelectorAll('.seensc button')].find(y => y.dataset.v === n); if (b) b.focus({ preventScroll: true }); },
   seenlook: (n) => { const c = db.cases.find(x => x.id === ui.logDone); if (!c || !TOPICS.has(n)) return; if (c.s_look === n) delete c.s_look; else if (!lookUps(c).length) c.s_look = n; save(); render(); const b = [...document.querySelectorAll('.ldone [data-a="seenlook"]')].find(y => y.dataset.v === n); if (b) b.focus({ preventScroll: true }); },
   seenoff: (n) => { seenPut(n, null); render(); },
-  seengo: (n) => { const x = seenDue().find(y => y.n === n); if (!x) return render(); if (x.w) return seenStart(n, 1); if (db.topicView === 'ref') { db.topicView = 'story'; save(); } const k = seenStep(n); ui.seen = { n, k }; act.topicopen(n); act.storyjump(k); },
+  seengo: (n) => { const x = seenDue().find(y => y.n === n); if (!x) return render(); if (x.w) return seenStart(n, 1); const k = seenStep(n); ui.seen = { n, k }; act.topicopen(n); act.storyjump(k); },
   seenask: () => { const s = ui.seen; if (s) seenStart(s.n, 0, s.k); }
 });

@@ -13,3 +13,5 @@ Written by Claude on 12 Dec 2026, write-first batch 3b. Claude wrote the story, 
 9. **Which teaching moves, and why?** Cause first in step 1: how germs get into a joint explains the risk factors and why antibiotics treat it (11, 12, 6).
 
 **Statements not used:** rows 5 and 7 (held by the figures check).
+
+**Changed 30 Dec: headings that ask only what the open lines answer.** "Is the joint infected?" is now "Can blood tests settle it?". The answers to the old questions wait behind the "UK practice not checked yet" tap.

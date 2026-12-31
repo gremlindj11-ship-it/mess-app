@@ -57,7 +57,7 @@ export function linesOf(dir) {
   (st.remember || []).forEach(r => add('closing line', r));
   for (const g of st.gaps || []) add('named gap', g.t);
   for (const x of (json(join(dir, 'tricks.json')) || {}).tricks || []) add('memory trick', `${x.trick} / ${x.fact || ''}`);
-  if (st.explain) add('explain it later', `${st.explain.q} ${st.explain.check.join('; ')}`);
+  for (const e of [st.explain, st.explain2]) if (e) add('explain it later', `${e.q} ${e.check.join('; ')}${e.full ? ` / ${e.full}` : ''}`);
   for (const x of (json(join(dir, 'questions.json')) || {}).questions || []) add(`question ${x.id}`, [x.checker_text || x.stem, x.task || '', ...(x.options || []).map(o => `${o.role === 'key' ? 'ANSWER' : 'wrong'}: ${o.t}${o.why ? ` (${o.why})` : ''}`), x.idea || '', x.nugget || ''].join(' / '));
   for (const x of (json(join(dir, 'cards.json')) || {}).cards || []) add(`card ${x.id}`, `${x.front} / ${x.back}`);
   return out.map(l => ({ ...l, id: hash(l.text) }));

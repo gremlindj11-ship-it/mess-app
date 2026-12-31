@@ -9,7 +9,7 @@
 const LK = { open: null, step: '', busy: false, say: '', keys: [], code: '', both: null, saved: 0, raw: null, wait: 0, hook: false };
 const LK_LS = 'mess-locker', LK_CASE = ['cases', 'folders', 'logFolder', 'logGoals'], LK_HOLD = [...LK_CASE, 'reports', 'lastBackup', 'backupLater', 'installLater', 'builtin', 'odOn', 'odOk'], LK_MAX = 1_450_000;
 // Things Mess notes by itself when it is opened. They travel, but on their own they don't count as new work, or two devices would seem to disagree every day.
-const LK_SMALL = ['visitDays', 'lastDay', 'dayUsed', 'firstWork', 'resume', 'opens', 'dayView', 'homeLater', 'topicView', 'learnView', 'introSeen', 'yoUse', 'adapt', 'extrasSeen', 'toured', 'rdKKVoice'];
+const LK_SMALL = ['visitDays', 'lastDay', 'dayUsed', 'firstWork', 'resume', 'opens', 'dayView', 'homeLater', 'topicView', 'learnView', 'introSeen', 'yoUse', 'adapt', 'extrasSeen', 'toured', 'tips', 'rdKKVoice'];
 const lkCan = () => /^https?:$/.test(location.protocol) && !SAMPLE && !inClaude() && !!window.PublicKeyCredential && !!(window.crypto && crypto.subtle) && typeof CompressionStream !== 'undefined';
 const lkGet = () => { try { const o = JSON.parse(localStorage.getItem(LK_LS) || 'null'); return o && typeof o.acc === 'string' ? o : null; } catch (e) { return null; } };
 const lkSet = (o) => { try { if (o) localStorage.setItem(LK_LS, JSON.stringify(o)); else localStorage.removeItem(LK_LS); } catch (e) { } };
@@ -38,6 +38,8 @@ const lkNewCode = () => [...lkRand(25)].map(x => LK_ABC[x & 31]).join('').match(
 const lkReadCode = (s) => { const t = String(s).toUpperCase().replace(/[^0-9A-Z]/g, '').replace(/0/g, 'O').replace(/1/g, 'I'); return t.length === 25 && [...t].every(c => LK_ABC.includes(c)) ? t : ''; };
 async function lkCodeParts(code) { const s = lkTxt(lkReadCode(code)); return { s, id: lk64(await lkFrom(s, 'code-id', 256)), proof: lk64(await lkFrom(s, 'code-proof', 256)) }; }
 // ---- what goes in, and putting it back
+// BEFORE THIS OPENS (LOCKER is "off", and nobody has one): drawings live in this browser's own store (notedraw.js) and are not in here yet, so another
+// device would get a note without its picture. They have to travel like the backup file's `sketches`, and lkTake has to put them in before the notes. tests/locker.test.js stops it opening until then.
 const lkPack = () => { const o = {}, me = lkGet(), hold = me && me.cases ? LK_HOLD.slice(LK_CASE.length) : LK_HOLD; Object.keys(db).sort().forEach(k => { if (!hold.includes(k)) o[k] = k === 'cards' && hold.includes('cases') && Array.isArray(db.cards) ? db.cards.filter(c => !(c && c.from)) : db[k]; }); /* a card made from a ward note stays wherever its note does (looks.js) */ return JSON.stringify(o); };
 const lkSum = async (t) => { const o = JSON.parse(t); LK_SMALL.forEach(k => { delete o[k]; }); return lk64(await crypto.subtle.digest('SHA-256', lkTxt(JSON.stringify(o)))).slice(0, 22); };
 async function lkBlob(K, text, acc) { const b = await lkShut(K, await lkPipe(lkTxt(text), new CompressionStream('gzip')), 'work|' + acc); if (b.length * .75 > LK_MAX) throw lkErr('full'); return b; }
@@ -73,7 +75,7 @@ async function lkSyncNow({ quiet = true } = {}) {
   const me = lkGet(); if (!me || LK.both || SAMPLE) return;
   try {
     const K = await lkKeyGet(); if (!K) throw lkErr('code'); const st = await lkPost('status'); if (!st.in || st.acc !== me.acc) throw lkErr('shut'); LK.keys = st.keys; LK.saved = st.saved;
-    const text = lkPack(), sum = await lkSum(text), changed = sum !== me.sum, hollow = !db.setupDone; // hollow: this device lost its save and started fresh, which must never go over a full locker
+    const text = lkPack(), sum = await lkSum(text), changed = sum !== me.sum, hollow = !db.setupDone || !!db.tips && dayOne(); // hollow: this device lost its save and started fresh, which must never go over a full locker
     if (st.v !== me.v || (changed && hollow)) {
       const got = await lkPost('load'), theirs = await lkUnblob(K, got.blob, me.acc);
       if (changed) { LK.both = { theirs, v: got.v, saved: got.saved }; LK.step = 'both'; lkPaint(); return; }

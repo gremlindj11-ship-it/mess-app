@@ -13,3 +13,5 @@ Written by Claude on 14 Dec 2026, overnight batch. Claude wrote the story, so Cl
 9. **Which teaching moves, and why?** Cause first in step 1: inheritance explains carriers, background-linked risk and newborn screening (2, 16, 17, 7).
 
 **Statements not used:** rows 3 and 8 (held by the figures check).
+
+**Changed 30 Dec: headings that ask only what the open lines answer.** "What is acute chest syndrome?" is now "Acute chest syndrome". The answers to the old questions wait behind the "UK practice not checked yet" tap.

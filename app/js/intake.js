@@ -1,5 +1,5 @@
 // Mess · intake.js · One way in: every file, paste, pack, backup and AI reply passes these checks.
-// Loaded in this order by index.html: store.js, safety.js, intake.js, links.js, ai.js, flow.js, tools.js, intro.js, today.js, practice.js, stats.js, topics.js, story.js, curricula.js, route.js, diagrams.js, placement.js, profile.js, import.js, packs.js, apps.js, boot.js.
+// Loaded in this order by index.html: store.js, safety.js, intake.js, links.js, ai.js, flow.js, tools.js, intro.js, today.js, practice.js, stats.js, topics.js, story.js, curricula.js, route.js, placement.js, profile.js, import.js, packs.js, apps.js, boot.js.
 // All files share one global scope (plain scripts, no build step).
 //
 // The pipeline, in order (each step is one function below):
@@ -14,7 +14,7 @@
 // The student is only asked something when a wrong guess would really hurt (see lecAskUser in import.js).
 
 const INTAKE_LIMITS = {
-  text: 10e6, json: 25e6, doc: 80e6, pdf: 120e6, image: 20e6, audio: 600e6, zip: 300e6,
+  text: 10e6, json: 120e6, doc: 80e6, pdf: 120e6, image: 20e6, audio: 600e6, zip: 300e6,
   zipFiles: 4000, zipUnpacked: 400e6, zipRatio: 250, pdfPages: 300
 };
 const INTAKE_EXT = {

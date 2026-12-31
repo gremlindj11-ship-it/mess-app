@@ -21,3 +21,5 @@ Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilo
 **Statements not used:** 2, 3, 4, 8, 13, 14, 16, 21, 22, 23, 26, 28, 29, 30, 31, 32, 33, 34, 40, 41, 48, 51, 54, 56, 58, 61, 62, 63, 64. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
 
 **Changed 24 Dec, evening,** after a student-style read (an extra read, not a check): public-advice lines reworded or dropped, and points reordered.
+
+**Changed 30 Dec: headings that ask only what the open lines answer.** "Who needs the clot cleared fast?" is now "Treating the clot"; "How dangerous is this one?" is now "Is the right heart struggling?". The answers to the old questions wait behind the "UK practice not checked yet" tap.

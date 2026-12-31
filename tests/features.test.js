@@ -25,7 +25,7 @@ for (const f of F || []) {
 // 14 Dec 2026: every line a pet or the game can say on the front page, not just what shows on load, keeps the page's word rules
 { const NEG = /\b(checked|check|verified|reviewed|accurate|trusted|evidence-based|doctor|clinician|expert)\b/i;
   const said = [];
-  for (const f of ['front-hero.js', 'heartstrings.js']) { const src = fs.readFileSync(path.join(root, f), 'utf8'); for (const m of src.matchAll(/LINES\s*=\s*(\{[^;]*?\}|\[[^;]*?\]);/gs)) said.push(...[...m[1].matchAll(/'((?:[^'\\]|\\.)*)'/g)].map(x => x[1]).filter(x => x.length > 8)); }
+  for (const f of ['front-hero.js', 'heartstrings.js', 'roofrun.js']) { const src = fs.readFileSync(path.join(root, f), 'utf8'); for (const m of src.matchAll(/LINES\s*=\s*(\{[^;]*?\}|\[[^;]*?\]);/gs)) said.push(...[...m[1].matchAll(/'((?:[^'\\]|\\.)*)'/g)].map(x => x[1]).filter(x => x.length > 8)); }
   for (const f of F || []) said.push(f.name, f.line);
   if (said.length < 20) errs.push('could not find the pet and game lines to check: ' + said.length);
   for (const l of said) { if (/!/.test(l)) errs.push('an exclamation mark: ' + l); if (NEG.test(l)) errs.push('a checking word: ' + l); } }

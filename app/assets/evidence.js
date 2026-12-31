@@ -4587,6 +4587,19 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-5887c0fd034084b1",
+      "topic": "Asthma",
+      "step": "mechanism",
+      "text": "In acute severe asthma, a high carbon dioxide level comes from mismatch of ventilation and blood flow, and from tired breathing muscles that ventilate the alveoli too little.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Kostakou E, Kaniaris E, Filiou E et al. Acute Severe Asthma in Adolescent and Adult Patients: Current Perspectives on Assessment and Management. Journal of Clinical Medicine 2019",
+      "source_url": "https://europepmc.org/article/PMC/PMC6780340",
+      "checked_on": "2026-12-23",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-915c12c46867377c",
       "topic": "Asthma",
       "step": "mechanism",
@@ -4609,6 +4622,19 @@ const EVIDENCE = {
       "source": "Article: Hough KP, Curtiss ML, Blain TJ et al. Airway Remodeling in Asthma. Frontiers in Medicine 2020",
       "source_url": "https://europepmc.org/article/PMC/PMC7253669",
       "checked_on": "2026-11-27",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-bfa5f26106f7cd9f",
+      "topic": "Asthma",
+      "step": "mechanism",
+      "text": "An acute asthma attack is usually accompanied by overbreathing (hyperventilation) and a low carbon dioxide level, with respiratory alkalosis.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Vasileiadis I, Alevrakis E, Ampelioti S et al. Acid-Base Disturbances in Patients with Asthma: A Literature Review and Comments on Their Pathophysiology. Journal of Clinical Medicine 2019",
+      "source_url": "https://europepmc.org/article/PMC/PMC6518237",
+      "checked_on": "2026-12-22",
       "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -9116,6 +9142,97 @@ const EVIDENCE = {
       "status": "checked against its source by two AI models that did not write it"
     },
     {
+      "id": "open-40b93080b2a583ef",
+      "topic": "COPD",
+      "step": "mechanism",
+      "text": "In normally functioning lungs, low oxygen in the alveoli or mixed venous blood makes local blood vessels constrict (hypoxic pulmonary vasoconstriction), which redirects blood flow towards ventilated lung and so reduces functional shunting.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Slobod D, Damia A, Leali M et al. Pathophysiology and Clinical Meaning of Ventilation-Perfusion Mismatch in the Acute Respiratory Distress Syndrome. Biology 2022",
+      "source_url": "https://europepmc.org/article/PMC/PMC9855693",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-743f176de06c41c8",
+      "topic": "COPD",
+      "step": "mechanism",
+      "text": "When patients with COPD develop dynamic hyperinflation, during exercise or an exacerbation, breathing in needs greater effort to expand the tidal volume.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: D'Cruz RF, Wilkins D, Jolley CJ. Exercise‐induced dynamic hyperinflation in chronic obstructive pulmonary disease. Experimental Physiology 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13131085",
+      "checked_on": "2026-12-30",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-7695ee5a623cce40",
+      "topic": "COPD",
+      "step": "mechanism",
+      "text": "As haemoglobin becomes saturated with oxygen, it carries less carbon dioxide as a carbamino compound, because carbon dioxide has a greater affinity for deoxygenated than for oxygenated haemoglobin (the Haldane effect).",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Mallat J, Jozwiak M, Orozco N et al. Use of CO 2 -derived variables in critically ill patients. Annals of Intensive Care 2025",
+      "source_url": "https://europepmc.org/article/PMC/PMC12463780",
+      "checked_on": "2026-12-30",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-9cdf0461002631a6",
+      "topic": "COPD",
+      "step": "mechanism",
+      "text": "In COPD, dynamic hyperinflation occurs when there is not enough time to empty the lungs before the next breath, so gas is trapped and more air is left at the end of each breath out; faster breathing during exercise makes this worse.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: D'Cruz RF, Wilkins D, Jolley CJ. Exercise‐induced dynamic hyperinflation in chronic obstructive pulmonary disease. Experimental Physiology 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13131085",
+      "checked_on": "2026-12-30",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-a08f5bb03426404f",
+      "topic": "COPD",
+      "step": "mechanism",
+      "text": "Oxygen therapy can raise arterial carbon dioxide in patients with COPD; proposed mechanisms include less hypoxic drive to breathe, which decreases ventilation, and release of hypoxic pulmonary vasoconstriction, which worsens ventilation-perfusion mismatch and increases alveolar dead space.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Pilcher J, Thayabaran D, Ebmeier S et al. The effect of 50% oxygen on PtCO 2 in patients with stable COPD, bronchiectasis, and neuromuscular disease or kyphoscoliosis: randomised cross-over trials. BMC Pulmonary Medicine 2020",
+      "source_url": "https://europepmc.org/article/PMC/PMC7203892",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-afbd5edb4f51270d",
+      "topic": "COPD",
+      "step": "mechanism",
+      "text": "In COPD, airflow out of the lungs is limited because airway resistance is raised, and in emphysema the loss of elastic recoil also reduces the pressure that drives air out.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: D'Cruz RF, Wilkins D, Jolley CJ. Exercise‐induced dynamic hyperinflation in chronic obstructive pulmonary disease. Experimental Physiology 2026",
+      "source_url": "https://europepmc.org/article/PMC/PMC13131085",
+      "checked_on": "2026-12-30",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-b0a2e1c123551a12",
+      "topic": "COPD",
+      "step": "mechanism",
+      "text": "In acute hypercapnic respiratory failure, including in an acute exacerbation of COPD, a high carbon dioxide level lowers the ratio of bicarbonate to arterial carbon dioxide, leading to acidaemia.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Trethewey SP, Edgar RG, Turner AM et al. Ward-Based Non-Invasive Ventilation in Acute Exacerbations of COPD: A Narrative Review of Current Practice and Outcomes in the UK. Healthcare 2018",
+      "source_url": "https://europepmc.org/article/PMC/PMC6315392",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
       "id": "open-bc4a64da97b6993a",
       "topic": "COPD",
       "step": "mechanism",
@@ -9125,6 +9242,19 @@ const EVIDENCE = {
       "source": "Article: Rodrigues SdO, da Cunha CMC, Soares GMV et al. Mechanisms, Pathophysiology and Currently Proposed Treatments of Chronic Obstructive Pulmonary Disease. Pharmaceuticals 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8539950",
       "checked_on": "2026-11-27",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-c3472ecfefe373a7",
+      "topic": "COPD",
+      "step": "mechanism",
+      "text": "In hypercapnia induced by too much oxygen, one mechanism is the Haldane effect, which raises arterial carbon dioxide; patients with severe COPD cannot bring it back to normal because they are unable to increase their ventilation.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Vasileiadis I, Alevrakis E, Ampelioti S et al. Acid-Base Disturbances in Patients with Asthma: A Literature Review and Comments on Their Pathophysiology. Journal of Clinical Medicine 2019",
+      "source_url": "https://europepmc.org/article/PMC/PMC6518237",
+      "checked_on": "2026-12-22",
       "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -9151,6 +9281,19 @@ const EVIDENCE = {
       "source": "Article: Rodrigues SdO, da Cunha CMC, Soares GMV et al. Mechanisms, Pathophysiology and Currently Proposed Treatments of Chronic Obstructive Pulmonary Disease. Pharmaceuticals 2021",
       "source_url": "https://europepmc.org/article/PMC/PMC8539950",
       "checked_on": "2026-11-27",
+      "jurisdiction": "unknown",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-fb3be78a559cd19c",
+      "topic": "COPD",
+      "step": "mechanism",
+      "text": "The older view that patients with chronic COPD and hypercapnia breathe only on hypoxic drive, because their drive from carbon dioxide is blunted, was not confirmed by later studies, mainly in patients with COPD.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Vasileiadis I, Alevrakis E, Ampelioti S et al. Acid-Base Disturbances in Patients with Asthma: A Literature Review and Comments on Their Pathophysiology. Journal of Clinical Medicine 2019",
+      "source_url": "https://europepmc.org/article/PMC/PMC6518237",
+      "checked_on": "2026-12-22",
       "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     },
@@ -9217,6 +9360,19 @@ const EVIDENCE = {
       "source_url": "https://europepmc.org/article/PMC/PMC8539950",
       "checked_on": "2026-11-27",
       "jurisdiction": "LMIC",
+      "status": "checked against its source by two AI models that did not write it"
+    },
+    {
+      "id": "open-180f2d7462111234",
+      "topic": "COPD",
+      "step": "side effects",
+      "text": "The major clinical benefit of inhaled corticosteroids (ICS) in COPD is a ~25% reduction in exacerbations in frequent or severe exacerbators, with no significant benefits in terms of lung function or mortality; ICS-containing regimens are associated with a higher risk of pneumonia vs. single or dual long-acting bronchodilator therapy, as well as a higher risk of oropharyngeal candidiasis, mycobacterial infections and upper respiratory tract infections.",
+      "population": "",
+      "numbers": "",
+      "source": "Article: Quint JK, Ariel A, Barnes PJ. Rational use of inhaled corticosteroids for the treatment of COPD. NPJ Primary Care Respiratory Medicine 2023",
+      "source_url": "https://europepmc.org/article/PMC/PMC10366209",
+      "checked_on": "2026-12-22",
+      "jurisdiction": "unknown",
       "status": "checked against its source by two AI models that did not write it"
     }
   ],

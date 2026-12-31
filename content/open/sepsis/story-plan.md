@@ -23,3 +23,5 @@ Rewritten by Claude on 24 Dec 2026 (first version 15 Dec). Claude wrote the stor
 **Statements not used:** 2, 4, 6, 7, 10, 11, 14, 18, 19, 21, 26, 39, 46, 47, 54, 56, 57. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
 
 **Changed 24 Dec, evening,** after a student-style read (an extra read, not a check): public-advice lines reworded or dropped, and points reordered.
+
+**Changed 30 Dec: headings that ask only what the open lines answer.** "Which fluid, and what if it is not enough?" is now "Supporting the blood pressure". The answers to the old questions wait behind the "UK practice not checked yet" tap.

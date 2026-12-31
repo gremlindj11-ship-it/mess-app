@@ -11,7 +11,7 @@ const OPEN_AT_LOAD = new Map(Object.entries(typeof STORIES === 'object' && STORI
 // lines, and "Go deeper" and "Your version" copied them). frozenCopy(text) says whether a piece of text holds such a
 // line, using hashes only: a whole line or sentence of 6+ words, or 2 different runs of 5 words in a row (the rule
 // MAP.md gives). norm and hash must stay exactly as in tools/frozen-marks.mjs; tests/frozen-marks-gate.test.js pins them.
-// If the fingerprints did not load, it says yes to everything: nothing from the student's notes goes to an AI.
+// If the fingerprints did not load, it says yes to everything: a card that might hold one stays out of a shared pack.
 const FM_GREEK = { 'α': 'alpha', 'β': 'beta', 'γ': 'gamma', 'δ': 'delta', 'ε': 'epsilon', 'κ': 'kappa', 'λ': 'lambda', 'μ': 'mu', 'µ': 'mu', 'π': 'pi', 'σ': 'sigma', 'τ': 'tau', 'ω': 'omega', 'ß': 'ss', 'æ': 'ae', 'œ': 'oe', 'ø': 'o', 'ł': 'l', 'đ': 'd', 'þ': 'th' };
 const fmNorm = (s) => String(s || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[\u00ad\u200b-\u200d\u2060\ufeff]/g, '')
   .toLowerCase().replace(/[αβγδεκλμµπστωßæœøłđþ]/g, c => FM_GREEK[c]).replace(/[^a-z0-9]+/g, ' ').trim();

@@ -8,7 +8,8 @@
 // - No score, timer, rank, streak or level. The handover says what was seen and what is worth a recap.
 // - The buddy is in the corridor and at handover only, says personality lines only, and never reacts to an answer.
 // - One record: answers go through itemLogged() (steps.js), so a miss marks that step in its topic.
-// - On the device. db.oncall keeps only the last shift size and topics picked. The shift itself lives in memory (ui.oc).
+// - On the device. db.oncall keeps only the last shift size and topics picked. The shift itself lives in memory (ui.oc), with a copy
+//   in this tab (sessionStorage) so a reload, or a phone dropping the page, brings it back.
 // - Shown only when there is checked content: no topic with agreed questions, no On call in Practise.
 
 const OC_SIZES = [['quick', 'Quick', 2, '2 beds'], ['steady', 'Steady', 3, '3 beds'], ['night', 'Night', 4, '4 beds, lights low']];
@@ -95,19 +96,19 @@ function ocToWard() {
 // ---------- the four screens
 function ocStart() {
   const p = ocPrefs(), all = ocTopics(), size = OC_SIZES.find(s => s[0] === p.size), have = p.topics.flatMap(n => itemsOf(n).qs).length, beds = Math.min(size[2], have);
-  return `<div class="oc ocstart"><h1 style="font:600 24px/1.25 Geist,sans-serif;letter-spacing:0;margin:8px 0 12px" tabindex="-1" id="octop">On call</h1><p class="m" style="margin:0 0 14px">A short shift on a ward. Each bed is one decision. No score and no clock.</p>
-<h3 class="lh" id="ocsizeh">Shift</h3><div class="row occhips" role="group" aria-labelledby="ocsizeh">${OC_SIZES.map(([k, l, , d]) => `<button class="btn sm ocsize" data-a="ocsize" data-v="${k}" aria-pressed="${p.size === k}"><span>${l}</span><small>${d}</small></button>`).join('')}</div>
+  return `<div class="oc ocstart"><h1 style="font:600 24px/1.25 Outfit,sans-serif;letter-spacing:0;margin:8px 0 12px" tabindex="-1" id="octop">On call</h1><p class="m" style="margin:0 0 14px">A short shift on a ward. Each bed is one decision. No score and no clock.</p>
+<h3 class="lh" aria-level="2" id="ocsizeh">Shift</h3><div class="row occhips" role="group" aria-labelledby="ocsizeh">${OC_SIZES.map(([k, l, , d]) => `<button class="btn sm ocsize" data-a="ocsize" data-v="${k}" aria-pressed="${p.size === k}"><span>${l}</span><small>${d}</small></button>`).join('')}</div>
 <div class="row" style="margin-top:14px"><button class="btn pri" data-a="ocgo">Start the shift</button></div>
 ${OC_PIC}${ocFixes()}
 <details class="dd octops" id="octops"${ui.ocTops ? ' open' : ''}><summary class="tlink" id="octopich">Topics: ${p.topics.length === all.length ? 'all' : p.topics.length} ▾</summary><div class="row occhips" role="group" aria-labelledby="octopich">${all.map(n => `<button class="btn sm" data-a="octopic" data-v="${esc(n)}" aria-pressed="${p.topics.includes(n)}">${esc(n)}</button>`).join('')}</div></details>
-<h3 class="lh" id="ocevh">What can happen</h3><div class="row occhips" role="group" aria-labelledby="ocevh">${OC_EVENTS.filter(([k]) => k !== 'call' || ocOther(p.topics).length).map(([k, l, d]) => `<button class="btn sm ocsize" data-a="ocev" data-v="${k}" aria-pressed="${!!p[k]}"><span>${l}</span><small>${d}</small></button>`).join('')}</div>
+<h3 class="lh" aria-level="2" id="ocevh">What can happen</h3><div class="row occhips" role="group" aria-labelledby="ocevh">${OC_EVENTS.filter(([k]) => k !== 'call' || ocOther(p.topics).length).map(([k, l, d]) => `<button class="btn sm ocsize" data-a="ocev" data-v="${k}" aria-pressed="${!!p[k]}"><span>${l}</span><small>${d}</small></button>`).join('')}</div>
 <p class="s m" id="ocnote" role="status" style="margin:10px 0 14px">${beds < size[2] ? `${plural(beds, 'bed', 'beds')} this time: that is every checked question in what you picked. ` : ''}A missed decision comes back once. Only topics with checked questions are here.</p></div>`;
 }
 const ocTitle = (b, i) => b.call ? 'Phone · Ward 7' : `Bed ${i + 1}${b.name ? ' · ' + esc(b.name) : ''}`;
 function ocWard() {
   const O = ui.oc, pts = ocPts(O), left = pts.filter(b => b.state !== 'done').length, name = OC_SIZES.find(s => s[0] === O.size)[1];
   const bed = (b, i) => { const inner = `<canvas class="ocbedpic" data-ocbed="${i}" width="40" height="24" aria-hidden="true"></canvas><b>${ocTitle(b, i)}</b>${O.news === i ? '<span class="s ocnew">Just admitted</span>' : ''}${b.log.length ? `<span class="tag">${esc(b.q.n)}</span>` : ''}<span class="s ocst">${OC_STATE[b.state]}</span>`; return ocReady(b) ? `<button class="ocbed ${b.state}" data-a="ocbed" data-v="${i}">${inner}</button>` : `<div class="ocbed ${b.state}">${inner}</div>`; };
-  return `<div class="oc ocward${O.size === 'night' ? ' ocnight' : ''}"><h1 style="font:600 24px/1.25 Geist,sans-serif;letter-spacing:0;margin:8px 0 12px" tabindex="-1" id="octop">${name} shift</h1><p class="m" style="margin:0 0 12px">${left} of ${pts.length} patients still with you. See anyone who is waiting or back.</p>
+  return `<div class="oc ocward${O.size === 'night' ? ' ocnight' : ''}"><h1 style="font:600 24px/1.25 Outfit,sans-serif;letter-spacing:0;margin:8px 0 12px" tabindex="-1" id="octop">${name} shift</h1><p class="m" style="margin:0 0 12px">${left} of ${pts.length} patients still with you. See anyone who is waiting or back.</p>
 ${ocPet(O.rang >= 0 ? 'ask' : 'idle', O.rang >= 0 ? ocLine('bell', O.rang + 1) : ocLine('start'))}
 ${O.ring ? `<div class="card ocring" id="ocring" role="status"><p style="margin:0 0 8px"><b>The phone.</b> Ward 7 would like a second opinion.</p><div class="row" style="gap:8px"><button class="btn sm pri" data-a="ocanswer">Answer it</button><button class="btn sm" data-a="ocletring">Let it ring</button></div></div>` : ''}
 ${OC_PIC}
@@ -117,27 +118,38 @@ ${OC_PIC}
 function ocBedHTML() {
   const O = ui.oc, b = O.beds[O.cur], x = b.q, ans = O.pick !== null, hide = x.first && !O.shown && !ans, k = stepOf(x.n, x.step);
   const more = ans && k >= 0 ? `<details class="dd ddinline ocmore"><summary class="tlink">Learn more about this</summary><p class="s m" style="margin:8px 0">${esc(x.n)} › ${esc(x.step)}</p>${stepBodyHTML(x.n, k)}</details>` : '';
-  return `<div class="oc ocbedview"><div class="row ochead"><h1 style="font:600 24px/1.25 Geist,sans-serif;letter-spacing:0;margin:0" tabindex="-1" id="octop">${ocTitle(b, O.cur)}</h1>${ans ? `<span class="tag">${esc(x.n)}</span>` : ''}${O.look ? '<span class="s m">Another look</span>' : ''}${typeof sugBtn === 'function' ? sugBtn(x.n, 'q.' + x.id, 'question') : ''}</div>
-<div class="occard" id="occard">${stAsk(x, ans)}${hide ? `<p class="s m" style="margin:0 0 8px">Answer it in your head first.</p><div class="row"><button class="btn sm pri" data-a="ocshow">Show the options</button></div>` : x.opts.map((o, i) => `<button class="opt ${ans && i === x.a ? 'ok' : ''} ${ans && i === O.pick && i !== x.a ? 'no' : ''}" data-a="ocpick" data-v="${i}"${ans ? ' aria-disabled="true"' : ''}>${'ABCDE'[i]}. ${esc(o)}</button>`).join('')}
-${ans ? `<div class="card" id="ocfb" role="status" tabindex="-1" style="margin-top:8px">${qxWords(x)}${esc(x.idea)}${O.pick !== x.a && x.why[O.pick] ? `<p class="s" style="margin:8px 0 0"><b>Why not ${'ABCDE'[O.pick]}:</b> ${esc(x.why[O.pick])}</p>` : ''}</div><p class="s m stchk">${STEP_CHECKED}</p>` : ''}</div>
+  return `<div class="oc ocbedview"><div class="row ochead"><h1 style="font:600 24px/1.25 Outfit,sans-serif;letter-spacing:0;margin:0" tabindex="-1" id="octop">${ocTitle(b, O.cur)}</h1>${ans ? `<span class="tag">${esc(x.n)}</span>` : ''}${O.look ? '<span class="s m">Another look</span>' : ''}${typeof sugBtn === 'function' ? sugBtn(x.n, 'q.' + x.id, 'question') : ''}</div>
+<div class="occard" id="occard">${stAsk(x, ans)}${hide ? `<p class="s m" style="margin:0 0 8px">Answer it in your head first.</p><div class="row"><button class="btn sm pri" data-a="ocshow">Show the options</button></div>` : x.opts.map((o, i) => `<button class="opt ${ans && i === x.a ? 'ok' : ''} ${ans && i === O.pick && i !== x.a ? 'no' : ''}" data-a="ocpick" data-v="${i}"${optSay(o, i, x.a, ans ? O.pick : null)}>${'ABCDE'[i]}. ${esc(o)}</button>`).join('')}
+${ans ? `<div class="card" id="ocfb" role="status" tabindex="-1" style="margin-top:8px">${qxWords(x)}${whyOk(x.a, x.idea)}${esc(x.idea)}${O.pick !== x.a && x.why[O.pick] ? `<p class="s" style="margin:8px 0 0"><b>Why not ${'ABCDE'[O.pick]}:</b> ${esc(x.why[O.pick])}</p>` : ''}</div><p class="s m stchk">${STEP_CHECKED}</p>` : ''}</div>
 ${more}${ans ? `<div class="row" style="margin-top:12px"><button class="btn pri" data-a="ocback">Back to the ward</button></div>` : `<div class="row" style="margin-top:12px"><button class="btn sm" data-a="ocback">Back to the ward</button></div>`}</div>`;
 }
 function ocHandover() {
   const O = ui.oc, seen = ocPts(O).filter(b => b.log.length), calls = O.beds.filter(b => b.call && b.log.length).length, dec = O.beds.reduce((a, b) => a + b.log.length, 0), miss = O.beds.filter(b => b.log.some(l => !l.ok)), unseen = ocPts(O).length - seen.length;
   const pool = O.topics.flatMap(n => itemsOf(n).qs), notMet = pool.filter(q => !(itemLog()[itemKey(q.n, q.id)] || []).length).length;
   const recap = [...new Map(miss.map(b => [b.q.n + '|' + b.q.step, b.q])).values()].filter(q => stepOf(q.n, q.step) >= 0);
-  return `<div class="oc ochand"><h1 style="font:600 24px/1.25 Geist,sans-serif;letter-spacing:0;margin:8px 0 12px" tabindex="-1" id="octop">Handover</h1>
+  return `<div class="oc ochand"><h1 style="font:600 24px/1.25 Outfit,sans-serif;letter-spacing:0;margin:8px 0 12px" tabindex="-1" id="octop">Handover</h1>
 ${ocPet('cheer', ocLine('done'))}
 <p id="ocsum" style="margin:0 0 6px">${seen.length || calls ? `${seen.length ? `You followed ${plural(seen.length, 'patient', 'patients')}${calls ? ' and took a call from Ward 7:' : ' through'}` : 'You took a call from Ward 7:'} ${plural(dec, 'decision', 'decisions')}.${miss.length ? ' ' + miss.length + ' worth a recap.' : ''}` : 'Nobody was seen on this shift.'}</p>
 <p class="s m" style="margin:0 0 12px">${unseen ? plural(unseen, 'patient', 'patients') + ' not seen: they will be on a later shift. ' : ''}Not met yet: ${notMet} of ${pool.length}.</p>
-${recap.length ? `<h3 class="lh">Worth a recap</h3><div class="ocrecap">${recap.map(q => `<button class="btn sm" data-a="ocstep" data-v="${esc(q.n)}|${stepOf(q.n, q.step)}">Open ${esc(q.n)} › ${esc(q.step)}</button>`).join('')}</div>` : ''}
+${recap.length ? `<h3 class="lh" aria-level="2">Worth a recap</h3><div class="ocrecap">${recap.map(q => `<button class="btn sm" data-a="ocstep" data-v="${esc(q.n)}|${stepOf(q.n, q.step)}">Open ${esc(q.n)} › ${esc(q.step)}</button>`).join('')}</div>` : ''}
 ${O.fixed && typeof restoreState === 'function' && restoreState('ward', O.fixed).n === O.fixed && restoreState('ward', O.fixed).last ? `<p class="gfixed" id="ocfixed">Fixed while you worked: ${esc(restoreState('ward', O.fixed).last.name)}.</p>` : ''}${ocFixes()}
 <div class="row" style="margin-top:16px"><button class="btn pri" data-a="ocagain">Another shift</button></div></div>`;
 }
+// The copy: beds point at their question by topic and id, so the words always come from the checked bank. Anything odd in it and there is no shift.
+const OC_AT = 'mess-oncall', ocQ = (r) => Array.isArray(r) && itemsOf(String(r[0])).qs.find(q => q.id === r[1]);
+function ocKeep(O) { try { if (O && O.stage !== 'start') sessionStorage.setItem(OC_AT, JSON.stringify(O, (k, v) => k === 'q' && v && v.stem ? [v.n, v.id] : v)); else sessionStorage.removeItem(OC_AT); } catch (e) { } }
+function ocLeft() {
+  try {
+    const O = JSON.parse(sessionStorage.getItem(OC_AT)); if (!O || O.key !== KEY || !['ward', 'bed', 'handover'].includes(O.stage) || !O.beds.length) return null;
+    for (const b of O.ring ? [...O.beds, O.ring] : O.beds) if (!(b.q = ocQ(b.q)) || b.log && !Array.isArray(b.log)) return null;
+    return O.stage === 'bed' && !O.beds[O.cur] ? null : O;
+  } catch (e) { return null; }
+}
 function oncall() {
   if (!ocOn()) return '<p class="m">On call opens when a topic has checked questions.</p>';
+  if (ui.oc === undefined) ui.oc = ocLeft();
   if (ui.oc && ui.oc.key !== KEY) ui.oc = null; // a shift belongs to the data it was dealt from (the sample, or your own Mess)
-  const O = ui.oc; setTimeout(ocDraw, 0);
+  const O = ui.oc; setTimeout(ocDraw, 0); ocKeep(O);
   return !O || O.stage === 'start' ? ocStart() : O.stage === 'ward' ? ocWard() : O.stage === 'bed' ? ocBedHTML() : ocHandover();
 }
 // The pictures: the ward, and a corner of it on each bed's button (both drawn by game/ward.js). Nothing moves by itself.
@@ -165,5 +177,5 @@ Object.assign(act, {
   ocback: () => { const O = ui.oc; if (!O) return; ocToWard(); ocShow(); },
   ocend: () => { const O = ui.oc; if (!O) return; O.stage = 'handover'; O.cur = -1; ocCount(); ocShow(); },
   ocagain: () => { ui.oc = null; ocShow(); },
-  ocstep: (v) => { const k = String(v).lastIndexOf('|'), n = String(v).slice(0, k), s = +String(v).slice(k + 1); if (!TOPICS.has(n) || !(s >= 0)) return; if (db.topicView === 'ref') { db.topicView = 'story'; save(); } go('Topics'); act.topicopen(n); if (act.storyjump) act.storyjump(s); }
+  ocstep: (v) => { const k = String(v).lastIndexOf('|'), n = String(v).slice(0, k), s = +String(v).slice(k + 1); if (!TOPICS.has(n) || !(s >= 0)) return; go('Topics'); act.topicopen(n); if (act.storyjump) act.storyjump(s); }
 });

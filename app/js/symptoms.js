@@ -147,7 +147,7 @@ const symIndex = () => `<p class="s m" style="margin:0 0 10px">Pick a symptom to
 Object.assign(act, {
   symopen: (v) => { if (!symGet(v)) return; ui.topic = ui.ptopic = ui.citem = ui.tform = ui.tnew = null; ui.note = ''; ui.tsym = v; ui.askOpen = false; if (ui.page === 'Topics') { ui.fresh = true; window.scrollTo(0, 0); render(); } else { go('Topics'); } },
   symback: () => { ui.tsym = null; ui.tq = ''; ui.tview = 's'; window.scrollTo(0, 0); render(); },
-  symstep: (v) => { const i = String(v).lastIndexOf('|'), n = String(v).slice(0, i), k = +String(v).slice(i + 1); if (!TOPICS.has(n) || !(k >= 0)) return; if (db.topicView === 'ref') { db.topicView = 'story'; save(); } act.topicopen(n); act.storyjump(k); }
+  symstep: (v) => { const i = String(v).lastIndexOf('|'), n = String(v).slice(0, i), k = +String(v).slice(i + 1); if (!TOPICS.has(n) || !(k >= 0)) return; act.topicopen(n); act.storyjump(k); }
 });
 // Going anywhere else closes the symptom; the browser's Back button brings it back by its address (route.js).
 ['topicopen', 'practiceopen', 'curopen', 'tnew', 'topicsall', 'topicsarea', 'go'].forEach(k => { const f = act[k]; if (typeof f === 'function') act[k] = (v) => { ui.tsym = null; return f(v); }; });

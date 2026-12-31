@@ -1,13 +1,13 @@
 // offline.js: what works without a signal, in one list for the app (Profile) and help.html, so the two never drift.
 // help.html loads this file too and fills #offline-list, so keep it plain: no app helpers.
 const OFFLINE_WORKS = [
-  'Topics, stories, notes and diagrams in Mess',
+  'Topics and stories in Mess',
   'Questions and cards, with your answers and scores',
   'Everything you have made: notes, cards, questions, cases and your plan',
   'Home, How it’s going, Placement, and downloading a backup'
 ];
 const OFFLINE_NEEDS = [
-  'Answers from an online AI: in the ?, Teach me, the OSCE patient, the consultant and explanations (an AI running on your own computer still works)',
+  'Answers from an online AI: in the ?, the OSCE patient, the consultant and explanations (an AI running on your own computer still works)',
   'Links to other sites',
   'Connecting your apps (calendar, email, files)',
   'Downloading packs',

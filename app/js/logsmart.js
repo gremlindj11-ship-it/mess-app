@@ -25,7 +25,7 @@ const DOING = new RegExp(`\\b(did|do|done|got|took|put in|inserted|placed|perfor
 const ROLE_WORDS = [
   ['learn', /\b(next time|should have|would do differently|i('ll| will) (remember|try)|learn(ed|t)|reali[sz]ed|take[- ]?away|reminded me|i felt|i was (really |very |so |quite |a bit )?(nervous|worried|pleased|unsure|proud|anxious)|i should|need (more )?(to )?practi[sc]e)\b/i],
   ['look', /\b(look(ing)? (it |this |that )?up|read (up )?(on|about)|revise|find out|ask (someone |them |my \w+ )?about|not sure (why|what|how|if)|didn'?t know)\b/i],
-  ['fb', /\b(feedback|told me|said (i|my|that i)|advised me|suggested i|signed (it |me )?off|praised|well done|scored (well|\d))\b/i],
+  ['fb', /\b(feedback|told me (that )?(i|to|my)\b|said (i|my|that i)|advised me|suggested i|signed (it |me )?off|praised|well done|scored (well|\d))\b/i],
   ['ice', /\b(worried (about|that|it|he|she|they)|concern(s|ed)?|expect(s|ing|ations?)|wants? to know|hop(es|ing) (for|to))\b/i],
   ['plan', /\b(the plan|plan (is|was|to)|start(ed)? (on|him|her|them)|refer(red|ral)?|admit|admitted (to|under|for)|discharged?|treat(ed|ment)|prescribed|follow[- ]up|booked|awaiting|for (an? )?(ct|mri|scan|theatre|surgery|x-?ray)|given (iv|oral|fluids|antibiotics))\b/i],
   ['dx', /(^|\s)\?\s?[a-z]|\b(impression|differentials?|diagnosis (is|was|of)|diagnosed|(most )?likely|(we|i|they|he|she|consultant|registrar|team) (think|thinks|thought) (it'?s|this is|it is|it was|this was|he has|she has|they have)|working diagnosis)\b/i],
@@ -69,10 +69,12 @@ const KIND_SURE = {
   case: /\b(\d{1,3} ?(m|f|yo|y\/o|year[- ]old)|[mf] ?\d{2}|clerk(ed|ing)|present(ed|ing) with|hpc|pmh)\b/i,
   went: /\b(watched|saw|assisted( with| in)?|observed)\b[^.;]{0,30}\b(\w{3,}(ectomy|oscopy|ostomy|otomy|plasty)|delivery|c-section|caesarean|operation|surgery)\b|(^|\b(in|at|during|to|to the|in the|from) )(\w+ ){0,2}(clinics?|theatres?|ward rounds?|on[- ]?calls?|teaching|mdt|home visits?|lecture|seminar|tutorial)\b/i
 };
+// "Got it wrong on the ward round, look up" is something to go back to: the ward round is only where it happened (30 Dec 2026).
+const MISSED = /\b((got|get)\b[^.;]{0,60}\bwrong|didn[’']?t know\b[^.;]{0,60}?) (on|in|at|during) /i;
 function kindsGuess(t) {
   // Where a patient is being sent isn't somewhere the student went.
   // "Bloods back, CRP 120" is a result, not something the student did.
-  const g = kindGuess(t), first = g === 'skill' && !DOING.test(t) && kindGuess(t.replace(/\b(bloods|blood (gas|glucose|sugar)|obs|news2?|fluids|ecgs?|abgs?|peak flow|urine dip|spirometry)\b/gi, '')) !== 'skill' ? 'note' : g, here = logBits(t).filter(b => b.role !== 'plan' && b.role !== 'look').map(b => b.t).join('. '), said = (k) => k === 'went' ? here : t, sure = ['case', 'assess', 'skill', 'went', 'reflect'].filter(k => KIND_SURE[k].test(said(k))), on = sure.length ? sure : [first];
+  const g = kindGuess(t), first = g === 'skill' && !DOING.test(t) && kindGuess(t.replace(/\b(bloods|blood (gas|glucose|sugar)|obs|news2?|fluids|ecgs?|abgs?|peak flow|urine dip|spirometry)\b/gi, '')) !== 'skill' ? 'note' : g, here = logBits(t).filter(b => b.role !== 'plan' && b.role !== 'look').map(b => b.t).join('. '), said = (k) => k === 'went' ? here : t, sure = ['case', 'assess', 'skill', 'went', 'reflect'].filter(k => KIND_SURE[k].test(said(k))), all = sure.length ? sure : [first], on = all.join() === 'went' && MISSED.test(t) && !/\b(went|sat in|joined|attended|watched|saw|observed|assisted)\b/i.test(t) ? ['note'] : all;
   return { on, maybe: KIND_WORDS.filter(([k, re]) => !on.includes(k) && re.test(said(k))).map(([k]) => k) };
 }
 

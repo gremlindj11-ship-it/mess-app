@@ -26,10 +26,25 @@ const logLine = (c) => [c.kind && kindsOf(c).map(k => KINDS[k][0]).join(' + '), 
 
 // ---------- the box
 // What is typed but not saved lives in its own place on this device, so a closed tab loses nothing, and it is never in a backup or a locker.
-const LOG_KEY = 'medos.logdraft';
+const LOG_KEY = 'medos.logdraft', OLD_KEY = 'medos.logold';
 const LOG0 = () => ({ t: '', kinds: null, moves: {}, on: '', folder: null, did: 'did', sign: false });
 let LOGD = (() => { try { const o = JSON.parse(localStorage.getItem(LOG_KEY)); return o && typeof o.t === 'string' ? { ...LOG0(), ...o, moves: o.moves && typeof o.moves === 'object' ? o.moves : {} } : LOG0(); } catch (e) { return LOG0(); } })();
-const logKeep = () => { try { if (LOGD.t) localStorage.setItem(LOG_KEY, JSON.stringify(LOGD)); else localStorage.removeItem(LOG_KEY); } catch (e) {} };
+// Words left unsaved for half an hour are no longer what is being written: they wait under an empty box, with Put back and Delete, so nobody has
+// to clear old words before a new note, and a new note never joins on the end of them (Sofia, 30 Dec: "I'd have to delete that text").
+const OLD_MIN = 30;
+let LOGOLD = (() => { try { const l = JSON.parse(localStorage.getItem(OLD_KEY)); return Array.isArray(l) ? l.filter(o => o && typeof o.t === 'string' && o.t.trim()) : []; } catch (e) { return []; } })();
+const oldKeep = () => { try { if (LOGOLD.length) localStorage.setItem(OLD_KEY, JSON.stringify(LOGOLD)); else localStorage.removeItem(OLD_KEY); return true; } catch (e) { return false; } };
+function logAside() { if (MIC || (document.activeElement || {}).id === 'logt' || Date.now() - (Number(LOGD.at) || 0) < OLD_MIN * 6e4) return; logPark(); }
+function logPark() {
+  if (!LOGD.t.trim()) return; LOGOLD.unshift(LOGD); if (!oldKeep()) { LOGOLD.shift(); return; } // no room to put them aside: they stay in the box
+  LOGD = LOG0(); try { localStorage.removeItem(LOG_KEY); } catch (e) {}
+}
+function logOld() {
+  const o = LOGOLD[0]; if (!o || LOGD.t.trim()) return '';
+  const d = new Date(Number(o.at) || 0), day = o.at ? isoOf(d) : '', when = !day ? '' : day === dayBack(0) ? ' from ' + d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }) : day === dayBack(1) ? ' from yesterday' : ' from ' + dayWord(day);
+  return `<div class="logold"><p><span class="m">Unsaved${when}:</span> ${esc(o.t.trim().replace(/\s+/g, ' '))}</p><button class="tlink" data-a="oldback">Put back</button><button class="tlink" data-a="oldgone">Delete</button></div>`;
+}
+const logKeep = () => { LOGD.at = Date.now(); try { if (LOGD.t) localStorage.setItem(LOG_KEY, JSON.stringify(LOGD)); else localStorage.removeItem(LOG_KEY); } catch (e) {} };
 // The kinds it counts as: what the student ticked, or everything the words clearly say.
 const logKinds = () => { const l = Array.isArray(LOGD.kinds) ? LOGD.kinds.filter(k => Object.prototype.hasOwnProperty.call(KINDS, k)) : []; return l.length ? l : kindsGuess(LOGD.t).on; };
 const logFolder = () => LOGD.folder !== null && (LOGD.folder === '' || db.folders.includes(LOGD.folder)) ? LOGD.folder : db.folders.includes(ui.folder) ? ui.folder : db.folders.includes(db.logFolder) ? db.logFolder : '';
@@ -52,53 +67,51 @@ function logSections(ks) {
   return `${may.length ? `<p class="lagain s m">Also count it as: ${may.map(k => link('logalso', k, KINDS[k][0], 'Also count it as ' + KINDS[k][0])).join('')}</p>` : ''}${sorted ? `<div class="lsecs">${rows.map((r, i) => `<div class="lsec"><select data-logmove="${i}" aria-label="Section for: ${esc(r.t.slice(0, 40))}">${opts([...Object.entries(ROLES).map(([k, x]) => [k, x[0]]), ['', 'Notes']], r.role)}</select><p>${esc(r.t)}</p></div>`).join('')}</div>` : ''}`;
 }
 // The next words, in a row under the text like a phone's own. With no words to offer, it offers the sections that fit what is being written and are still empty. It keeps its height, so nothing jumps.
+// Off until it is switched on in You, Make it yours (Sofia, 30 Dec: "optional dont wnat in the way if jut want to write note").
+const sugOn = () => db.logSug === true;
 function logSug() {
-  const b = $('#logt'), at = b ? b.selectionStart : LOGD.t.length, l = MIC || LSUG.hide || !LSUG.on && !LOGD.t ? [] : logPredict(LOGD.t, b && b.selectionStart !== b.selectionEnd ? -1 : at); LSUG.l = l;
-  if (!l.length && !MIC && !LSUG.hide && LOGD.t.trim()) l.push(...logGaps(LOGD.t).slice(0, 3).map(r => ({ show: ROLES[r][1] + ':', role: r })));
-  return l.map((x, i) => `<button ${x.role ? 'class="lhead" ' : ''}data-a="logput" data-v="${i}" tabindex="-1">${esc(x.show)}${!i && x.cut && !LSUG.tab && matchMedia('(hover: hover) and (pointer: fine)').matches ? '<kbd>Tab</kbd>' : ''}</button>`).join('');
+  const b = $('#logt'), at = b ? b.selectionStart : LOGD.t.length, l = MIC || LSUG.hide || !sugOn() || !LSUG.on && !LOGD.t ? [] : logPredict(LOGD.t, b && b.selectionStart !== b.selectionEnd ? -1 : at); LSUG.l = l;
+  if (!l.length && sugOn() && !MIC && !LSUG.hide && LOGD.t.trim()) l.push(...logGaps(LOGD.t).slice(0, 3).map(r => ({ show: '+ ' + ROLES[r][1], role: r, say: `Start a new line called “${ROLES[r][1]}”` })));
+  return l.map((x, i) => `<button ${x.role ? 'class="lhead" ' : ''}data-a="logput" data-v="${i}" tabindex="-1"${x.say ? ` title="${esc(x.say)}" aria-label="${esc(x.say)}"` : ''}>${esc(x.show)}${!i && x.cut && !LSUG.tab && matchMedia('(hover: hover) and (pointer: fine)').matches ? '<kbd>Tab</kbd>' : ''}</button>`).join('');
 }
 const LSUG = { l: [], on: false, hide: false, tab: false, gap: -1 };
-const sugPaint = () => { const s = $('#logsug'); if (s) { s.innerHTML = logSug(); s.hidden = !!MIC || !LSUG.on && !LOGD.t; } const h = $('#loghint'); if (h) h.hidden = !!LOGD.t.trim(); };
-const logPaint = () => { sugPaint(); const m = $('#logmore'); if (m) m.innerHTML = logMore(); const s = $('.lsave'); if (s) s.hidden = !LOGD.t.trim(); if (typeof notePaint === 'function') notePaint(); if (typeof askDodge === 'function') try { askDodge(); } catch (e) {} };
+const sugPaint = () => { const s = $('#logsug'); if (s) { s.innerHTML = logSug(); s.hidden = !!MIC || !s.innerHTML; } const h = $('#loghint'); if (h) h.hidden = !!LOGD.t.trim(); };
+const logPaint = () => { sugPaint(); const m = $('#logmore'); if (m) m.innerHTML = logMore(); const o = $('#logold'); if (o) o.innerHTML = logOld(); const s = $('.lsave'); if (s) s.hidden = !LOGD.t.trim(); if (typeof notePaint === 'function') notePaint(); if (typeof askDodge === 'function') try { askDodge(); } catch (e) {} };
 
 // ---------- speaking
 // The browser's own speech-to-text. Where there is none, or it is blocked, the box is focused and the keyboard's own mic is pointed at.
 // Never call SpeechRecognition.available() (can it work without sending the sound away?): it crashes the whole tab in some Chromium builds (23 Dec).
-let MIC = null, MIC_SAY = '', MIC_LAST = null; // MIC_LAST: words can still arrive after a stop, and must not land on top of typing or a saved log
-const micMaker = () => window.SpeechRecognition || window.webkitSpeechRecognition;
+let MIC = null, MIC_SAY = ''; // MIC: the listener that is on (hearStart, practice.js), or null
 const micSay = (t) => { MIC_SAY = t; const b = $('.lmic'), n = $('#logsay'); if (n) n.textContent = t; if (b) { b.classList.toggle('on', !!MIC); b.setAttribute('aria-pressed', !!MIC); b.setAttribute('aria-label', MIC ? 'Stop listening' : 'Say it'); } };
 const micKeys = (why) => { const t = $('#logt'); if (t) t.focus(); micSay((why ? why + ' ' : '') + (matchMedia('(pointer: coarse)').matches ? 'Tap the mic on your keyboard instead.' : /Win/.test(navigator.userAgent) ? 'Press the Windows key and H to speak instead.' : 'Type it here instead.')); };
-function micStop() { const m = MIC; if (!m) return; MIC = null; clearTimeout(m.wait); try { m.r.stop(); } catch (e) {} }
-const micDrop = () => { micStop(); if (MIC_LAST) MIC_LAST.over = true; MIC_LAST = null; };
+// Words can still arrive after a stop, and must not land on top of typing or a saved log: dropped means nothing more is taken.
+const micDrop = () => { const m = MIC; MIC = null; if (m) m.drop(); else if (HEAR.now) HEAR.now.drop(); };
 function micStart() {
-  if (MIC_LAST) MIC_LAST.over = true;
-  const S = micMaker(); if (!S) return micKeys('');
-  let r; try { r = new S(); } catch (e) { return micKeys(''); }
-  const me = { r, from: LOGD.t.trim(), heard: false }; r.lang = 'en-GB'; r.interimResults = true;
-  const end = (say, keys) => { clearTimeout(me.wait); if (MIC === me) MIC = null; if (me.over) return; me.over = true; if (keys) micKeys(say); else micSay(say); logPaint(); };
-  r.onstart = () => { clearTimeout(me.wait); if (MIC === me) micSay('Listening…'); };
-  r.onresult = (e) => {
-    if (me.over) return; if (ui.page !== 'Placement' && ui.page !== 'Note') return micDrop(); let t = ''; for (const x of e.results) t += x[0].transcript; t = t.trim(); if (!t) return; me.heard = true;
-    if (!me.from) t = t[0].toUpperCase() + t.slice(1); LOGD.t = me.from ? me.from + (/[.!?,]$/.test(me.from) ? ' ' : ', ') + t : t; logKeep(); ui.logDone = null; document.querySelectorAll('.ldone').forEach(x => x.remove());
-    const b = $('#logt'); if (b) { b.value = LOGD.t; b.scrollTop = b.scrollHeight; } logPaint();
-  };
-  r.onerror = (e) => { if (e.error === 'no-speech') end("Didn't catch that. Tap the mic and try again."); else if (e.error === 'aborted') end(''); else if (e.error === 'not-allowed' || e.error === 'service-not-allowed') end('The microphone is blocked here.', true); else end("Speaking isn't working here right now.", true); };
-  r.onend = () => end(me.heard ? 'Tap the mic to add more.' : me.quit ? '' : MIC === me ? "Didn't catch that. Tap the mic and try again." : '');
-  me.wait = setTimeout(() => { if (MIC === me) micSay('Nothing yet. Allow the mic if asked, or use the one on your keyboard.'); }, 5000);
-  MIC = MIC_LAST = me; try { r.start(); } catch (e) { return end('', true); }
-  micSay('Starting…'); logPaint();
+  micDrop(); const from = LOGD.t.trim(); let me = null, over = false;
+  me = hearStart({
+    live: true, on: () => { if (MIC === me) micSay('Listening…'); }, wait: () => { if (MIC === me) micSay('Nothing yet. Allow the mic if asked, or use the one on your keyboard.'); },
+    words: (e) => {
+      let t = ''; for (const x of e.results) t += x[0].transcript; t = t.trim(); if (!t) return;
+      if (!from) t = t[0].toUpperCase() + t.slice(1); LOGD.t = from ? from + (/[.!?,:]$/.test(from) ? ' ' : ', ') + t : t; logKeep(); ui.logDone = null; document.querySelectorAll('.ldone').forEach(x => x.remove());
+      const b = $('#logt'); if (b) { b.value = LOGD.t; b.scrollTop = b.scrollHeight; } logPaint();
+    },
+    end: (why) => {
+      over = true; MIC = null; if (why === 'heard') micSay('Tap the mic to add more.'); else if (why === 'quiet') micSay("Didn't catch that. Tap the mic and try again."); else if (why === 'stopped') micSay('');
+      else micKeys({ blocked: 'The microphone is blocked here.', nomic: 'Mess can’t find a microphone.', broken: "The mic isn't answering right now. Tap it to try again, or:" }[why] || ''); logPaint();
+    }
+  });
+  if (over) return; MIC = me; micSay('Starting…'); logPaint();
 }
-document.addEventListener('visibilitychange', () => { if (document.hidden) micStop(); });
 
 // Straight after Save: what Mess has on what you just saved. Only things that are really there.
 function logDone() {
   const c = db.cases.find(x => x.id === ui.logDone); if (!c) return '';
   const tp = caseTags(c), read = tp.filter(topicReady).slice(0, 1), qs = tp.map(n => [n, qsFor(n).length]).filter(x => x[1]).slice(0, 1), row = (a, v, t) => `<button class="lnext" data-a="${a}" data-v="${esc(v)}">${esc(t)}<span aria-hidden="true">›</span></button>`;
-  return `<div class="ldone" role="status"><div class="lsaved"><b>Saved${c.folder ? ' to ' + esc(c.folder) : ''}</b>${typeof ui.logUndo === 'function' ? '<button class="tlink" data-a="logundo">Undo</button>' : ''}</div>${typeof seenOffer === 'function' ? seenOffer(tp) : ''}${read.map(n => row('topicopen', n, 'Read ' + n)).join('')}${qs.map(([n, k]) => row('logqs', n, `${k} question${k > 1 ? 's' : ''} on ${n}`)).join('')}${typeof noteOffer === 'function' ? noteOffer() : ''}</div>`;
+  return `<div class="ldone"><div class="lsaved"><b>Saved${c.folder ? ' to ' + esc(c.folder) : ''}</b>${typeof ui.logUndo === 'function' ? '<button class="tlink" data-a="logundo">Undo</button>' : ''}</div>${typeof seenOffer === 'function' ? seenOffer(tp) : ''}${read.map(n => row('topicopen', n, 'Read ' + n)).join('')}${qs.map(([n, k]) => row('logqs', n, `${k} question${k > 1 ? 's' : ''} on ${n}`)).join('')}${typeof noteOffer === 'function' ? noteOffer() : ''}</div>`;
 }
 function logBox() {
-  const has = !!LOGD.t.trim();
-  return `<div class="logbox"><div class="lbox"><textarea id="logt" rows="2" data-logt aria-label="What did you do?" placeholder="What did you do? Type it or say it.">${esc(LOGD.t)}</textarea><div id="logsug" role="group" aria-label="Suggested words" ${LSUG.on || has ? '' : 'hidden'}>${logSug()}</div><div class="ltools"><button class="lmic ${MIC ? 'on' : ''}" data-a="logmic" aria-label="${MIC ? 'Stop listening' : 'Say it'}" aria-pressed="${!!MIC}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button><span id="logsay" class="s m" role="status">${esc(MIC_SAY)}</span><button class="lqn" data-a="go" data-v="Note" title="A blank page to write on"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="m14 6 3 3"/></svg>Quick note</button><button class="btn pri lsave" data-a="logsave" ${has ? '' : 'hidden'}>Save</button></div></div><div id="logmore">${logMore()}</div>${has ? '' : logDone()}${db.cases.length ? '' : `<p class="s m" id="loghint" ${has ? 'hidden' : ''}>Like “cannula on the ward, second go”. No names or dates of birth.</p>`}</div>`;
+  logAside(); const has = !!LOGD.t.trim();
+  return `<div class="logbox"><div class="lbox"><textarea id="logt" rows="2" data-logt aria-label="What did you do?" placeholder="What did you do? Type it or say it.">${esc(LOGD.t)}</textarea><div id="logsug" role="group" aria-label="Suggested words" ${sugOn() && (LSUG.on || has) ? '' : 'hidden'}>${logSug()}</div><div class="ltools"><button class="lmic ${MIC ? 'on' : ''}" data-a="logmic" aria-label="${MIC ? 'Stop listening' : 'Say it'}" aria-pressed="${!!MIC}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button><span id="logsay" class="s m" role="status">${esc(MIC_SAY)}</span><button class="lqn" data-a="go" data-v="Note" title="A blank page to write on"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="m14 6 3 3"/></svg>Quick note</button><button class="btn pri lsave" data-a="logsave" ${has ? '' : 'hidden'}>Save</button></div></div><div id="logold">${logOld()}</div><div id="logmore">${logMore()}</div>${has ? '' : logDone()}${db.cases.length ? '' : `<p class="s m" id="loghint" ${has ? 'hidden' : ''}>Like “cannula on the ward, second go”. No names or dates of birth.</p>`}</div>`;
 }
 
 // ---------- the list: filters with counts, targets, taking it out
@@ -144,7 +157,7 @@ function logPut(x) { const b = $('#logt'); if (!b) return; logType(x.put + (/\s/
 const logTitle = (t) => { const one = t.split('\n')[0].trim(), s = (one.match(/^.{3,70}?[.!?](?=\s|$)/) || [one])[0].replace(/\.$/, ''); return s.length <= 70 ? s : s.slice(0, 70).replace(/\s+\S*$/, '') + '…'; };
 Object.assign(act, {
   logopts: () => { ui.logOpts = !ui.logOpts; ui.logCal = false; logPaint(); const b = $('.lsum'); if (b) b.focus({ preventScroll: true }); },
-  logmic: () => { if (MIC) { MIC.quit = true; micStop(); micSay(''); } else micStart(); },
+  logmic: () => { if (MIC && (MIC.live || !MIC.r)) { MIC.stop(); MIC = null; micSay(''); logPaint(); } else micStart(); }, // one that never got going is started again, not switched off
   logundo: () => { const f = ui.logUndo; ui.logUndo = null; if (typeof f === 'function') { f(); save(); render(); toast('Undone'); } },
   loggoals: () => { ui.logGoals = !ui.logGoals; render(); },
   logagain: (v) => { const was = db.cases.find(c => c.kind && c.title === v); LOGD = { ...LOG0(), t: v, kinds: was ? [was.kind] : null, did: was && DID[was.did] ? was.did : 'did' }; logKeep(); render(); const b = $('.lsave'); if (b) b.focus({ preventScroll: true }); },
@@ -154,7 +167,7 @@ Object.assign(act, {
     const c = { id, kind: k, ...(ks.length > 1 ? { also: ks.slice(1) } : {}), title, folder: f, on: isDay(LOGD.on) ? LOGD.on : dayBack(0), ...(title === t.replace(/\.$/, '') ? (secs && secs.s_look ? { s_look: secs.s_look } : {}) /* one short line is all title, but something to look up must still reach Home */ : secs || { note: t }), ...(ks.includes('skill') ? { did: LOGD.did } : {}), ...(LOGD.sign ? { sign: true } : {}), ...(Array.isArray(LOGD.fine) && LOGD.fine.length ? { fine: LOGD.fine.filter(x => typeof x === 'string' && t.includes(x)) } : {}), ...(ui.folder === 'Portfolio' ? { portfolio: true } : {}) };
     const was = { ...LOGD }; db.cases.unshift(c); db.logFolder = f; ui.logDone = id; ui.logOpts = ui.logCal = false; LSUG.on = false; ui.logK = ''; ui.search = ''; LOGD = LOG0(); logKeep();
     const a = document.activeElement; if (a && a.blur) a.blur(); ui.logUndo = () => { db.cases = db.cases.filter(x => x.id !== id); if (db.cards) db.cards = db.cards.filter(k => !(k.from && k.from.id === id)); LOGD = was; logKeep(); ui.logDone = null; };
-    save(); const box = $('#logt'); if (box) box.value = ''; render();
+    save(); const box = $('#logt'); if (box) box.value = ''; render(); const say = $('.ldone .lsaved b'); if (say) { sayNow(say.textContent + '.'); if (KEYED) stayOn(say); }
   },
   logput: (v) => { const x = LSUG.l[+v]; if (x && x.role) act.logadd(x.role); else if (x) logPut(x); },
   logadd: (v) => { if (!ROLES[v]) return; const b = $('#logt'); if (!b) return; b.focus(); b.setSelectionRange(b.value.length, b.value.length); micDrop(); logType((b.value.trim() && !/\n\s*$/.test(b.value) ? '\n' : '') + ROLES[v][1] + ': ', 0); },
@@ -162,6 +175,8 @@ Object.assign(act, {
   logqs: (v) => { ui.topic = v; act.topicqs(0); },
   logfilt: (v) => { ui.logK = ui.logK === v ? '' : v; render(); },
   logcopy: () => logAsk('copy'), logcsv: () => logAsk('csv'),
+  oldback: () => { if (LOGD.t.trim()) return; const o = LOGOLD.shift(); if (!o) return; oldKeep(); LOGD = { ...LOG0(), ...o }; logKeep(); ui.logDone = null; render(); const b = $('#logt'); if (b) { b.focus(); b.setSelectionRange(b.value.length, b.value.length); } },
+  oldgone: () => { const o = LOGOLD.shift(); if (!o) return; oldKeep(); render(); undoToast('Deleted.', () => { LOGOLD.unshift(o); oldKeep(); }); const b = $('#logt'); if (b) b.focus({ preventScroll: true }); },
   logfine: () => { const f = flagIn(LOGD.t, LOGD.fine); if (!f) return; LOGD.fine = [...(Array.isArray(LOGD.fine) ? LOGD.fine : []), f.it]; logKeep(); logPaint(); const t = $('#logt'); if (t) t.focus({ preventScroll: true }); }
 });
 ['folderpick', 'folderadd'].forEach(k => { const f = act[k]; act[k] = (v) => { ui.logDone = null; ui.logKO = false; ui.logK = ''; ui.logGoals = false; ui.leave = ui.logUndo = null; return f(v); }; });

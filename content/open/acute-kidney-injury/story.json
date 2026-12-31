@@ -25,18 +25,21 @@
     ]
   },
   "explain": {
-    "q": "When is a diuretic right in acute kidney injury, and when is it wrong?",
+    "q": "Why can too little blood flow to the kidneys turn into lasting damage?",
     "check": [
-      "Right for volume overload",
-      "Wrong for low urine output without overload"
+      "Low circulating volume means less blood reaches the kidneys (prerenal injury)",
+      "At first the kidneys compensate",
+      "If the low flow goes on, kidney tissue is starved of blood (ischaemia) and cells die"
     ],
     "rows": [
-      24
+      22,
+      26
     ]
   },
   "steps": [
     {
       "h": "Before, inside or after the kidney?",
+      "answers": [45, 26, 28, 46],
       "section": "Pathophysiology",
       "pts": [
         {
@@ -141,6 +144,7 @@
     },
     {
       "h": "Hardly any urine: give a diuretic?",
+      "answers": [24],
       "section": "Management",
       "pts": [
         {
@@ -164,7 +168,8 @@
       "bridge": "Treatment depends on severity and cause, so low urine output alone does not call for a diuretic."
     },
     {
-      "h": "The ECG is normal: is potassium safe?",
+      "h": "What does high potassium do to the ECG?",
+      "answers": [53],
       "section": "Management",
       "pts": [
         {
@@ -182,6 +187,7 @@
     },
     {
       "h": "When do the kidneys need help?",
+      "answers": [13],
       "section": "Management",
       "pts": [
         {
@@ -197,6 +203,7 @@
     },
     {
       "h": "Is it over when creatinine falls?",
+      "answers": [14, 15],
       "section": "Complications",
       "pts": [
         {

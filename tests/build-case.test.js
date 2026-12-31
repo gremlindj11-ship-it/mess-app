@@ -32,8 +32,9 @@ for (const c of CASES) { const dir = join(root, 'content/open/cases', c.id);
 // 3. a card that is not fully agreed is not playable
 const ids = readdirSync(join(root, 'content/open/cases')).filter(d => existsSync(join(root, 'content/open/cases', d, 'card.json')));
 if (ids.length) { const id = ids[0], src = join(root, 'content/open/cases', id);
-  const tryCase = (name, change, must = /not playable yet/) => { const tmp = mkdtempSync(join(tmpdir(), 'mess-case-')), dir = join(tmp, id); cpSync(src, dir, { recursive: true }); change(dir);
+  const tryCase = (name, change, must = /not playable yet/) => { const tmp = mkdtempSync(join(tmpdir(), 'mess-case-')), dir = join(tmp, id); cpSync(src, dir, { recursive: true }); { const c = join(dir, 'card.json'), j = JSON.parse(readFileSync(c, 'utf8')); delete j.hold; writeFileSync(c, JSON.stringify(j)); } /* a held card says "not playable yet" whatever else is wrong */ change(dir);
     const o = run(dir, '--check'); rmSync(tmp, { recursive: true, force: true }); if (!/not playable yet/.test(o.stdout) || !must.test(o.stdout)) E(`${name}: still playable, or not for that reason`); };
+  tryCase('a held case', (d) => { const p = join(d, 'card.json'), j = JSON.parse(readFileSync(p, 'utf8')); j.hold = 'why'; writeFileSync(p, JSON.stringify(j)); }, /held: why/);
   tryCase('a disputed line', (d) => { const f = readdirSync(d).find(x => /^storycheck\./.test(x)), p = join(d, f); writeFileSync(p, readFileSync(p, 'utf8').replace('"confirmed"', '"disputed"')); });
   tryCase('an unagreed row', (d) => { const p = join(d, 'consensus.csv'); writeFileSync(p, readFileSync(p, 'utf8').replace(/\n(\d+),agreed/, '\n$1,unresolved')); });
   tryCase('one checker family', (d) => { const f = readdirSync(d).filter(x => /^storycheck\./.test(x)); rmSync(join(d, f[0])); }, /need two checker families/);

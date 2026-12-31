@@ -10,6 +10,11 @@
 const ITEM_SRC = () => (typeof ITEMS === 'object' && ITEMS && !Array.isArray(ITEMS)) ? ITEMS : {};
 const itStr = (x, n = 600) => typeof x === 'string' ? x.slice(0, n) : '';
 const itId = (x) => typeof x === 'string' && /^[A-Za-z0-9][A-Za-z0-9._-]{0,80}$/.test(x) ? x : '';
+// Warm-up (Sofia, 30 Dec 2026): fewer than five options, or one of these, read as too easy for finals. Each has a mark of its
+// wording, so a rewritten one leaves by itself.
+const WARM_AT = Object.fromEntries('gad-sba-selfhelp:1p0 cell-sba-emergency:nne cell-sba-selfcare:osm t2d-sba-prediabetes:nvn t2d-sba-diet:vh8 ep-sba-status:pen fs-sba-cooling:15l fs-sba-epilepsy:1i7 fs-sba-first:7fn gdm-sba-next:sep gdm-sba-after:xx2 gout-sba-ult:zxd gout-sba-infection:11v hernia-sba-large:iqy hernia-sba-type:1r7 hiv-sba-undetectable:13m hiv-sba-window:1bl hiv-sba-positive:f7e hypo-sba-tft:2tf hypo-sba-calcium:npv ms-sba-type:lyw ms-sba-diagnosis:ifb pid-sba-cause:20p pcos-sba-drilling:1pj ra-sba-bloods:115 ra-sba-mtx-monitor:269 sepsis-sba-definition:mcu scd-sba-999:1su scd-sba-trait:17m scd-sba-chest:30a uti-sba-emergency:vdv uti-sba-warfarin:1gg af-sba-thyroid:1ul htn-sba-af-cuff:16w htn-sba-white-coat:ngh hf-sba-bnp:qf3 sle-sba-severe:1vd'.split(' ').map(x => x.split(':')));
+const itMark = (s) => { let h = 5381; for (let i = 0; i < s.length; i++) h = (h * 33 ^ s.charCodeAt(i)) >>> 0; return h.toString(36).slice(0, 3); };
+const itWarm = (id, stem, n) => n < 5 || (Object.hasOwn(WARM_AT, id) && WARM_AT[id] === itMark(stem));
 // Only well-formed items are used. Anything odd is dropped, never repaired.
 function itemsOf(n) {
   const raw = ITEM_SRC()[n]; if (!raw || typeof raw !== 'object') return { qs: [], cards: [] };
@@ -19,7 +24,7 @@ function itemsOf(n) {
     const a = opts.findIndex(o => o.role === 'key'); if (a < 0 || opts.filter(o => o.role === 'key').length !== 1) return null;
     const rows = [...new Set((q.options[q.options.findIndex(o => o && o.role === 'key')] || {}).rows || [])].filter(Number.isInteger);
     const data = qxData(q.data), image = qxImage(q.image); if (data === false || image === false) return null; // what it asks you to read can't be drawn
-    return { type: 'q', n, id: q.id, rows, step: itStr(q.story_step, 200), stem: itStr(q.stem), task: itStr(q.task, 300), first: q.answer_first === true, opts: opts.map(o => itStr(o.t, 300)), why: opts.map(o => itStr(o.why, 400)), a, idea: itStr(q.idea), ...(data ? { data } : {}), ...(image ? { image } : {}) };
+    return { type: 'q', n, id: q.id, rows, step: itStr(q.story_step, 200), stem: itStr(q.stem), task: itStr(q.task, 300), first: q.answer_first === true, opts: opts.map(o => itStr(o.t, 300)), why: opts.map(o => itStr(o.why, 400)), a, warm: itWarm(q.id, itStr(q.stem), opts.length), idea: itStr(q.idea), ...(data ? { data } : {}), ...(image ? { image } : {}) };
   }).filter(Boolean);
 // A card's record is kept under "card:<id>", so a card and a question that share an id (each file numbers its own) never share a history.
   const cards = (Array.isArray(raw.cards) ? raw.cards : []).map(c => c && itId(c.id) && itStr(c.front) && itStr(c.back) ? { type: 'c', n, id: 'card:' + c.id, step: itStr(c.story_step, 200), front: itStr(c.front), back: itStr(c.back) } : null).filter(Boolean);
@@ -54,7 +59,7 @@ const stAsk = (x, ans) => qxHas(x) ? `<p class="stfront">${esc(x.stem)}</p>${qxH
 function stepQuickHTML(n, k) {
   const x = stepQuick(n, k); if (!x) return '';
   const t0 = sqAt(n, k), t = t0 && t0.id === x.id ? t0 : null, ans = !!t && t.pick !== null && t.pick !== undefined, hide = x.first && !(t && t.shown) && !ans;
-  const body = `${stAsk(x, ans)}${hide ? `<p class="s m" style="margin:0 0 8px">Answer it in your head first.</p><button class="btn sm" data-a="sqshow" data-v="${k}">Show the options</button>` : x.opts.map((o, i) => `<button class="opt ${ans && i === x.a ? 'ok' : ''} ${ans && i === t.pick && i !== x.a ? 'no' : ''}" data-a="sqpick" data-v="${k}:${i}"${ans ? ' aria-disabled="true"' : ''}>${'ABCDE'[i]}. ${esc(o)}</button>`).join('')}${ans ? `<div class="card sqres" role="status">${qxWords(x)}<b>${t.pick === x.a ? 'Right.' : 'Not quite: it’s ' + 'ABCDE'[x.a] + '.'}</b> ${esc(x.idea)}${t.pick !== x.a && x.why[t.pick] ? `<p class="s" style="margin:8px 0 0"><b>Why not ${'ABCDE'[t.pick]}:</b> ${esc(x.why[t.pick])}</p>` : ''}</div><p class="s m stchk">${STEP_CHECKED}</p>` : ''}`;
+  const body = `${stAsk(x, ans)}${hide ? `<p class="s m" style="margin:0 0 8px">Answer it in your head first.</p><button class="btn sm" data-a="sqshow" data-v="${k}">Show the options</button>` : x.opts.map((o, i) => `<button class="opt ${ans && i === x.a ? 'ok' : ''} ${ans && i === t.pick && i !== x.a ? 'no' : ''}" data-a="sqpick" data-v="${k}:${i}"${optSay(o, i, x.a, ans ? t.pick : null)}>${'ABCDE'[i]}. ${esc(o)}</button>`).join('')}${ans ? `<div class="card sqres" role="status">${qxWords(x)}<b>${t.pick === x.a ? 'Right.' : 'Not quite: it’s ' + 'ABCDE'[x.a] + '.'}</b> ${whyOk(x.a, x.idea)}${esc(x.idea)}${t.pick !== x.a && x.why[t.pick] ? `<p class="s" style="margin:8px 0 0"><b>Why not ${'ABCDE'[t.pick]}:</b> ${esc(x.why[t.pick])}</p>` : ''}</div><p class="s m stchk">${STEP_CHECKED}</p>` : ''}`;
   return `<details class="dd ddinline squick" id="squick${k}" data-k="${k}"${t0 && t0.open !== false ? ' open' : ''}><summary class="tlink s">Check yourself: one question ▾</summary><div class="squickin">${body}${typeof sugBtn === 'function' ? sugBtn(n, 'q.' + x.id, 'question') : ''}</div></details>`;
 }
 
@@ -79,7 +84,7 @@ function cardDeck() {
   const due = cardsDue(); if (ui.kt || ui.kids || ui.kall) return due; if (!ui.kset && due.length > 25) ui.kset = due.slice(0, cardSet()).map(c => c.id);
   return ui.kset ? due.filter(c => ui.kset.includes(c.id)) : due;
 }
-const cardNow = () => (ui.page === 'Practice' ? cardDeck() : cardsDue())[0]; // Home's own card box goes through them all
+const cardNow = () => ui.run ? runLeft()[0] : (ui.page === 'Practice' ? cardDeck() : cardsDue())[0]; // Home's own card box goes through them all
 // A card's topics, worked out once: reading them all again on every flip was the slow part with a big deck.
 const CARD_TOPICS = new WeakMap();
 const cardTopics = (c) => { const k = TOPICS.size + '|' + c.f + '|' + c.b + '|' + (c.topic || ''), had = CARD_TOPICS.get(c); if (had && had[0] === k) return had[1]; const l = topicsIn(c.f + ' ' + c.b + ' ' + (c.topic || '')); CARD_TOPICS.set(c, [k, l]); return l; };
@@ -89,13 +94,16 @@ function cardPick(ts, due) {
   return `<label class="row" style="gap:8px;margin:0 0 12px;flex-wrap:nowrap;max-width:360px"><span class="s m">Topic</span><select class="f grow" data-ktpick style="min-width:0"><option value="">Everything due</option>${ts.slice().sort((a, b) => a.localeCompare(b)).map(t => `<option value="${esc(t)}"${ui.kt === t ? ' selected' : ''}>${esc(t)}${n[t] ? ` (${n[t]} due)` : ''}</option>`).join('')}</select></label>`;
 }
 document.addEventListener('change', (e) => { if (e.target.matches && e.target.matches('[data-ktpick]')) { act.ktset(e.target.value); const s = document.querySelector('[data-ktpick]'); if (s) s.focus({ preventScroll: true }); } });
-Object.assign(act, { kmore: () => { ui.kset = null; ui.flip = false; render(); }, kall: () => { ui.kall = true; ui.kset = null; ui.flip = false; render(); } });
+Object.assign(act, { missopen: (m) => { const q = missQ(m); if (q) missedStart([q]); }, kmore: () => { ui.kset = null; ui.flip = false; render(); }, kall: () => { ui.kall = true; ui.kset = null; ui.flip = false; render(); } });
 // Questions whose latest answer was wrong. Home offers the ones missed before today (missedBack), ten at most and the longest-waiting first;
 // one missed again today waits until tomorrow. This only offers them sooner: buildup.js still brings the step back at 3 and 7 days.
 const missedQs = () => Object.keys(itemLog()).length ? allQs().filter(q => { const l = q.item && itemLast(q.item.n, q.item.id); return !!l && !l.ok; }) : [];
 const missedBack = () => { const day = new Date().toISOString().slice(0, 10), at = (q) => String(itemLast(q.item.n, q.item.id).d || ''); return missedQs().filter(q => at(q) < day).sort((a, b) => at(a).localeCompare(at(b))).slice(0, 10); };
+// A line in Recently missed opens the question it came from; one typed in by hand opens its topic; one Mess can't place is just the line.
+const missQ = (m) => allQs().find(q => String(q.stem || '').slice(0, 110) + '...' === m);
+const missRow = (m, c) => { const q = missQ(m), e = !q && missLog().find(x => x.n && fixShort(x.right || x.text || '') === m); return q || e ? `<button class="${c} missgo" data-a="${q ? 'missopen' : 'topicopen'}" data-v="${esc(q ? m : e.n)}">${esc(m)}</button>` : `<p class="${c}">${esc(m)}</p>`; };
 function missedStart(l) { if (!l.length) return; Object.assign(ui.q, { only: l, extra: [], topic: 'All', kind: 'All', i: 0, pick: null, score: 0, stage: 'session' }); ui.mode = 'Questions'; go('Practice'); }
-Object.assign(act, { missedback: () => missedStart(missedBack()) });
+Object.assign(act, { missedback: () => missedStart(missedBack()), missnow: () => missedStart(missedQs()) });
 function stepWrong(n, k) { const { qs, cards } = stepItems(n, k); return [...cards, ...qs].filter(x => { const l = itemLast(n, x.id); return l && !l.ok; }); }
 
 // ---------- on the story: one quiet line per step, and the test in place
@@ -128,9 +136,9 @@ function stepTestHTML(t) {
   const next = stOver(t) ? stEndHTML(t) : `<button class="btn sm pri" data-a="sitnext">Next</button>`;
   if (x.type === 'c') return `<div class="stest">${head}<p class="stfront">${esc(x.front)}</p>${t.flip ? `<div class="card stback">${esc(x.back)}</div>${t.marked === null ? `<div class="row"><button class="btn sm" data-a="sitmark" data-v="0">I didn't know it</button><button class="btn sm" data-a="sitmark" data-v="1">I knew it</button></div>` : `<div class="row">${next}</div>`}<p class="s m stchk">${STEP_CHECKED}</p>` : `<div class="row"><button class="btn sm pri" data-a="sitflip">Show answer</button></div>`}</div>`;
   const ans = t.pick !== null, hide = x.first && !t.shown && !ans;
-  return `<div class="stest">${head}${stAsk(x, ans)}${hide ? `<p class="s m" style="margin:0 0 8px">Answer it in your head first.</p><div class="row"><button class="btn sm pri" data-a="sitshow">Show the options</button></div>` : x.opts.map((o, i) => `<button class="opt ${ans && i === x.a ? 'ok' : ''} ${ans && i === t.pick && i !== x.a ? 'no' : ''}" data-a="sitpick" data-v="${i}"${ans ? ' aria-disabled="true"' : ''}>${'ABCDE'[i]}. ${esc(o)}</button>`).join('')}${ans ? `<div class="card" style="margin-top:8px">${qxWords(x)}${esc(x.idea)}${t.pick !== x.a && x.why[t.pick] ? `<p class="s" style="margin:8px 0 0"><b>Why not ${'ABCDE'[t.pick]}:</b> ${esc(x.why[t.pick])}</p>` : ''}</div><p class="s m stchk">${STEP_CHECKED}</p><div class="row">${next}</div>` : ''}</div>`;
+  return `<div class="stest">${head}${stAsk(x, ans)}${hide ? `<p class="s m" style="margin:0 0 8px">Answer it in your head first.</p><div class="row"><button class="btn sm pri" data-a="sitshow">Show the options</button></div>` : x.opts.map((o, i) => `<button class="opt ${ans && i === x.a ? 'ok' : ''} ${ans && i === t.pick && i !== x.a ? 'no' : ''}" data-a="sitpick" data-v="${i}"${optSay(o, i, x.a, t.pick)}>${'ABCDE'[i]}. ${esc(o)}</button>`).join('')}${ans ? `${ansSay('stsay', x.a, t.pick, x.opts)}<div class="card" style="margin-top:8px">${qxWords(x)}${whyOk(x.a, x.idea)}${esc(x.idea)}${t.pick !== x.a && x.why[t.pick] ? `<p class="s" style="margin:8px 0 0"><b>Why not ${'ABCDE'[t.pick]}:</b> ${esc(x.why[t.pick])}</p>` : ''}</div><p class="s m stchk">${STEP_CHECKED}</p><div class="row">${next}</div>` : ''}</div>`;
 }
-const stFocus = () => { const h = document.getElementById('sttop') || (ui.sit && document.querySelector(`#sitems${ui.sit.k} [data-a="sittest"]`)); if (h) try { h.focus({ preventScroll: true }); } catch (e) { } };
+const stFocus = () => { const h = document.getElementById('stsay') || document.getElementById('sttop') || (ui.sit && document.querySelector(`#sitems${ui.sit.k} [data-a="sittest"]`)); if (h) try { h.focus({ preventScroll: true }); } catch (e) { } };
 const stStep = (t) => Object.assign(t, { pick: null, shown: false, flip: false, marked: null });
 // Opening or closing the fold is remembered for that step too, so a redraw (answering another step) leaves it as it was.
 document.addEventListener('toggle', (e) => { const d = e.target; if (!d || !d.classList || !d.classList.contains('squick')) return; const n = pageAt(), k = +d.dataset.k, t = sqAt(n, k), x = stepQuick(n, k); if (!x) return;
@@ -153,7 +161,7 @@ Object.assign(act, {
 
 // ---------- in Practise: the same questions, and "Open in topic" over the question
 function itemQs() {
-  return Object.keys(ITEM_SRC()).flatMap(n => itemsOf(n).qs.map(x => ({ id: 'it-' + n + '-' + x.id, kind: 'SBA', topic: typeof areaOf === 'function' ? areaOf(n) : '', tp: n, stem: x.stem + (x.task ? ' ' + x.task : ''), opts: x.opts, a: x.a, why: x.idea, optWhy: x.why, ...qxMore(x), item: { n, id: x.id, step: x.step } })));
+  return Object.keys(ITEM_SRC()).flatMap(n => itemsOf(n).qs.map(x => ({ id: 'it-' + n + '-' + x.id, kind: 'SBA', topic: typeof areaOf === 'function' ? areaOf(n) : '', tp: n, stem: x.stem + (x.task ? ' ' + x.task : ''), opts: x.opts, a: x.a, why: x.idea, optWhy: x.why, warm: x.warm, ...qxMore(x), item: { n, id: x.id, step: x.step } })));
 }
 // Which topic a question is on can be the answer, so it shows once you've answered, or if every question in the set is on that one
 // topic, because then you picked it (23 Dec 2026).
@@ -202,7 +210,7 @@ Object.assign(act, {
   stepopen: (v) => { const Q = typeof pool === 'function' ? pool()[ui.q.i] : null, it = Q && Q.item, k = it ? stepOf(it.n, it.step) : -1; if (k < 0) return; const a = document.activeElement; ui.stepFrom = a && a.dataset && a.dataset.a === 'stepopen' ? a : null; ui.stepAt = { n: it.n, k: v !== undefined && storySteps(storyGet(it.n))[+v] ? +v : k }; stepPaint(); },
   stepshut: () => { ui.stepAt = null; stepPaint(); const f = (ui.stepFrom && ui.stepFrom.isConnected ? ui.stepFrom : null) || document.querySelector('[data-a="stepopen"]'); ui.stepFrom = null; if (f && f.isConnected) try { f.focus({ preventScroll: true }); } catch (e) { } },
   // Leaves the question where it is: Practice comes back to the same question (ui.q is kept).
-  stepgo: () => { const at = ui.stepAt; ui.stepAt = null; ui.stepFrom = null; stepPaint(); if (!at) return; const e = ui.q.fix && ui.q.fix.i === ui.q.i && missLog().find(x => x.id === ui.q.fix.id); if (e && e.n === at.n && e.k === at.k) ui.fixAt = { n: e.n, k: e.k, text: e.text, id: e.id }; if (db.topicView === 'ref') { db.topicView = 'story'; save(); } go('Topics'); act.topicopen(at.n); const el = document.getElementById('sstep' + at.k); if (el) { el.scrollIntoView({ block: 'start' }); const h = el.querySelector('h2'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } } }
+  stepgo: () => { const at = ui.stepAt; ui.stepAt = null; ui.stepFrom = null; stepPaint(); if (!at) return; const e = ui.q.fix && ui.q.fix.i === ui.q.i && missLog().find(x => x.id === ui.q.fix.id); if (e && e.n === at.n && e.k === at.k) ui.fixAt = { n: e.n, k: e.k, text: e.text, id: e.id }; go('Topics'); act.topicopen(at.n); const el = document.getElementById('sstep' + at.k); if (el) { el.scrollIntoView({ block: 'start' }); const h = el.querySelector('h2'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } } }
 });
 document.addEventListener('keydown', (e) => {
   if (!ui.stepAt) return;
@@ -215,19 +223,24 @@ addEventListener('popstate', () => { if (ui.stepAt) { ui.stepAt = null; ui.stepF
 // ---------- beside the story: where you are, how each step went, and your own note on it (Sofia, 23 Dec 2026: "loads of space on the
 // right side.. maybe notes or something useful", then "more thought"). On a wide screen it stays in view and follows the step being
 // read. On a phone the list folds into one line at the top, and the note opens inside its step.
-// Notes are kept by the step's heading, not its number, because stories get rewritten: a note whose step has gone still shows.
-const stepNotes = (n) => { const m = db.stepNotes && typeof db.stepNotes === 'object' && !Array.isArray(db.stepNotes) ? db.stepNotes[n] : null; return m && typeof m === 'object' ? m : {}; };
-const STEP_NOTE_MAX = 2000;
+// What they type here is one of Your notes (db.ownNotes, yours.js) whose title is the step's heading: one kind of note, found in one place. It goes by the
+// heading, not the number, because stories get rewritten: a note whose step has gone is still under Yours.
+const STEP_NOTE_MAX = 500000, stepNoteIds = {}, stepNoteWas = {}; // Was: the fullest it has been in this sitting, which is what goes to Deleted if the box is emptied
+const stepNote = (n, h) => { const l = db.ownNotes && typeof db.ownNotes === 'object' && Array.isArray(db.ownNotes[n]) ? db.ownNotes[n].filter(x => x && !x.bin && typeof x.id === 'string' && typeof x.t === 'string' && x.title === h) : []; return l.find(x => !x.doc && x.t.trim()) || l.find(x => x.doc) || null; };
 function stepNoteSet(n, h, text) {
-  if (!db.stepNotes || typeof db.stepNotes !== 'object' || Array.isArray(db.stepNotes)) db.stepNotes = {};
-  const m = db.stepNotes[n] = { ...stepNotes(n) }; if (text.trim()) m[h] = text.slice(0, STEP_NOTE_MAX); else delete m[h]; if (!Object.keys(m).length) delete db.stepNotes[n];
+  const old = stepNote(n, h), all = db.ownNotes && typeof db.ownNotes === 'object' && !Array.isArray(db.ownNotes) ? { ...db.ownNotes } : {}, l = Array.isArray(all[n]) ? all[n] : [], key = n + '|' + h, t = text.slice(0, STEP_NOTE_MAX), now = Date.now();
+  if (old && old.doc) return; if (old) { stepNoteIds[key] = old.id; if (!(stepNoteWas[key] && stepNoteWas[key].id === old.id && stepNoteWas[key].t.length >= old.t.length)) stepNoteWas[key] = { id: old.id, t: old.t }; }
+  if (!t.trim()) { const w = old && stepNoteWas[key]; all[n] = w && w.t.trim().length > 2 ? l.map(x => x === old ? { ...x, t: w.t, bin: now } : x) : l.filter(x => x !== old); if (w && w.t.trim().length > 2) { delete stepNoteIds[key]; delete stepNoteWas[key]; } } else if (old) all[n] = l.map(x => x === old ? { ...x, t, ed: now } : x); else all[n] = [{ id: stepNoteIds[key] = stepNoteIds[key] || 'n' + now.toString(36) + Math.random().toString(36).slice(2, 6), at: now, title: h, t }, ...l];
+  if (!all[n].length) delete all[n]; db.ownNotes = all;
 }
 const sideSteps = (n) => { const s = storyGet(n); return s ? storySteps(s) : []; };
 function stepMark(n, k) {
   const { qs, cards } = stepItems(n, k), all = [...cards, ...qs]; if (!all.length) return ''; const bad = stepWrong(n, k).length;
   return bad ? `<span class="smark redo">${bad} to redo</span>` : all.every(x => { const l = itemLast(n, x.id); return l && l.ok; }) ? '<span class="smark" role="img" aria-label="all right last time">✓</span>' : '';
 }
-const noteBox = (n, k, where) => { const st = sideSteps(n)[k], v = st ? stepNotes(n)[st.h] || '' : ''; return st ? `<textarea class="f snote" id="snote-${where}${k}" data-k="${k}" rows="3" maxlength="${STEP_NOTE_MAX}" aria-label="Your note on step ${k + 1}" placeholder="Your own way to remember this step">${esc(v)}</textarea><div class="snotefoot"${v ? '' : ' hidden'}><span class="s m">Saved on this device</span><button class="tlink s" data-a="snotecard" data-v="${k}">Make it a card</button></div>` : ''; };
+const noteBox = (n, k, where) => { const st = sideSteps(n)[k], x = st && stepNote(n, st.h), v = x ? x.t : ''; if (!st) return '';
+  if (x && x.doc) return `<p class="s snoted">${esc(v.trim().length > 220 ? v.trim().slice(0, 220).replace(/\s+\S*$/, '') + '…' : v.trim())}</p><button class="tlink s" data-a="ynopen" data-v="${esc(n + '|' + x.id)}">Open your note</button>`;
+  return `<textarea class="f snote" id="snote-${where}${k}" data-k="${k}" rows="3" maxlength="${STEP_NOTE_MAX}" aria-label="Your note on step ${k + 1}" placeholder="Your own way to remember this step">${esc(v)}</textarea><div class="snotefoot"${v ? '' : ' hidden'}><span class="s m">Saved on this device</span><button class="tlink s" data-a="snotecard" data-v="${k}">Make it a card</button></div>`; };
 const sideAt = (n) => ui.side && ui.side.n === n ? ui.side.k : 0;
 // Beside the step: the topics it touches, each opened to its own big idea, the ones you have answered questions on first (Sofia,
 // 23 Dec 2026, on the right side: "maybe thats where we can have the link to.. hook on"). Mess's own checked words, once per story.
@@ -240,15 +253,14 @@ function stepHooks(n, k) {
 const hookRow = (h) => `<div class="shook"><button class="tlink" data-a="topicopen" data-v="${esc(h.n)}">${esc(h.n)}</button>${h.of ? `<span class="s m">${h.ok} of ${h.of} right</span>` : ''}<p>${esc(noSrc(STORY[h.n].idea))}</p></div>`;
 const stepHooksHTML = (n, k) => { const h = stepHooks(n, k); return h.length ? `<h3>Hook step ${k + 1} onto</h3>${h.slice(0, 2).map(hookRow).join('')}${h.length > 2 ? `<p class="s m">Also ${h.slice(2).map(x => `<button class="tlink s" data-a="topicopen" data-v="${esc(x.n)}">${esc(x.n)}</button>`).join(' ')}</p>` : ''}` : ''; };
 function sideNoteHTML(n, k) {
-  const hs = sideSteps(n).map(s => s.h), lost = Object.entries(stepNotes(n)).filter(([h, v]) => !hs.includes(h) && typeof v === 'string');
-  return `${stepHooksHTML(n, k)}<h3>Your note on step ${k + 1}</h3>${noteBox(n, k, 's')}${lost.length ? `<div class="slost"><h3>From before this story was rewritten</h3>${lost.map(([h, v]) => `<p class="s"><b>${esc(h)}</b><br>${esc(v)}</p>`).join('')}</div>` : ''}`;
+  return `${stepHooksHTML(n, k)}<h3>Your note on step ${k + 1}</h3>${noteBox(n, k, 's')}`;
 }
 function storySide(n) {
   const st = sideSteps(n), k = Math.min(sideAt(n), st.length - 1); if (st.length < 2) return '<div class="sside"></div>';
   return `<div class="sside" data-n="${esc(n)}"><nav aria-label="Steps in this story" class="${ui.sideOpen ? 'open' : ''}"><h3>On this page</h3><button class="tlink s ssopen" data-a="sideopen" aria-expanded="${!!ui.sideOpen}">${st.length} steps ▾</button><ol class="smap">${st.map((s, i) => `<li><button data-a="storyjump" data-v="${i}"${i === k ? ' aria-current="step"' : ''}><span class="smapn">${i + 1}</span><span>${esc(s.h)}</span>${stepMark(n, i)}</button></li>`).join('')}</ol></nav><div class="ssnote" id="ssnote">${sideNoteHTML(n, k)}</div></div>`;
 }
 // On a phone: a small Note button in the step, and the box under it.
-const stepNoteHTML = (n, k) => { const st = sideSteps(n)[k]; if (!st) return ''; const on = ui.noteK === n + '|' + k || !!stepNotes(n)[st.h]; const h = stepHooks(n, k); return `<div class="stepnote">${h.length ? `<details class="dd"><summary class="tlink s">Hook it onto ${esc(h[0].n)}${h.length > 1 ? ' and ' + (h.length - 1) + ' more' : ''} ▾</summary>${h.map(hookRow).join('')}</details>` : ''}<div class="stepnb">${on ? noteBox(n, k, 'p') : `<button class="tlink s" data-a="snoteopen" data-v="${k}">Add a note</button>`}</div></div>`; };
+const stepNoteHTML = (n, k) => { const st = sideSteps(n)[k]; if (!st) return ''; const on = ui.noteK === n + '|' + k || !!stepNote(n, st.h); const h = stepHooks(n, k); return `<div class="stepnote">${h.length ? `<details class="dd"><summary class="tlink s">Hook it onto ${esc(h[0].n)}${h.length > 1 ? ' and ' + (h.length - 1) + ' more' : ''} ▾</summary>${h.map(hookRow).join('')}</details>` : ''}<div class="stepnb">${on ? noteBox(n, k, 'p') : `<button class="tlink s" data-a="snoteopen" data-v="${k}">Add a note</button>`}</div></div>`; };
 // A short screen or a long list of steps: hooks fold to their names, last first, until the note fits on the screen too.
 function sideFit() { const b = document.querySelector('.sside[data-n]'); if (!b || getComputedStyle(b).position !== 'sticky') return; const ps = [...b.querySelectorAll('.shook p')]; ps.forEach(p => { p.hidden = false; }); while (ps.length && b.offsetHeight > innerHeight - 40) ps.pop().hidden = true; }
 function sideFollow() {
@@ -271,5 +283,5 @@ document.addEventListener('focusout', (e) => { if (e.target.classList && e.targe
 Object.assign(act, {
   sideopen: () => { ui.sideOpen = !ui.sideOpen; const v = document.querySelector('.sside nav'); if (v) { v.classList.toggle('open', ui.sideOpen); v.querySelector('.ssopen').setAttribute('aria-expanded', String(ui.sideOpen)); } },
   snoteopen: (v) => { ui.noteK = pageAt() + '|' + v; const b = document.querySelector(`#sstep${+v} .stepnb`); if (b) { b.innerHTML = noteBox(pageAt(), +v, 'p'); const a = b.querySelector('textarea'); if (a) a.focus({ preventScroll: true }); } },
-  snotecard: (v) => { const n = pageAt(), st = sideSteps(n)[+v], t = st && stepNotes(n)[st.h]; if (!t) return; toast(addCard(`${n}: ${st.h}`, t, n, n) ? 'Added to your flashcards.' : 'There is already a card for this step.'); }
+  snotecard: (v) => { const n = pageAt(), st = sideSteps(n)[+v], t = st && (stepNote(n, st.h) || {}).t; if (!t) return; toast(addCard(`${n}: ${st.h}`, t, n, n) ? 'Added to your flashcards.' : 'There is already a card for this step.'); }
 });

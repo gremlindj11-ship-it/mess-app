@@ -13,3 +13,5 @@ Written by GPT (Codex) on 7 Dec 2026; the statements' writer was GPT (through Co
 9. **Which teaching moves, and why?** Illness script in step 1 groups location, sensation and typical triggers so the pattern can be recognised (2–5). Mechanism first in step 2 connects insufficient oxygen supply with narrowing or vasoconstriction (12, 20–22). Sequence in step 3 connects recognition of an emergency pattern to calling 999 and following the call-handler's advice (8).
 
 **Statements not used:** Row 19 adds an elective angiography estimate and coronary syndrome classification beyond the mechanism and presentation in the story. Row 23 adds cell-level and focal versus multivessel vasospasm detail. Row 25 adds longer-term mechanisms and prognostic uncertainty specific to vasospastic angina. Row 25 appears only in a card. Three held rows were ineligible.
+
+**Changed 30 Dec: headings that ask only what the open lines answer.** "Which medicines, and when not?" is now "Medicines for angina". The answers to the old questions wait behind the "UK practice not checked yet" tap.

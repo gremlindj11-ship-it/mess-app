@@ -1,12 +1,12 @@
 // Mess · boot.js · Start-up: runs last, once everything above is loaded.
-// Loaded in this order by index.html: store.js, safety.js, intake.js, links.js, ai.js, flow.js, tools.js, intro.js, today.js, practice.js, stats.js, topics.js, story.js, curricula.js, route.js, diagrams.js, placement.js, profile.js, import.js, packs.js, apps.js, boot.js.
+// Loaded in this order by index.html: store.js, safety.js, intake.js, links.js, ai.js, flow.js, tools.js, intro.js, today.js, practice.js, stats.js, topics.js, story.js, curricula.js, route.js, placement.js, profile.js, import.js, packs.js, apps.js, boot.js.
 // All files share one global scope (plain scripts, no build step).
 
 // Check what was saved before drawing anything, so one damaged entry can't break a page.
 try { db = cleanItems(db); syncMyTopics(db.myTopics); } catch (e) {}
 // The one door for files: every file picked in Mess is checked (what it really is, and its size) before
 // the part of Mess that asked for it sees it. Lecture and import files are checked in lecImport.
-const INTAKE_INPUTS = { packfile: ['json'], tdfile: ['image', 'svg'], ankiapkg: ['zip'], libimport: ['text'], timport: ['json'], ics: ['text', 'zip'], memfile: ['text'], scorefile: ['pdf', 'text'], restore: ['json'] };
+const INTAKE_INPUTS = { packfile: ['json'], ankiapkg: ['zip'], libimport: ['text'], timport: ['json'], ics: ['text', 'zip'], scorefile: ['pdf', 'text'], restore: ['json'] };
 document.addEventListener('change', async (e) => { const t = e.target; if (!t || t.type !== 'file' || !t.files || !t.files.length || t._intakeOk) { if (t) t._intakeOk = false; return; } const k = Object.keys(INTAKE_INPUTS).find(x => t.dataset && x in t.dataset); if (!k) return; e.stopImmediatePropagation(); for (const f of [...t.files]) { const c = await intakeCheck(f, INTAKE_INPUTS[k]); if (!c.ok) { t.value = ''; ui.note = c.err; ui.tdnote = c.err; ui.ankiNote = c.err; ui.icsNote = c.err; toast(c.err); render(); return; } } t._intakeOk = true; t.dispatchEvent(new Event('change', { bubbles: true })); }, true);
 osceCheck();
 setInterval(tick, 1000);
@@ -19,19 +19,12 @@ document.addEventListener('click', (e) => { document.querySelectorAll('details.d
 document.addEventListener('change', (e) => { if (e.target.dataset && 'ownai' in e.target.dataset) { db.ownAI = e.target.value; save(); return; } const k = e.target.dataset && e.target.dataset.lookpick; if (k) lookApply(k, e.target.value); });
 document.addEventListener('change', async (e) => { const t = e.target; if (!t.dataset || !('packfile' in t.dataset)) return; const f = t.files[0]; t.value = ''; if (!f) return; if (f.size > PACK_LIMITS.bytes) return packDone({ err: 'That pack is too big.' }); try { packDone(packInstall(JSON.parse(intakeIn(await f.text())))); } catch (e2) { packDone({ err: "That file isn't a Mess pack." }); } });
 { const base = syncMyTopics; syncMyTopics = (list) => base([...(list || []), ...packList().flatMap(p => p.topics)]); syncMyTopics(db.myTopics); }
- render = function () { renderBase(); phAfter(); paintMailDot(); drawMermaid(); };
-document.addEventListener('selectionchange', showNBar);
+ render = function () { renderBase(); phAfter(); paintMailDot(); };
 { let due = false; addEventListener('scroll', () => { if (!ui.askOpen || due) return; due = true; requestAnimationFrame(() => { due = false; askWhere(); }); }, { passive: true }); } // the ? names the step you have scrolled to
  libLoad();
-document.addEventListener('mousedown', (e) => { if (e.target.closest('#nbar,.paintbar') && !e.target.matches('input')) e.preventDefault(); });
-document.addEventListener('mouseup', paintUp);
- document.addEventListener('touchend', () => setTimeout(paintUp, 350));
-document.addEventListener('input', (e) => { if (e.target.dataset && 'pcustom' in e.target.dataset) { db.pCol = e.target.value; save(); } });
-document.addEventListener('change', (e) => { if (e.target.dataset && 'pcustom' in e.target.dataset) { const c = e.target.value; e.target.blur(); db.pCol = c; save(); if (ui.nsel) applyMark(db.pTool || 'h', c); else render(); } });
 ['qgo', 'qkind', 'qstage'].forEach(k => { const f = act[k]; if (f) act[k] = (v) => { ui.q.only = null; return f(v); }; });
 document.addEventListener('change', async (e) => { const t = e.target, d = t.dataset || {};
   if ('aiprov' in d) { db.ai = t.value; db.aiLast = t.value; save(); render(); return; }
-  if ('tdfile' in d) { const f = t.files[0]; t.value = ''; tdFile(f); return; }
   if ('lecfile' in d) { const fl = [...t.files]; t.value = ''; if (fl.length) lecImport(fl); return; }
   if ('lecsel' in d) { if (ui.lec && ui.lec.sel) ui.lec.sel[d.lecsel] = t.checked; return; }
   if ('ankiapkg' in d) { const f = t.files[0]; if (!f) return; ui.ankiNote = 'Reading ' + f.name + '...'; render(); try { const r = await ankiFileStats(f), n = Object.keys(r.out).length; if (!r.seen) ui.ankiNote = r.read ? "Those cards haven't been studied yet, or the file was exported without scheduling. Tick Include scheduling information and try again." : "That file has no cards in it. If you're on a new Anki, try ticking Support older Anki versions when you export."; else { db.ankiStats = r.out; save(); ui.ankiNote = 'Read ' + r.seen + ' studied cards across ' + n + ' topics.'; } } catch (e) { ui.ankiNote = e.message === 'noload' ? INTAKE_NOLOAD : "Couldn't read that file. It needs to be an Anki deck package (.apkg) or collection (.colpkg)."; } render(); return; }
@@ -41,28 +34,24 @@ document.addEventListener('change', async (e) => { const t = e.target, d = t.dat
   if (d.change === 'casefolder') { db.cases.find(x => x.id === ui.curId).folder = t.value; save(); render(); }
   if (d.otherfile !== undefined && t.value) { const o = db.other.splice(+d.otherfile, 1)[0], i = db.scores.findIndex(([k]) => k === t.value); if (i >= 0) db.scores[i][1] = o.v; else db.scores.push([t.value, o.v]); save(); render(); }
   if ('ics' in d) { try { const f = t.files[0]; let txt = ''; if (/\.zip$/i.test(f.name)) { const z = await intakeZip(await f.arrayBuffer()); for (const e of Object.values(z.files).filter(e => !e.dir && /\.ics$/i.test(e.name)).slice(0, 20)) txt += (await e.async('string')) + '\n'; } else txt = await f.text(); const ev = readICS(intakeText(txt)); ev.forEach(x => db.day.push(x)); db.todayOn.day = true; save(); ui.icsNote = ev.length ? 'Added ' + ev.length + ' from today.' : 'Nothing on today in that file.'; } catch (err) { ui.icsNote = "Couldn't read that file."; } render(); }
-  if ('memfile' in d) { await readFiles(t.files); }
   if ('scorefile' in d && t.files[0]) { const f = t.files[0]; ui.note = 'Reading ' + f.name + '...'; render(); try { let text = ''; if (/\.pdf$/i.test(f.name)) { const pdf = await intakePDF(await f.arrayBuffer()); for (let p = 1; p <= Math.min(pdf.numPages, 30); p++) { const c = await (await pdf.getPage(p)).getTextContent(), lines = {}; c.items.forEach(it => { const y = Math.round(it.transform[5]); (lines[y] = lines[y] || []).push(it.str); }); text += Object.keys(lines).sort((a, b) => b - a).map(y => lines[y].join(' ')).join('\n') + '\n'; } } else text = await f.text(); const rows = text.split(/\r?\n/).map(l => l.replace(/[,;\t]+/g, ' ').trim()).filter(l => /\d/.test(l) && (scoreHits(l).length || fileTopic(l))); if (!rows.length) { ui.note = "Couldn't find any scores in that file. If it's a scan or a picture, type them in instead."; render(); return; } const box = $('#scorein'); box.value = rows.join('\n'); await act.scoreadd(); } catch (err) { ui.note = err.message === 'noload' ? INTAKE_NOLOAD : "Couldn't read that file. Try typing the scores in."; render(); } }
-  if ('restore' in d) { try { const f = t.files[0]; t.value = ''; if (!f || f.size > 25e6) throw 0; const o = JSON.parse(await f.text()); if (!o || o.app !== 'med-school-os' || !o.data || typeof o.data !== 'object' || Array.isArray(o.data)) throw 0; try { localStorage.setItem(KEY + '.before', JSON.stringify({ d: new Date().toISOString(), db })); } catch (e) {} db = cleanBackup(o.data); ui.oc = null; /* a shift in progress was dealt from the old data */ syncMyTopics(db.myTopics); save(); theme(); ui.note = 'Backup restored. If it was the wrong one, Undo the restore is under it.'; render(); } catch (err) { ui.note = "That file isn't a backup from this app."; render(); } }
+  if ('restore' in d) { try { const f = t.files[0]; t.value = ''; if (!f || f.size > 120e6) throw 0; const o = JSON.parse(await f.text()); if (!o || o.app !== 'med-school-os' || !o.data || typeof o.data !== 'object' || Array.isArray(o.data)) throw 0; try { localStorage.setItem(KEY + '.before', JSON.stringify({ d: new Date().toISOString(), db })); } catch (e) {} if (o.sketches && typeof skOn === 'function') await skOn().then(() => SK.take(o.sketches)).catch(() => {}); db = cleanBackup(o.data); ui.oc = null; /* a shift in progress was dealt from the old data */ syncMyTopics(db.myTopics); save(); theme(); ui.note = 'Backup restored. If it was the wrong one, Undo the restore is under it.'; render(); } catch (err) { ui.note = "That file isn't a backup from this app."; render(); } }
 });
 document.addEventListener('input', (e) => { const t = e.target, d = t.dataset || {};
   if ('note' in d) { const sel = getSelection(), n = sel.anchorNode; if (n && n.nodeType === 3 && e.data === ' ') { const before = n.nodeValue.slice(0, sel.anchorOffset), m = before.match(/(?:^|\s)(PC|HPC|PMH|DH|SH|FH|ROS|OE|IMP|PLAN)\/ $/i); if (m) { const r = document.createRange(), len = m[1].length + 2; r.setStart(n, sel.anchorOffset - len); r.setEnd(n, sel.anchorOffset); sel.removeAllRanges(); sel.addRange(r); document.execCommand('insertText', false, SHORT[m[1].toUpperCase()] + ': '); } } saveNote(t); }
-  if (d.casefield) { const c = db.cases.find(x => x.id === ui.curId); c[d.casefield] = t.value; save(); if (d.casefield === 'title') { const on = $('.case.on'); if (on && on.firstChild) on.firstChild.textContent = t.value; } const el = $('#flag'); if (el && whoOn()) el.innerHTML = flagBox(c); }
+  if (d.casefield) { const c = db.cases.find(x => x.id === ui.curId); c[d.casefield] = t.value || (d.casefield === 'title' ? 'New case' : ''); save(); if (d.casefield === 'title') { const on = $('.case.on'); if (on && on.firstChild) on.firstChild.textContent = t.value || 'New case'; } const el = $('#flag'); if (el && whoOn()) el.innerHTML = flagBox(c); }
   if ('cv' in d) { const id = t.closest('.twin').dataset.calc, c = CALCS.find(x => x.id === id); ui.cv[id][d.cv] = t.value; const o = $('#out-' + id); if (o) o.innerHTML = calcOutHTML(c, calcResult(c, ui.cv[id])); }
   if ('cvs' in d) { const id = t.closest('.twin').dataset.calc, c = CALCS.find(x => x.id === id); ui.cv[id]['s' + d.cvs] = +t.value; const o = $('#out-' + id); if (o) o.innerHTML = calcOutHTML(c, calcResult(c, ui.cv[id])); }
   if ('oq' in d) { ui.oq = t.value; render(); }
   if ('tq' in d) { ui.tq = t.value; render(); }
   if ('calcq' in d) { ui.calcQ = t.value; render(); }
-  if ('gsearch' in d) { const q = t.value.trim().toLowerCase(), box = $('#gresults'); if (!q || ui.report) { box.innerHTML = ''; return; } const r = [...tabs().filter(x => x.toLowerCase().includes(q)).map(x => `<button data-a="go" data-v="${x}"><small>Page</small>${x}</button>`), ...['OSCE', 'Questions', 'Prescribing', 'Flashcards', 'Consultant'].filter(x => x.toLowerCase().includes(q)).map(x => `<button data-a="goto" data-v="Practice/${x}"><small>Practise</small>${x}</button>`), ...findAll(q).practice.map(h => h.t).slice(0, 3).map(x => `<button data-a="practiceopen" data-v="${esc(x.name)}"><small>${esc(typeof BEYOND === 'string' ? BEYOND : PRACTICE_NAME)}</small>${esc(x.name)}</button>`), ...db.cases.filter(c => (c.title + ' ' + db.layout.map(([k]) => c[k] || '').join(' ')).toLowerCase().includes(q)).slice(0, 5).map(c => `<button data-a="caseopen" data-v="${c.id}"><small>Case</small>${esc(c.title)}</button>`), ...[['Calculators', 'Calculators']].filter(x => x[0].toLowerCase().includes(q)).map(x => `<button data-a="goto" data-v="Tools/${x[1]}"><small>Tool</small>${x[0]}</button>`), ...LINKS.filter(l => (l.name + ' ' + l.why).toLowerCase().includes(q)).slice(0, 4).map(l => `<a href="${l.url}" target="_blank" rel="noopener"><small>Link</small>${esc(l.name)} ↗</a>`)]; box.innerHTML = r.length ? `<div class="gpanel">${r.slice(0, 5).join('')}</div>` : ''; }
+  if ('gsearch' in d) askLive(t.value); // what Mess has by that name, as Find anything shows it (find.js)
   if ('search' in d) { ui.search = t.value; const p = t.selectionStart; render(); const n = $('#casesearch'); n.focus(); n.setSelectionRange(p, p); }
   if ('calc' in d && ui.calcForms[ui.calc]) { const [ls, fn] = ui.calcForms[ui.calc], vals = ls.map((_, i) => parseFloat($('#cf' + i).value)); $('#calcout').textContent = vals.every(x => x > 0) ? fn(...vals) : ''; }
   if (d.dayf && db.day[ui.dayOpen]) { const it = normDay(db.day[ui.dayOpen], ui.dayOpen); delete it.i; if (d.dayf === 'start' || d.dayf === 'end') { if (!t.value) return; const [a, b] = t.value.split(':').map(Number); it[d.dayf] = a * 60 + b; if (it.end <= it.start) it.end = it.start + 15; } else it[d.dayf] = t.value; db.day[ui.dayOpen] = it; save(); if (d.dayf !== 'notes' && d.dayf !== 'where') render(); }
-  if (d.rx) { ui.rx[d.rx] = t.value; ui.rx.checked = false; rxSuggest(d.rx, t.value); }
 });
-document.addEventListener('mousedown', (e) => { const b = e.target.closest('[data-pick]'); if (b) { e.preventDefault(); const k = b.dataset.pick; ui.rx[k] = b.dataset.val; $('#rx-' + k).value = b.dataset.val; $('#tal-' + k).innerHTML = ''; } });
-document.addEventListener('focusout', (e) => { if (e.target.dataset && e.target.dataset.rx) { const b = $('#tal-' + e.target.dataset.rx); if (b) b.innerHTML = ''; } });
-document.addEventListener('dragover', (e) => { if (e.target.closest('[data-drop]')) { e.preventDefault(); return; } if (![...(e.dataTransfer.types || [])].includes('Files') || ui.page === 'intro' || ui.page === 'setup') return; e.preventDefault(); if (!ui.lec) { ui.lec = { drag: true }; lecPaint(); } const z = document.querySelector('[data-lecdrop]'); if (z) z.classList.add('over'); });
-document.addEventListener('drop', (e) => { if (e.target.closest('[data-drop]')) { e.preventDefault(); readFiles(e.dataTransfer.files); return; } if (ui.lec && e.dataTransfer.files.length) { e.preventDefault(); lecImport([...e.dataTransfer.files]); } });
+document.addEventListener('dragover', (e) => { if (![...(e.dataTransfer.types || [])].includes('Files') || ui.page === 'intro' || ui.page === 'setup') return; e.preventDefault(); if (!ui.lec) { ui.lec = { drag: true }; lecPaint(); } const z = document.querySelector('[data-lecdrop]'); if (z) z.classList.add('over'); });
+document.addEventListener('drop', (e) => { if (ui.lec && e.dataTransfer.files.length) { e.preventDefault(); lecImport([...e.dataTransfer.files]); } });
 document.addEventListener('dragleave', (e) => { if (!e.relatedTarget && ui.lec && ui.lec.drag && !ui.lec.stage) { ui.lec = null; lecPaint(); } });
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 addEventListener('resize', () => { const band = isWide() ? 2 : isPhone() ? 0 : 1; if (band === lastBand) return; lastBand = band; ui.p1 = undefined; const tag = document.activeElement && document.activeElement.tagName; if (tag !== 'INPUT' && tag !== 'TEXTAREA') render(); });
@@ -99,9 +88,7 @@ document.addEventListener('paste', (e) => { if (!e.target.closest || !e.target.c
 // If a page fails to draw, show a way out instead of a blank screen.
 { const draw = render; render = function () { try { return draw.apply(this, arguments); } catch (e) { oops(e, 'drawing ' + ui.page); const a = document.getElementById('app'); if (a && !a.querySelector('.oops')) a.insertAdjacentHTML('beforeend', `<div class="oops" role="alert"><b>This page didn't load properly.</b> Your work is saved.<div class="row" style="margin-top:10px"><button class="btn pri" data-a="go" data-v="Today">Go to Home</button></div></div>`); } }; }
 
-// Section tabs on a phone scroll sideways: keep the current one in view, and fade the edge only while there's more.
-const ttabsFit = () => { const tt = document.querySelector('.ttabs'); if (!tt) return; const on = tt.querySelector('.on'); if (on && tt.scrollWidth > tt.clientWidth) tt.scrollLeft = Math.max(0, on.offsetLeft - tt.offsetLeft - 24); tt.classList.toggle('atend', tt.scrollLeft + tt.clientWidth >= tt.scrollWidth - 4); };
-{ const draw = render; render = function () { const r = draw.apply(this, arguments); try { ttabsFit(); } catch (e) { } try { sideFit(); } catch (e) { } try { markFrom(); } catch (e) { } try { routeSync(); } catch (e) { } return r; }; }
+{ const draw = render; render = function () { const r = draw.apply(this, arguments); try { sideFit(); } catch (e) { } try { markFrom(); } catch (e) { } try { routeSync(); } catch (e) { } return r; }; }
 document.addEventListener('toggle', (e) => { const d = e.target; if (d && d.classList && d.classList.contains('sentfold')) { ui.sentOpen = ui.sentOpen || {}; ui.sentOpen[d.dataset.at] = d.open; } }, true);
 // The "Being built" line's height, so the split pages' panes still fit the screen under it.
 let wipRO = null, wipEl = null;
@@ -140,7 +127,6 @@ function askFocusFix(before) {
 // open and page are as they were at the last redraw (openers change ui.askOpen before they call render).
 let askWas = { open: false, page: '' };
 { const draw = render; render = function () { const a = document.activeElement, inP = !!(a && a.closest && a.closest('.panel')), before = { open: askWas.open, page: askWas.page, in: inP, id: inP && a.id && a !== $('.panel') ? a.id : '', da: inP && a.dataset ? a.dataset.a || '' : '', dv: inP && a.dataset ? a.dataset.v || '' : '', tag: inP ? a.tagName : '', href: inP && a.getAttribute ? a.getAttribute('href') || '' : '', tx: inP && a !== $('.panel') ? (a.textContent || '').trim().slice(0, 200) : '' }; const r = draw.apply(this, arguments); if (before.open && !ui.askOpen) { ui.askKey = ''; try { askDodge(); } catch (e) { } } /* the open chat pulls a high buddy down to fit; closed, it goes back to where the student put it */ try { askFocusFix(before); } catch (e) { } askWas = { open: !!ui.askOpen, page: ui.page }; return r; }; }
-document.addEventListener('scroll', (e) => { const t = e.target; if (t && t.classList && t.classList.contains('ttabs')) t.classList.toggle('atend', t.scrollLeft + t.clientWidth >= t.scrollWidth - 4); }, true);
 // Ask the browser to keep Mess's data instead of clearing it when space runs low.
 try { if (db.setupDone && navigator.storage && navigator.storage.persist) navigator.storage.persisted().then(p => p || navigator.storage.persist()).catch(() => {}); } catch (e) {}
 // Delete everything in another tab: reload, so this tab can't save its old copy back.
@@ -184,7 +170,7 @@ function askDodge() {
   ui.askN = at ? least : 0;
   ui.askD = at || (spot ? [spot.left ? left : 0, up0] : [0, 0]); apply();
 }
-{ let t; const later = () => { clearTimeout(t); t = setTimeout(() => { try { askDodge(); } catch (e) { } }, 140); }; addEventListener('resize', later); { const draw2 = render; render = function () { const r = draw2.apply(this, arguments); setTimeout(later, 300); return r; }; } /* once more when a new page has settled */ try { new ResizeObserver(later).observe(document.body); } catch (e) { } } // and when the page grows or shrinks (a summary or picture arriving)
+{ let t; const later = () => { clearTimeout(t); t = setTimeout(() => { try { askDodge(); if (typeof lhWax === 'function') lhWax(); } catch (e) { } }, 140); }; addEventListener('resize', later); { const draw2 = render; render = function () { const r = draw2.apply(this, arguments); setTimeout(later, 300); return r; }; } /* once more when a new page has settled */ try { new ResizeObserver(later).observe(document.body); } catch (e) { } } // and when the page grows or shrinks (a summary or picture arriving)
 // A redraw of the same story leaves the page where it was (Sofia, 23 Dec 2026: "when i click on test me sometimes page jumps around").
 // Every answer redraws the whole page, which shut the folds the student had opened, closed a test on another step and could add a
 // line at the top; all of that moved what they were looking at. So the folds open again, and what was pressed (or the step at the
@@ -202,9 +188,14 @@ const storyFoldKeys = (root) => { const seen = {}; return [...root.querySelector
 // The optional locker is off for almost everyone, so its code comes in once Mess is open, not before (23 Dec 2026).
 addEventListener('load', () => { const s = document.createElement('script'); s.src = 'js/locker.js'; document.head.append(s); });
 // Matching with the student's own Anki (ankimatch.js) is not needed to open Mess, so it comes in just after. Everything that calls it copes without it.
+addEventListener('load', () => osceLoad().then(() => { if (ui.page === 'Practice' && ui.mode === 'OSCE') render(); }, () => {}));
 addEventListener('load', () => loadScript('js/ankimatch.js', () => typeof ankixBox === 'function').then(() => { if (/^(Practice|Topics)$/.test(ui.page)) render(); }, () => {}));
+// So does the "Message us" form (mailpanel.js): until it is in, an email link is a plain email link.
+addEventListener('load', () => loadScript('js/mailpanel.js', () => false).catch(() => {}));
 // So do the weekly counts, off until the student says yes (uses.js).
 addEventListener('load', () => loadScript('js/uses.js', () => typeof useRow === 'function').then(() => { if (/^(Today|Profile)$/.test(ui.page)) render(); }, () => {}));
+// So do the cards that came from a story, put right if the story has changed since (saved.js).
+addEventListener('load', () => savedLoad().then(() => { if (savedFollow() && /^(Today|Practice|Topics)$/.test(ui.page)) render(); }, () => {}));
 // So does the "Clear" or "Got lost" tap at the end of a story (felt.js).
 addEventListener('load', () => loadScript('js/felt.js', () => typeof feltHTML === 'function').then(() => { if (ui.page === 'Topics' && ui.topic) render(); }, () => {}));
 // So do the student's own things on top of a topic page (yours.js), sooner when a topic is what opened.
@@ -215,3 +206,6 @@ addEventListener('load', () => loadScript('js/felt.js', () => typeof feltHTML ==
 addEventListener('load', () => loadScript('js/goes.js', () => typeof goesBox === 'function').then(() => { if (ui.page === 'Topics' && ui.topic) render(); }, () => {}));
 // So does what follows a placement log: five minutes on it that evening (seen.js).
 addEventListener('load', () => loadScript('js/seen.js', () => typeof seenOffer === 'function').then(() => { if (ui.page === 'Today' && db.seen) render(); }, () => {}));
+// A phone was the remote before a reload (remote.js): the link comes back by itself, with no code on the screen.
+try { if (sessionStorage.getItem('mess-remote')) addEventListener('load', () => loadScript('js/remote.js', () => typeof rmOpen === 'function').catch(() => {})); } catch (e) { }
+render = stayDraw(render); // the keyboard's spot and the question set, after every other redraw is done (stay.js)

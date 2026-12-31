@@ -42,31 +42,53 @@ function fdPlaces(q) {
     ['Learn', 'Every topic, drug and symptom', 'Topics', 'learn, topics, conditions, drugs, symptoms, stories, browse, a-z', on('Topics')],
     ['Practise', 'Questions, flashcards and more ways', 'Practice', 'practise, practice, revise, revision', on('Practice')],
     ['Look-ups', 'What you wrote down to look up', 'Look', 'look-ups, look ups, lookups, look-up, look up, to look up', on('Placement')],
-    ['Show staff what I need', 'Placement: a card to hold up', 'act:fdskills', 'show staff, show staff what i need, what i need', on('Placement')],
     ['Placement', 'Your log and practical skills', 'Placement', 'placement, logbook, logs, my logs, cases, my cases, portfolio, eportfolio, e-portfolio, ward, rotation, patients, folder, folders, sign-off, sign off, reflection, reflections', on('Placement')],
-    ['Quick note', 'A blank page for the ward', 'Note', 'quick note, quick notes, ward note, ward notes, notes, my notes, jot', on('Placement')],
+    ['Your notes', 'Everything you have written, in one place', 'act:npall', 'your notes, my notes, note, notes, all my notes, write a note, new note, notebook', typeof npOn === 'function'],
+    ['Quick note', 'A blank page for the ward', 'Note', 'quick note, quick notes, ward note, ward notes, jot', on('Placement')],
     ['Practical skills', 'Placement: tick them off', 'act:fdskills', 'practical skills, skills, clinical skills, procedures', on('Placement')],
-    ['How it’s going', 'Your scores and weak spots', 'Gaps', 'stats, statistics, scores, my scores, progress, weak spots, weak areas, weak topics, gaps, passmed, pastest, quesmed, results', on('Gaps')],
+    ['How it’s going', 'Your scores and weak spots', 'Gaps', 'stats, statistics, scores, my scores, progress, weak spots, weak areas, weak topics, gaps, how am i doing, how im doing, am i doing ok, marks, performance, passmed, pastest, quesmed, results', on('Gaps')],
     ['Ask Mess', 'Type a question, about Mess or a topic', 'act:ask', 'ask, ask a question, ask a doctor, chat', true],
     ['Toolbox', 'Calculators, links, focus candle', 'More', 'toolbox, tools, more, calculators', true],
     ['Links', 'Other sites worth using', 'Links', 'links, websites, resources', on('Links')],
     ['Add notes or cards', 'Anki, Quizlet, slides and lectures', 'do:import', 'import, upload, add notes, add cards, slides, lectures, my lectures, powerpoint, pdf, quizlet, anki, new card, make a card, add a card', true],
     ['Focus candle', 'A timer to work beside', 'do:focus', 'focus candle, candle, focus, timer, pomodoro, study timer, concentrate, wax', petOn()],
+    ['Focus candle', 'A timer. It comes with a buddy: turn one on', 'Profile/pet', 'focus candle, candle, focus, timer, pomodoro, study timer, concentrate', !petOn()],
     ['Make it yours', 'Choose what Mess shows', 'act:toolbox:yours', 'make it yours, customise, customize, personalise, ways to practise, turn off', true],
     ['Arrange Home', 'Move, add or hide what is on it', 'act:fdhome', 'arrange home, home, customise home, widgets, layout, rearrange, boxes', true],
     ['What moved', 'Where the old tabs went', 'act:toolbox:moved', 'what moved, moved, old tabs, where is', true],
     ['Home', 'Your day, to-dos and exam date', 'Today', 'today, to-do, to do, todo, to-dos, todos, tasks, calendar, timetable, exam date, countdown, diary, planner, week, reminder, reminders', true],
-    you('look', 'Colours', 'colours, colors, theme, themes, dark mode, light mode, night mode, background, look, appearance, ' + Object.values(THEMES).map(t => t.name.toLowerCase()).join(', ')), you('pet', 'Your buddy', 'buddy, pet, pets, lub, zip, nox, companion, notifications, chatty'),
+    ['You', 'Every setting, in one place', 'Profile', 'you, settings, setting, my settings, preferences, options', true], you('look', 'Colours', 'colours, colors, theme, themes, dark mode, light mode, night mode, background, look, appearance, ' + Object.values(THEMES).map(t => t.name.toLowerCase()).join(', ')), you('pet', 'Your buddy', 'buddy, pet, pets, change my pet, change pet, change buddy, change my buddy, new pet, pick a pet, lub, zip, nox, companion, notifications, chatty'),
     you('read', 'Reading and sound', 'reading and sound, reading, read aloud, read to me, sound, sounds, voice, voices, speaker, listen, font, font size, text size, bigger text, larger text, dyslexia, dyslexic, accessibility', typeof rdRow === 'function'),
-    you('ai', 'AI', 'ai, ai settings, ai key, key, api key, free ai, own ai, chatbot'), you('write', 'Case write-ups', 'case write-ups, write-up, write ups, write up, clerking layout'), you('pages', 'Pages', 'pages, hide, turn off, settings'), you('save', 'Backup', 'backup, back up, save, export, restore, download my data, delete, delete my data, reset, clear, wipe, erase, transfer, start again, new phone'),
-    you('about', 'About you', 'about you, profile, name, year, uni, university, course, curriculum, settings, account'), you('install', 'Install Mess', 'install, app, download, home screen', web), ['Help', web ? 'The guide, a tour, or message Sofia' : 'A short tour', 'act:toolbox:help', 'help, support, stuck', true],
+    you('ai', 'AI', 'ai, ai settings, ai key, key, api key, free ai, own ai, chatbot'), ['Pages', 'Turn a part of Mess off', 'act:toolbox:pages', 'pages, hide, turn off', true], you('save', 'Backup', 'backup, back up, save, export, restore, download my data, delete, delete my data, reset, clear, wipe, erase, transfer, start again, new phone'),
+    you('about', 'About you', 'about you, profile, name, year, uni, university, course, curriculum, account'), you('install', 'Install Mess', 'install, app, download, home screen', web), ['Help', web ? 'The guide, a tour, or message us' : 'A short tour', 'act:toolbox:help', 'help, support, stuck', true],
     ['Show me around', 'A short tour', 'act:tourstart', 'tour, show me around, intro, replay, replay the intro, demo, tutorial, how it works', true],
-    help('', 'Help guide', 'help guide, guide, manual, instructions, how do i, how to, faq'), ['Message Sofia', 'Something broken, or an idea', 'act:toolbox:help', 'report a problem, report, problem, bug, broken, not working, message sofia, contact, email, feedback, suggest a fix, suggestion, mistake, wrong', web],
+    help('', 'Help guide', 'help guide, guide, manual, instructions, how do i, how to, faq'), ['Message us', 'Something broken, or an idea', 'act:toolbox:help', 'message sofia, report a problem, report, problem, bug, broken, not working, message us, contact, email, feedback, suggest a fix, suggestion, mistake, wrong', web],
     help('sources', 'Where the content comes from', 'sources, source, references, is this checked, checked, accurate, accuracy, trust, gmc, ukmla, mla, who wrote this, medical review'), help('free', 'Why it’s free', 'free, price, cost, pay, subscription, ko-fi, kofi, donate, who made this, sofia'),
     help('privacy', 'Privacy', 'privacy, my data, data, cookies, tracking, gdpr'), help('offline', 'Using Mess offline', 'offline, no signal, no wifi, no internet'),
     ...calcs
   ].filter(p => p[4]);
 }
+// Just a name typed in the pet's box, "asthma" or "where are my notes": what Mess has by that name, before any AI (Sofia, 30 Dec 2026: "does ask or find anything acc work").
+function askLook(text) {
+  const all = fdNorm(text), t = all.replace(/^(where (is|are|s|do i find|can i find)|wheres|find|show me|open|go to|take me to) /, '').replace(/^the /, ''); if (!t) return null;
+  if (/\bcopy\b.*\b(logs?|cases?|portfolio)\b/.test(all)) return { me: false, text: 'Open the log and tap the copy symbol at the top. Then paste it into your portfolio.', go: [{ to: 'Placement', label: 'Your log' }] };
+  if (/^what (should|do|shall|can) i (do|study|revise|learn)( first| now| next)?( today| now)?$/.test(all)) { const d = db.cards.filter(cardIsDue).length; return { me: false, text: d ? `You have ${d} card${d === 1 ? '' : 's'} due. Start there.` : 'Home has your day on it.', go: [...(d ? [{ to: 'Practice/Flashcards', label: 'Flashcards' }] : []), { to: 'Today', label: 'Home' }] }; }
+  const hit = [...TOPICS.values()].find(x => [x.name, ...x.al].some(a => fdNorm(a) === t)), n = hit && hit.name, k = n ? fixQs(n).length : 0;
+  const at = n ? [] : placeFind(t).filter(p => placeIs(p, t) || placeIs(p, 'my ' + t) || placeIs(p, t.replace(/^my /, ''))).filter((p, i, l) => !p[2].startsWith('calc:') || l.every(x => x[2].startsWith('calc:'))).slice(0, 2);
+  const go = [...(n ? [{ to: 'Topic/' + n, label: (topicReady(n) ? 'Read ' : 'Open ') + n }] : []), ...(k ? [{ a: 'fixqs', v: n, label: `${k} question${k === 1 ? '' : 's'} on ${n}` }] : []), ...at.map(p => ({ a: 'askplace', v: p[2], label: p[0] }))];
+  return go.length ? { me: false, text: n ? 'What Mess has on this:' : 'Here it is:', go } : null;
+}
+// A few words that are not quite a name, "angina treatment" or "my acronym": the top of what Find anything shows, above the AI's offer and
+// while they type. A whole question goes to the answer alone, and a guess at a misspelling is never offered here.
+function askHits(text, max = 4) {
+  const t = String(text || '').trim().replace(/^(what ?(is|are|'s)|whats|my|the) (an? |the )?/i, '').replace(/[?.!]+$/, ''), w = t.split(/\s+/);
+  if (t.length < 2 || w.length > 5 || /^(why|how|what|when|which|who|where|should|does|do|did|is|are|can|could|would|will|explain|double|test|quiz|make|add|give|tell|compare)$/i.test(w[0]) || w.length === 1 && t !== String(text).trim() && t.length < 3) return '';
+  const d = new DOMParser().parseFromString(hfindOut(t), 'text/html'), l = [...d.querySelectorAll('.hfindhit:not([data-near])')].slice(0, max).map(x => x.closest('.fdcard') || x);
+  return l.length ? `<div class="askhits" role="group" aria-label="In Mess"><p class="s m">In Mess</p>${l.map(x => x.outerHTML).join('')}</div>` : '';
+}
+// The page it opens is under the chat, so the chat goes first.
+document.addEventListener('click', (e) => { if (e.target.closest && e.target.closest('.askhits [data-a]')) ui.askOpen = false; }, true);
+Object.assign(act, { askplace: (v) => { ui.askOpen = false; ui.askLog = []; render(); act.placego(v); } });
 // ---- What is yours, by the words in it: flashcards, to-dos, logs, notes and look-ups. Kept on this device like everything else; nothing is sent.
 // Each word typed has to start a word in it. A card opens where it is, answer and all; the rest go to where they live.
 const fdHas = (text, ws) => { const t = ' ' + fdNorm(text); return ws.every(w => t.includes(' ' + w)); };
@@ -76,7 +98,7 @@ function fdMine(q) {
   const add = (kind, max, l) => l.slice(0, max).forEach(x => out.push({ kind, ...x }));
   add('To-do', 2, L0(db.tasks).filter(t => t && fdHas(S(t.t), ws)).sort((a, b) => !!a.done - !!b.done).map(t => ({ t: S(t.t), s: t.done ? 'Done' : '', a: 'fdtodo', v: S(t.t) })));
   add('Your log', 2, L0(db.cases).filter(c => c && fdHas(caseText(c) + ' ' + S(c.note), ws)).map(c => ({ t: fdHas(S(c.title), ws) ? S(c.title) : fdBit(caseText(c), ws), s: isDay(c.on) ? new Date(c.on + 'T12:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) : '', a: 'caseopen', v: S(c.id) })));
-  add('Your note', 2, [...Object.entries(O(db.stepNotes)).flatMap(([n, m]) => Object.entries(O(m)).filter(([, t]) => fdHas(S(t), ws)).map(([h, t]) => ({ t: fdBit(t, ws), s: n, a: 'fdstep', v: n + '|' + h }))), ...Object.entries(O(db.myNotes)).flatMap(([n, m]) => Object.values(O(m)).flat().filter(t => fdHas(S(t), ws)).map(t => ({ t: fdBit(t, ws), s: n, a: 'mineopen', v: n })))]);
+  add('Your note', 2, [...Object.entries(O(db.ownNotes)).flatMap(([n, l]) => L0(l).filter(x => x && !x.bin && fdHas(S(x.title) + ' ' + S(x.t) + ' ' + S(x.from), ws)).map(x => ({ t: fdBit([S(x.title), S(x.t)].filter(Boolean).join(': '), ws), s: n || 'Your notes', a: 'ynopen', v: n + '|' + S(x.id) })))]);
   add('Your card', 2, L0(db.cards).filter(c => c && fdHas(S(c.f) + ' ' + S(c.b), ws)).map(c => ({ t: fdBit(S(c.f), ws), s: S(c.topic), back: S(c.b) })));
   add('Your question', 1, L0(db.myQs).filter(x => x && fdHas(S(x.stem), ws)).map(x => ({ t: fdBit(x.stem, ws), s: S(x.topic), a: 'mineopen', v: S(x.topic) })).filter(x => TOPICS.has(x.v)));
   return out.slice(0, 6);
@@ -91,7 +113,6 @@ Object.assign(act, {
   fdhome: () => { go('Today'); if (!isPhone() && act.lharr && document.getElementById('lhome')) act.lharr(); else act.todayedit(); },
   fdskills: (v) => { findShut(); ui.tq = ''; ui.skillsOpen = true; if (!isPhone()) { ui.curId = null; ui.curAuto = false; } go('Placement'); setTimeout(() => fdFlash(document.querySelector(v ? `[data-a="skilltick"][data-v="${CSS.escape(v)}"]` : '[data-a="skillsopen"]') || document.querySelector('[data-a="skillsopen"]')), 120); },
   fdtodo: (v) => { findShut(); ui.tq = ''; go('Today'); setTimeout(() => { const b = [...document.querySelectorAll('main li, main .task, #lhome li')].filter(x => x.textContent.includes(v)).pop(); if (b) fdFlash(b); else toast('It’s on your to-do list, which isn’t showing on Home.'); }, 150); },
-  fdstep: (v) => { const i = v.indexOf('|'), n = v.slice(0, i), k = sideSteps(n).findIndex(s => s.h === v.slice(i + 1)); findShut(); ui.tq = ''; if (!TOPICS.has(n)) return; if (db.topicView === 'ref') { db.topicView = 'story'; save(); } act.topicopen(n); if (k >= 0) act.storyjump(k); }
 });
 // Topics and Beyond conditions pages. near is true when these are only near spellings; also is the other word it was found by.
 findAll = function (q) {

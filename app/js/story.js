@@ -1,5 +1,5 @@
 // Mess · story.js · Understand view: a topic told as a story, in the order that builds understanding.
-// Loaded in this order by index.html: store.js, safety.js, intake.js, links.js, ai.js, flow.js, tools.js, intro.js, today.js, practice.js, stats.js, topics.js, story.js, curricula.js, route.js, diagrams.js, placement.js, profile.js, import.js, packs.js, apps.js, boot.js.
+// Loaded in this order by index.html: store.js, safety.js, intake.js, links.js, ai.js, flow.js, tools.js, intro.js, today.js, practice.js, stats.js, topics.js, story.js, curricula.js, route.js, placement.js, profile.js, import.js, packs.js, apps.js, boot.js.
 // All files share one global scope (plain scripts, no build step).
 //
 // Why: understanding beats memorising facts. The story gives the big idea first (Ausubel's advance
@@ -16,8 +16,7 @@ const storyHas = (n) => !!storyGet(n);
 // A name stops counting the moment Mess has a story for it again, so this list can be trimmed whenever.
 const REWRITING = ['Pleural effusion', 'Atrial fibrillation', 'Asthma', 'Respiratory failure', 'COPD'];
 const rewriting = (n) => REWRITING.includes(n) && !storyHas(n); // a story back from Mess, or one from a pack the student added, ends it
-// The headings view only wins while it has something in it (secHas, topics.js): it used to open to "No checked notes yet".
-const storyOn = (n) => storyHas(n) && (db.topicView !== 'ref' || !(typeof secOpen === 'function' && secOpen(n)) || !!(ui.fixAt && ui.fixAt.n === n));
+
 // Topic and drug names in a story become links, the first time each one appears. A name inside a
 // different term isn't linked: "pulmonary hypertension" is not Hypertension.
 // Nor is a topic whose name is also an everyday verb: "blood pressure falls" is not Falls, "it burns" is not Burns.
@@ -116,7 +115,7 @@ act.learnsee = (v) => {
   const find = () => { const root = storyDom(n), st = root && root.querySelector('#sstep' + k); return st ? st.querySelector('li[data-pk="' + pk + '"]') : null; };
   const from = document.activeElement && document.activeElement.closest ? document.activeElement.closest('.story li[data-pk]') : null;
   let el = find(), moved = false;
-  if (!el) { moved = true; if (ui.stepAt) { ui.stepAt = null; ui.stepFrom = null; if (typeof stepPaint === 'function') stepPaint(); } if (db.topicView === 'ref') { db.topicView = 'story'; save(); } if (ui.page !== 'Topics') go('Topics'); act.topicopen(n); el = find(); }
+  if (!el) { moved = true; if (ui.stepAt) { ui.stepAt = null; ui.stepFrom = null; if (typeof stepPaint === 'function') stepPaint(); } if (ui.page !== 'Topics') go('Topics'); act.topicopen(n); el = find(); }
   if (!el) return;
   for (let d = el.closest('details'); d; d = d.parentElement && d.parentElement.closest('details')) d.open = true;
   document.querySelectorAll('.lhit').forEach(x => x.classList.remove('lhit')); document.querySelectorAll('.lback').forEach(x => x.remove());
@@ -181,7 +180,7 @@ function storyHTML(t) {
     ${typeof rdBtn === 'function' ? `<div class="srd">${typeof aaBtn === 'function' ? aaBtn() : ''}${rdBtn()}${typeof shareBtn === 'function' && !(TOPICS.get(n) || {}).mine ? shareBtn() : ''}</div>` : ''}${predTop(n, s)}${s.idea ? `<p class="sidea">${storyText(s.idea, n, seen)}</p>` : ''}${ukIdea(n)}${steps.some(st => [...st.pts, ...(st.more || [])].some(ptWhy)) ? `<p class="s" style="margin:-6px 0 14px"><button class="tlink" data-a="whytoggle" aria-pressed="${whyOn()}">${whyOn() ? 'Hide why each point matters' : 'Show why each point matters'}</button></p>` : ''}
     ${storyBack(n, steps)}<ol class="ssteps">${steps.map((st, k) => `${k && st.bridge ? `<li class="sbridge" aria-hidden="true"><span>↓</span> ${esc(st.bridge)}</li>` : k ? '<li class="sbridge" aria-hidden="true"><span>↓</span></li>' : ''}<li class="sstep${fixHere(n, k) ? ' sfix' : ''}" id="sstep${k}">${fixHere(n, k) ? fixNoteHTML(n, k) : fixPast(n, k)}<h2><span class="snum">${k + 1}</span>${esc(st.h)}${typeof sugBtn === 'function' ? sugBtn(n, 'story.' + (k + 1), 'step') : ''}</h2><ul class="nlist">${st.pts.map(p => ptHTML(p, n, seen)).join('')}</ul>${storyFlow(st.flow, n, seen)}${storyTable(st.table, n, seen)}${predReveal(n, s, k)}${(st.more || []).length ? `<details class="dd ddinline smore">${plusSum('Go deeper')}<ul class="nlist">${st.more.map(p => ptHTML(p, n, seen)).join('')}</ul></details>` : ''}${ukStep(n, (s.steps || []).indexOf(st.src0))}${readMoreHTML(st)}${typeof stepQuickHTML === 'function' ? stepQuickHTML(n, k) : ''}${typeof stepItemsHTML === 'function' ? stepItemsHTML(n, k) : ''}${typeof stepNoteHTML === 'function' ? stepNoteHTML(n, k) : ''}${lookAny() ? lookAt(n, st.h) : ''}</li>`).join('')}</ol>
     ${(s.remember || []).length ? `<div class="sremember"><h3>If you remember nothing else</h3><ol>${s.remember.map(r => `<li>${storyText(ptT(r), n, seen)}${ukSoft(r, n)}</li>`).join('')}</ol></div>` : ''}${typeof storyEndHTML === 'function' ? storyEndHTML(n) : ''}
-    <div class="row" style="margin-top:18px">${testAt >= 0 ? `<button class="btn" data-a="tteach" data-v="${testAt}">✦ Test me${teachHere() ? '' : ' ↗'}</button>` : ''}${typeof secHas === 'function' && secHas(n) ? '<button class="btn" data-a="tview">Notes by heading</button>' : ''}</div>${storyMust(n, s)}
+    <div class="row" style="margin-top:18px">${testAt >= 0 ? `<button class="btn" data-a="tteach" data-v="${testAt}">✦ Test me${teachHere() ? '' : ' ↗'}</button>` : ''}</div>${storyMust(n, s)}
     ${s.status ? `<p class="s m" style="margin:14px 0 0">${esc(s.status)}</p>` : ''}${storyFoot(n, s)}${t.kind === 'p' ? '' : topicChat(n)}
   </div>`;
 }
@@ -201,15 +200,14 @@ act.storyjump = (v) => { ui.noPlace = null; const el = document.getElementById('
 { const base = topicPage; topicPage = function (t) {
   const html = base(t); if (!t || ui.tfedit === t.name || !storyHas(t.name)) return html;
   const a = html.indexOf('<div class="tgrid"><div style="min-width:0">'), b = html.indexOf('<aside class="tside">'); if (a < 0 || b < 0) return html;
-  if (!storyOn(t.name)) return html.slice(0, a) + '<p class="s" style="margin:-4px 0 12px"><button class="tlink" data-a="tview">✦ Read it as a story</button></p>' + html.slice(a);
+
   // Beside the story: where you are in it and your note on that step (storyside in steps.js). What was there (related topics, your
   // cases, cards) comes after the story instead, where it is what to do next.
   const e = html.indexOf('</aside>', b) + 8; if (e < 8 || typeof storySide !== 'function') return html.slice(0, a) + '<div class="tgrid"><div style="min-width:0">' + storyHTML(t) + topicAdd(t.name) + '</div>\n  ' + html.slice(b);
   return html.slice(0, a) + '<div class="tgrid sgrid">' + storySide(t.name) + '<div style="min-width:0">' + storyHTML(t) + topicAdd(t.name) + html.slice(b, e).replace('class="tside"', 'class="tside tafter"') + '</div>\n  ' + html.slice(e);
 }; }
 Object.assign(act, {
-  whytoggle: () => { db.whyOn = !whyOn(); save(); render(); },
-  tview: () => { if (ui.fixAt && db.topicView === 'ref') { ui.fixAt = null; window.scrollTo(0, 0); render(); return; } ui.fixAt = null; db.topicView = db.topicView === 'ref' ? 'story' : 'ref'; save(); window.scrollTo(0, 0); render(); }
+  whytoggle: () => { db.whyOn = !whyOn(); save(); render(); }
 });
 
 // ---------- The page bundle: what is on this page, in Mess's own words, with where it came from
@@ -221,7 +219,7 @@ Object.assign(act, {
 //   1. the story was in stories.js before frozen.js ran, and is still word for word what it was then (openmark.js);
 //   2. it has credit lines, which only a story built from open sources has, and none names a frozen body;
 //   3. every point names its source, and no tag anywhere is a frozen or link-only one (a deny list, so the weakest).
-const BUNDLE_MAX = 2400, BUNDLE_NOTES_MAX = 600, BUNDLE_IDEA_MAX = 400, BUNDLE_CREDITS_MAX = 1200;
+const BUNDLE_MAX = 2400, BUNDLE_IDEA_MAX = 400, BUNDLE_CREDITS_MAX = 1200;
 const FROZEN_TAG = /\b(NICE|BTS|SIGN|GOLD|BNF|CKS)|\b(nice|bts|bnf|cks)\b|\bsign[-_ ]?\d|\bgold[-_ ]?(\d|report|guideline|strategy)|\b(NG|CG|TA|QS|PH|KTT|HST|DG|IPG|MTG|ES)[-_ ]?\d{1,4}\b|\b(ng|cg|qs)[-_ ]?\d{1,4}\b|british thoracic|scottish intercollegiate|global initiative for (chronic )?obstructive|national institute for health and care/;
 const frozenTag = (t) => { const x = String(t || ''); return FROZEN_TAG.test(x) || FROZEN_TAG.test(x.toLowerCase()); };
 const FROZEN_URL = /nice\.org\.uk|brit-thoracic\.org\.uk|thorax\.bmj\.com|sign\.ac\.uk|goldcopd\.org/i;
@@ -246,16 +244,10 @@ function storyStepAt(root) {
   if (inStep && root.contains(inStep)) return +inStep.id.slice(5) || 0;
   let most = 0, best = 0; for (const x of root.querySelectorAll('.sstep')) { const r = x.getBoundingClientRect(), seen = Math.min(r.bottom, innerHeight) - Math.max(r.top, 0), k = +x.id.slice(5) || 0; if (seen > 0 && seen >= Math.min(r.height, innerHeight) / 2) return k; if (seen > best) { best = seen; most = k; } } return most;
 }
-// The student's own lines only, across the topic's sections (noteFromMess in topics.js leaves out Mess's own notes).
-function bundleNotes(n) {
-  const bad = noteFromMess(n), out = []; let len = 0, secs = (db.myNotes || {})[n]; secs = secs && typeof secs === 'object' ? Object.values(secs) : [];
-  for (const sec of secs) { const keep = (Array.isArray(sec) ? sec : []).map(l => String(l || '').trim()).filter(t => t && !bad(t)); if (keep.length > 1 && (typeof frozenCopy !== 'function' || frozenCopy(keep.join(' ')))) continue; for (const t of keep) { if (len + t.length > BUNDLE_NOTES_MAX) return out; out.push(t); len += t.length; } }
-  return out;
-}
 // o.k: a step to use instead of the one on screen. o.sel: selected text (highlight to ask fills this in later).
 function pageBundle(o = {}) {
   try {
-    if (ui.page !== 'Topics' || !pageAt() || !storyOn(pageAt()) || !bundleOpen(pageAt())) return null;
+    if (ui.page !== 'Topics' || !pageAt() || !bundleOpen(pageAt())) return null;
     const n = pageAt(), root = storyDom(n); if (!root) return null;
     const s = STORY[n], steps = storySteps(s), k = Math.max(0, Math.min(Number.isInteger(o.k) ? o.k : storyStepAt(root), steps.length - 1)), st = steps[k];
     const pts = []; let len = 0, cut = false;
@@ -263,12 +255,12 @@ function pageBundle(o = {}) {
     if (!pts.length) return null;
     const credits = []; let cl = 0, more = false; for (const x of s.sources.filter(x => x && x.t)) { const t = String(x.t); if (cl + t.length > BUNDLE_CREDITS_MAX) { more = true; continue; } credits.push({ t, url: httpsOk(x.url) ? x.url : '' }); cl += t.length; }
     const guess = predOk(s) && !predState()[n]; // a guess-first question they have not answered: its answer is in these points
-    return { topic: n, k, step: String(st.h), steps: steps.length, idea: noSrc(s.idea || '').slice(0, BUNDLE_IDEA_MAX), points: pts, cut, credits, moreCredits: more, guess, sel: String(o.sel || '').slice(0, 400), notes: bundleNotes(n) };
+    return { topic: n, k, step: String(st.h), steps: steps.length, idea: noSrc(s.idea || '').slice(0, BUNDLE_IDEA_MAX), points: pts, cut, credits, moreCredits: more, guess, sel: String(o.sel || '').slice(0, 400) };
   } catch (e) { return null; }
 }
 // The bundle as plain text for a model.
 function bundleText(b, notify = true) {
-  return `the topic ${b.topic}, step ${b.k + 1} of ${b.steps}: "${b.step}".\nThe big idea of the page: ${b.idea}\nMess's points for this step, each with its source in brackets:\n${b.points.map(p => '- ' + p.t + ' [' + p.src + ']' + (p.deeper ? ' (go deeper)' : '')).join('\n')}${b.cut ? '\n(More points on this step were left out for length.)' : ''}\nSources: ${b.credits.map(c => c.t).join(' | ')}${b.moreCredits ? ' | (more are listed on the page)' : ''}${b.guess ? '\nThis page opens with a guess-first question they have not answered yet. Do not give its answer away unless they ask for it.' : ''}${b.sel ? '\nThey selected this text: "' + aiOut(b.sel, false) + '"' : ''}${b.notes.length ? '\nTheir own notes on this topic (written by the student, not checked by Mess): ' + aiOut(b.notes.join(' '), notify) : ''}`;
+  return `the topic ${b.topic}, step ${b.k + 1} of ${b.steps}: "${b.step}".\nThe big idea of the page: ${b.idea}\nMess's points for this step, each with its source in brackets:\n${b.points.map(p => '- ' + p.t + ' [' + p.src + ']' + (p.deeper ? ' (go deeper)' : '')).join('\n')}${b.cut ? '\n(More points on this step were left out for length.)' : ''}\nSources: ${b.credits.map(c => c.t).join(' | ')}${b.moreCredits ? ' | (more are listed on the page)' : ''}${b.guess ? '\nThis page opens with a guess-first question they have not answered yet. Do not give its answer away unless they ask for it.' : ''}${b.sel ? '\nThey selected this text: "' + aiOut(b.sel, false) + '"' : ''}`;
 }
 const BUNDLE_RULE = ' If their question is about this page, answer from Mess\'s points for this step first. If you add anything that is not in those points, say plainly that it is not from Mess\'s page and that they should check it.';
 // The two lines under "Ask or search" that say where the ? thinks you are. Redrawn after every render and on scroll,
@@ -364,7 +356,7 @@ function fixNoteHTML(n, k) {
 }
 // Steps you've got wrong before carry a quiet mark, newest first.
 function fixPast(n, k) { const e = missLog().find(x => x.n === n && x.k === k); return e ? `<p class="spast s">You got this wrong on ${esc(dayLabel(e.d))}: ${esc(fixShort(e.right || e.text, 120))}</p>` : ''; }
-const fixQs = (n) => typeof allQs === 'function' ? allQs().filter(Q => qTags(Q).includes(n)) : [];
+const fixQs = (n) => typeof allQs === 'function' ? qsFor(n) /* the topic page's own rule: a question written for another topic isn't one of this one's */.sort((a, b) => !!a.warm - !!b.warm) : [];
 // The commonest cause so far, once there are a few, with its tip (shown in How it’s going).
 function fixPattern() {
   const done = missLog().filter(fixReason); if (done.length < 3) return null;
@@ -500,16 +492,14 @@ function predReveal(n, s, k) {
   const right = st.pick === p.a;
   return `<div class="spans ${right ? 'ok' : 'no'}"><p style="margin:0 0 4px"><b>${right ? 'You guessed right.' : 'Before reading, you guessed: ' + esc(p.opts[st.pick] || '') + '.'}</b>${right ? '' : ' The answer: ' + esc(p.opts[p.a]) + '.'}</p>${p.why ? `<p class="s" style="margin:0">${esc(p.why)}</p>` : ''}</div>`;
 }
-// The explain card: due in a week, typed then checked against a short list.
-function predExplainCard(n, s) {
-  const e = s.explain; if (!e || !e.q || !Array.isArray(e.check) || !e.check.length) return;
-  if (addCard(e.q, e.check.map(c => '• ' + c).join('\n'), 'Explain', n)) { const c = db.cards[db.cards.length - 1]; c.kind = 'explain'; c.check = e.check.slice(0, 4); c.due = Date.now() + 7 * 864e5; }
-}
+// The explain cards a story has: saved for a week's time, and kept true to the story after that (saved.js).
+const savedLoad = () => loadScript('js/saved.js', () => typeof explainSave === 'function');
+const predExplainCard = (n, s) => typeof explainSave === 'function' ? explainSave(n, s) : savedLoad().then(() => explainSave(n, s), () => {});
 // Read to the end without opening the small line: the explain card still comes back in a week, as it does after a guess or a skip.
 function predRead(n) { const s = storyGet(n); if (predOk(s) && !predState()[n] && !predFull(n)) predExplainCard(n, s); }
 Object.assign(act, {
   predopen: () => { const n = pageAt(); ui.predOpen = ui.predOpen === n ? null : n; render(); const b = document.querySelector('.spqb'); if (b) b.focus({ preventScroll: true }); },
-  predpick: (v) => { const n = pageAt(), s = storyGet(n); if (!predOk(s)) return; predState()[n] = { pick: +v, d: new Date().toISOString().slice(0, 10) }; predExplainCard(n, s); save(); render(); },
+  predpick: (v) => { const n = pageAt(), s = storyGet(n); if (!predOk(s)) return; predState()[n] = { pick: +v, d: new Date().toISOString().slice(0, 10) }; predExplainCard(n, s); save(); render(); if (KEYED) stayOn(document.querySelector('.spdone')); },
   predskip: () => { const n = pageAt(), s = storyGet(n); if (!predOk(s)) return; predState()[n] = { skip: true, d: new Date().toISOString().slice(0, 10) }; predExplainCard(n, s); save(); render(); },
   predjump: (v) => { const el = document.getElementById('sstep' + v); if (el) el.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
 });

@@ -55,6 +55,7 @@ For EVERY item answer "yes", "no" or "n.a." for each of:
 - nothing_added: the summary states no fact, group, cause or instruction that its claims do not state. Linking lines and the big idea may frame and connect, but any fact inside them must be in the claims.
 - not_misleading: a summary is allowed to leave detail out. Answer "no" only if what is left out would change what a student does: a missing exception, a missing condition for acting, a missing "do not", or a group wrongly widened. A summary that says there is more ("with exceptions", "unless") is not misleading.
 For a table or diagram, check every cell and every path.
+For an explain-later question (its kind says so), the points must explain the answer to a student who only has the card. Answer "no" to not_misleading if a step between cause and result is missing, a point answers something the question did not ask, a point only names the thing instead of giving the reason, or a term a final-year student may not know is left unexplained. Say which in the note.
 verdict: "confirmed" only if all four are yes or n.a.; otherwise "disputed".
 notes: one specific sentence per item saying what you checked or exactly what is wrong. Never reuse a note.
 Be strict. Finding problems is the point.

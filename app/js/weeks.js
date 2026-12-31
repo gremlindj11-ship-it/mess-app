@@ -5,7 +5,7 @@
 // "Delete everything on this device" empties the whole store, these included. Sample data is never copied.
 const WEEK = 7 * 864e5, WEEKS_KEPT = 3, FULL_AT = 3.5e6; // Safari stops a site at about 5 million characters
 let WEEKS = [];
-const hasWork = (d) => ['history', 'cards', 'cases', 'myQs', 'scores', 'tasks', 'missed'].some(k => Array.isArray(d[k]) && d[k].length) || (!!d.myNotes && Object.keys(d.myNotes).length > 0);
+const hasWork = (d) => ['history', 'cards', 'cases', 'myQs', 'scores', 'tasks', 'missed'].some(k => Array.isArray(d[k]) && d[k].length) || (!!d.myNotes && Object.keys(d.myNotes).length > 0) || (!!d.ownNotes && Object.keys(d.ownNotes).length > 0);
 async function weeksPut(list) { const d = await idb(); return new Promise((ok, no) => { const t = d.transaction('kv', 'readwrite'); t.objectStore('kv').put(list, 'weeks'); t.oncomplete = () => { d.close(); ok(); }; t.onerror = t.onabort = () => { d.close(); no(t.error); }; }); }
 async function weeksGet() { const d = await idb(); return new Promise((ok, no) => { const q = d.transaction('kv').objectStore('kv').get('weeks'); q.onsuccess = () => { d.close(); ok((Array.isArray(q.result) ? q.result : []).filter(w => w && typeof w.at === 'number' && typeof w.db === 'string')); }; q.onerror = () => { d.close(); no(q.error); }; }); }
 async function weeksKeep(now) {

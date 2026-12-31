@@ -426,8 +426,8 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Coeliac disease ↔ Diabetes type 1 | related in the topic web | related in the topic web | rejected L1 |
 | Coeliac disease ↔ Inflammatory bowel disease | related in the topic web | related in the topic web | no candidate |
 | Coeliac disease ↔ Iron deficiency anaemia | related in the topic web | related in the topic web | no candidate |
-| COPD ↔ Pneumonia | related in the topic web | related in the topic web | rejected L1 |
-| COPD ↔ Respiratory failure | related in the topic web | related in the topic web | rejected L1, waiting for checkers, rejected L1, waiting for checkers |
+| COPD ↔ Pneumonia | related in the topic web | related in the topic web | rejected L1, waiting for checkers |
+| COPD ↔ Respiratory failure | related in the topic web | related in the topic web | rejected L1, waiting for checkers, waiting for checkers, rejected L1, waiting for checkers |
 | Croup ↔ Upper respiratory tract infection | related in the topic web | related in the topic web | no candidate |
 | Cushing's syndrome ↔ Diabetes type 2 | related in the topic web | related in the topic web | waiting for checkers |
 | Cushing's syndrome ↔ Hypertension | related in the topic web | related in the topic web | waiting for checkers |
@@ -1056,10 +1056,10 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Cardiomyopathy | linked only | Acute coronary syndrome, Aortic stenosis, Atrial fibrillation, Atrial flutter, Heart failure, Infective endocarditis | 11 (6) |
 | Menopause | linked only | Endometriosis, Giant cell arteritis, Gout, Osteoporosis, Systemic lupus erythematosus, Urinary tract infection | 8 (5) |
 | Abscess | linked only | Appendicitis, Cholecystitis, Diverticulitis, Infective endocarditis, Tonsillitis | 13 (8) |
-| Acid-base abnormality | linked only | Asthma, Diabetic ketoacidosis, Respiratory failure, Sepsis | 7 (3) |
+| Acid-base abnormality | linked only | Asthma, Diabetic ketoacidosis, Respiratory failure, Sepsis | 8 (3) |
+| Candidiasis | linked only | COPD, Diabetes type 1, Diabetes type 2, Gestational diabetes | 4 (1) |
 | Congenital heart disease | linked only | Atrial flutter, Bronchiolitis, Hypertension, Infective endocarditis | 4 (3) |
 | Vasculitis | linked only | Acute kidney injury, Giant cell arteritis, Pericarditis, Pulmonary embolism | 5 (3) |
-| Candidiasis | linked only | Diabetes type 1, Diabetes type 2, Gestational diabetes | 3 (0) |
 | Conjunctivitis | linked only | Chlamydia, Gonorrhoea, Tonsillitis | 3 (2) |
 | Heart block | linked only | Atrial flutter, Depression, Hypertension | 6 (2) |
 | Malnutrition | linked only | Cirrhosis, Hypoglycaemia, Parkinson's disease | 3 (3) |
@@ -1154,11 +1154,11 @@ Ranked by need: a path needs it, then a look-alike pair, then related in the top
 | Uveitis | linked only | Chlamydia | 1 (1) |
 | Whooping cough | linked only | Croup | 1 (0) |
 
-## Held links (491): rejected, kept so they are not suggested again
+## Held links (492): rejected, kept so they are not suggested again
 
 | Why | Links |
 |---|---|
-| rejected L1: the row names both but says nothing about how they relate | 370 |
+| rejected L1: the row names both but says nothing about how they relate | 371 |
 | rejected L1: no relationship words in the quote | 99 |
 | rejected L3: The quote suggests that angina symptoms may indicate a heart attack is occurring | 1 |
 | rejected L3: The quote lists atrial fibrillation as a complication of 'heart valve disease' g | 1 |

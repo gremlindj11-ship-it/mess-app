@@ -11,12 +11,12 @@ const fits = async (page, where) => {
   need(r.over <= 1, where + ': the page is ' + r.over + ' px too wide');
 };
 const goIn = async (page, base) => {
-  await page.goto(base); await page.locator('[data-a=skipintro]').first().click(); await page.locator('button.ask').first().waitFor();
+  await page.goto(base); await page.locator('[data-a=tpall]').first().click(); await page.locator(':is(.ask, .tpask):visible').first().waitFor();
 };
 const JOURNEYS = {
   'pet chat': async (page, base) => {
     const errs = errors(page); await goIn(page, base);
-    await page.locator('button.ask').first().click(); const box = page.locator('#askin'); await box.waitFor(); await box.click(); await fits(page, 'Typing in the chat');
+    await page.locator(':is(.ask, .tpask):visible').first().click(); const box = page.locator('#askin'); await box.waitFor(); await box.click(); await fits(page, 'Typing in the chat');
     const y = await page.evaluate(() => { const b = document.querySelector('#askin').getBoundingClientRect(), v = window.visualViewport; return { bottom: b.bottom, seen: v ? v.offsetTop + v.height : innerHeight }; });
     need(y.bottom <= y.seen + 2, 'The box you type in is hidden behind the keyboard');
     await box.fill('where are the games'); await box.press('Enter');

@@ -37,6 +37,7 @@ function lcLay() {
   if (p3.querySelector('#note')) pg.querySelector('.lpnote').remove();
   { const b = document.querySelector('#app .panebar'); if (b) b.remove(); } old.replaceWith(pg);
   if (f && f !== document.body && f.isConnected && document.activeElement !== f) try { f.focus({ preventScroll: true }); } catch (e) { }
+  if (f && !f.isConnected && KEYED) stayOn(pg.querySelector('h1')); // the heading the keyboard was put on went with the old layout
   if (LC_AT !== ui.curId) { LC_AT = ui.curId; const on = side.querySelector('.case.on'); if (on && !ui.curAuto) requestAnimationFrame(() => { if (on.isConnected) on.scrollIntoView({ block: 'nearest' }); }); }
 }
 // One log: its name and what can be done with it on one line, what it is on the next, then its parts.

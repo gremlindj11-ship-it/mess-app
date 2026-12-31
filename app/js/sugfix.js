@@ -1,7 +1,7 @@
 // Mess · sugfix.js · "Suggest a fix": one small button on every piece of Mess's content, so anyone who spots
 // something wrong (a student, or a reviewer Sofia has asked to look) can say so in a tap. Sofia, 14 Dec.
 // It is only a link to hello@messmed.co.uk carrying the topic and a tag for the exact item ("Topic: ...\nClaim ID: ...");
-// mailpanel.js turns any such link into the "Message Sofia" form, which posts to /api/contact and emails her. No account,
+// mailpanel.js turns any such link into the "Message us" form, which posts to /api/contact and emails her. No account,
 // and nothing is sent but the message, the optional reply address, the topic and the tag. With the form down it is still
 // a plain email link. It says nothing about who has or has not checked the item.
 // Tags: story.<step number> · q.<question id> · card.<card id> · osce.<station id> · sum.<kind of sum>.

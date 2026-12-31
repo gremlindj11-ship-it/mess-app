@@ -21,3 +21,5 @@ Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilo
 **Statements not used:** 12, 35, 36, 37. A row is left out when a checker disputed it, when its figure is still held, or when it repeats another.
 
 **Changed 24 Dec, after a student-style read.** Lines were reordered, shortened or moved under the plus. The steps are now: 1. What makes the hole?; 2. Would you recognise one?; 3. It is bleeding: how is it stopped?; 4. How do you stop it coming back?; 5. What if it goes right through?; 6. Ulcer or cancer?. Where an answer above names a step by number, this list is the one to follow.
+
+**Changed 30 Dec: headings that ask only what the open lines answer.** "What if it goes right through?" is now "When an ulcer goes right through". The answers to the old questions wait behind the "UK practice not checked yet" tap.

@@ -35,10 +35,12 @@ function whoIn(t, fine) {
 const whoOut = (t, fine) => { const s = String(t || ''); let o = '', at = 0; whoIn(s, fine).forEach(h => { o += s.slice(at, h.start) + '[' + h.kind + ']'; at = h.end; }); return o + s.slice(at); };
 // What looks like it says who a patient is: the patterns are WHO in intake.js. While typing, and on an open log, only the likely ones are said
 // (a bed or a ward would nag); before anything leaves Mess, all of them are asked about (leaveAsk below).
-const flagIn = (t, fine) => whoIn(t, fine).find(h => !h.soft) || null; // less anything the student has said isn't a patient's
+// The first of them is the one to answer; the words name every kind there is, so a name can't hide a date of birth behind it (30 Dec 2026).
+const flagIn = (t, fine) => flagSay(whoIn(t, fine)); // less anything the student has said isn't a patient's
+const flagSay = (hits) => { const l = hits.filter(h => !h.soft); if (!l.length) return null; const k = [...new Set(l.map(h => h.what.replace(/^This looks like |\.$/g, '')))]; return k.length < 2 ? l[0] : { ...l[0], what: `This looks like ${k.slice(0, -1).join(', ')} and ${k[k.length - 1]}.` }; };
 const caseBits = (c) => [['title', c.title], ...secsOf(c).map(([k]) => [k, c[k]])].filter(x => typeof x[1] === 'string' && x[1]);
 const caseWho = (c) => caseBits(c).flatMap(([, t]) => whoIn(t, c.fine));
-const caseFlag = (c) => caseWho(c).find(h => !h.soft) || null;
+const caseFlag = (c) => flagSay(caseWho(c));
 const flagOf = (c) => { const f = caseFlag(c); return f ? f.what + ' Best to remove it.' : ''; };
 const flagBox = (c) => { const f = caseFlag(c); return f ? `<div class="warn whobox" role="alert"><p>${f.what} <b>${esc(f.it)}</b></p><button class="tlink" data-a="casefine">It isn’t a patient’s</button></div>` : ''; };
 // A copy with every one of those taken out. The log itself is never touched.

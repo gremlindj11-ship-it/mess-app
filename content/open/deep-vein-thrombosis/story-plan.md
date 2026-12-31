@@ -25,3 +25,5 @@ Rewritten by Claude on 24 Dec 2026 in the style of the giant cell arteritis pilo
 **Changed 27 Dec.** Added: HRT tablets beside patches (43), what a negative scan of the upper leg leaves open (27), suspected pulmonary embolism in pregnancy (44), and telling post-thrombotic syndrome from a new clot (37). These four are no longer among the statements not used.
 
 **Changed 30 Dec, before shipping.** Row 47 (NHS treatment) opens the treatment step, as in the live story. The second closing line is the live 999 line (17) in place of anticoagulation for proximal DVT, which stays in the table.
+
+**Changed 30 Dec: headings that ask only what the open lines answer.** "Can a blood test settle it?" is now "Does a raised D-dimer prove a clot?"; "Does it matter where the clot is?" is now "Treating the clot"; "What changes in pregnancy?" is now "DVT in pregnancy". The answers to the old questions wait behind the "UK practice not checked yet" tap.

@@ -38,7 +38,7 @@ for (const f of folders) {
       for (const r of (step.table || {}).claims || []) add(f, r, 'story', `step ${k + 1} table`, 'story');
       for (const r of (step.flow || {}).claims || []) add(f, r, 'story', `step ${k + 1} flow`, 'story');
     });
-    for (const part of ['predict', 'explain']) for (const r of (st[part] || {}).rows || []) add(f, r, 'story', part, 'story');
+    for (const part of ['predict', 'explain', 'explain2']) for (const r of (st[part] || {}).rows || []) add(f, r, 'story', part, 'story');
   }
   for (const q of (json(join(OPEN, f, 'questions.json')) || {}).questions || []) for (const o of q.options || []) for (const r of o.rows || []) add(f, r, 'question', q.id, 'question');
   for (const c of (json(join(OPEN, f, 'cards.json')) || {}).cards || []) for (const r of c.rows || []) add(f, r, 'card', c.id, 'card');

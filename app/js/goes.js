@@ -1,20 +1,20 @@
 // Mess · goes.js · "Goes with it" at the end of a story (29 Dec 2026; Sofia picked "Reasons plus mixed questions"). Each topic that goes with this one says
 // why, in a line from one of the two stories, word for word; what the student has on it is marked and comes first; one button mixes questions on both.
 // GOES holds no clinical words: story, other topic, and a fingerprint of the line. The line itself is always read out of the story as it is now, so a
-// story that is rewritten simply stops giving its old reason (tests/goes-with.test.js lists those). The lines were picked by one AI reading every line that
+// story that is rewritten stops giving its old reason, and tests/goes-with.test.js then fails with the lines to pick from (30 Dec 2026: 11 had gone unseen). The lines were picked by one AI reading every line that
 // names both topics (picks: build-app/topic-links/reasons.json in the project files); they are checked story lines, the picking is not a check.
 // Topics with no line stay in the last fold with the "not checked yet" mark. Loaded just after Mess opens (boot.js); topicPage falls back to the plain list.
 const GOES = `Acute coronary syndrome|Angina|1i1tlp0
 Acute coronary syndrome|Pericarditis|19z8jqx
 Acute kidney injury|Chronic kidney disease|1jqbcoi
+Acute kidney injury|Sepsis|1cws28h
 Addison's disease|HIV|kue797
 Addison's disease|Stroke|1x362nw
-Angina|Asthma|22d9yq
 Angina|Stroke|1n6ct4v
 Aortic dissection|Pulmonary embolism|1mmnpup
 Aortic stenosis|Atrial fibrillation|5q1snj
 Aortic stenosis|Chronic kidney disease|b89gkq
-Aortic stenosis|Heart failure|g91op8
+Aortic stenosis|Heart failure|ss85ni
 Aortic stenosis|Infective endocarditis|5q1snj
 Aortic stenosis|Stroke|5q1snj
 Atrial fibrillation|Chronic kidney disease|nfk0di
@@ -24,18 +24,15 @@ Atrial flutter|COPD|1iyz9gq
 Atrial flutter|Heart failure|vwaak6
 Atrial flutter|Hypertension|1iyz9gq
 Atrial flutter|Stroke|vwaak6
-Bronchiolitis|Respiratory failure|1jtaqwa
 COPD|Asthma|mnnidt
 Cataracts|Retinal detachment|8gqsdw
 Chlamydia|Pelvic inflammatory disease|su2dh3
 Cholecystitis|Sepsis|19uv8lx
 Chronic kidney disease|Kidney stones|6r1a2g
-Chronic kidney disease|Pericarditis|1r3k7re
 Cushing's syndrome|Kidney stones|lzp8xm
 Cushing's syndrome|Stroke|lzp8xm
 Deep vein thrombosis|Cellulitis|1944c62
-Deep vein thrombosis|Heart failure|bujgx
-Deep vein thrombosis|Pulmonary embolism|1bjv71d
+Deep vein thrombosis|Heart failure|1kdrfxq
 Depression|Bipolar disorder|1lxtp0k
 Diverticulitis|Sepsis|12271we
 Endometriosis|Anxiety|ndqvx4
@@ -46,7 +43,6 @@ Giant cell arteritis|Stroke|1trh9qc
 Gonorrhoea|Pelvic inflammatory disease|bkqkby
 Gout|Hypertension|19e2ef0
 Gout|Kidney stones|2ovnn4
-Gout|Septic arthritis|1tydpam
 Heart failure|Chronic kidney disease|bj3cdr
 Hyperlipidaemia|Peripheral arterial disease|16cmwsf
 Hyperlipidaemia|Stroke|1tzznv8
@@ -57,23 +53,21 @@ Infective endocarditis|Heart failure|q12lsk
 Iron deficiency anaemia|Haemorrhoids|1grhce3
 Iron deficiency anaemia|Heart failure|l2n16b
 Kidney stones|Abdominal aortic aneurysm|13w2ow6
-Kidney stones|Sepsis|11wl6pn
 Pericarditis|Aortic dissection|1r9t45k
 Pericarditis|Pulmonary embolism|1r9t45k
 Peripheral arterial disease|Deep vein thrombosis|c9djsq
 Peripheral arterial disease|Stroke|kky948
+Pulmonary embolism|Deep vein thrombosis|1bvsq7r
 Respiratory failure|Asthma|ums7r1
 Respiratory failure|COPD|ums7r1
 Rheumatoid arthritis|Gout|iivwpr
 Rheumatoid arthritis|Stroke|1lwsd3f
 Sarcoidosis|Kidney stones|1eaoojx
 Schizophrenia|Depression|b8b68k
-Sepsis|Acute kidney injury|1sk3ba2
 Septic arthritis|Gonorrhoea|l50l1r
+Septic arthritis|Gout|si3vk2
 Septic arthritis|Rheumatoid arthritis|l50l1r
-Septic arthritis|Sepsis|reoap1
 Sickle cell disease|Stroke|1sx90jd
-Stroke|Acute coronary syndrome|zaubef
 Stroke|Atrial fibrillation|1w90d87
 Stroke|Hypertension|1w90d87
 Urinary tract infection|Sepsis|hx8kh8
