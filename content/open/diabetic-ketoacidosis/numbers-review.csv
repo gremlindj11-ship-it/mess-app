@@ -16,3 +16,10 @@ row,figure,where,verdict,why
 19,7.3,pmc5375966 b11.s3,rejected,"llama: The source sentence mentions pH <7.3, which is the opposite of what is stated in the review."
 44,first hour,pmc10416834 b19.s3,rejected,"llama: The source sentence mentions 'at least 1 h' after the initiation of fluid administration, which implies a range of time, whereas the statement specifies 'the first hour'."
 52,13.9 mmol,pmc10289692 b28.s1,accepted,two checkers: gemini and llama
+19,3.0 mmol,pmc5375966 b11.s2,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.122, below 0.15; not sent to the judge"
+19,7.3,pmc5375966 b13.s1,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.026, below 0.15; not sent to the judge"
+53,3.0 mmol,pmc10416834 b13.s4,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.081, below 0.15; not sent to the judge"
+19,3.0 mmol,pmc11343900 b33.s4,rejected,"gemini: While the figure matches, the source sentence refers to the diagnosis of DKA in adults rather than HHS in paediatrics."
+44,first hour,pmc10416834 b26.s1,rejected,"gemini: The source states insulin should be given at least 1 h after, whereas the statement limits fluid to the first hour."
+54,7.3,pmc10416834 b27.s2,rejected,"gemini: Although the figure 7.3 matches, the source sentence refers to the target pH for resolution of diabetic ketoacidosis rather than diagnostic criteria."
+61,first hour,pmc10416834 b26.s1,rejected,"gemini: The source specifies waiting at least 1 hour, which does not restrict the hydrating fluid to strictly the first hour as stated."
