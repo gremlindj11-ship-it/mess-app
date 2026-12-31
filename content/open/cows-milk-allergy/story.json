@@ -1,0 +1,235 @@
+{
+  "topic": "Cow's milk allergy",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the immune reaction to milk protein, IgE-mediated and non-IgE-mediated types, symptoms, emergencies, elimination and re-challenge, feeding, and how children outgrow it.",
+  "not_covered": "The gaps list how long to stay milk-free, calcium for a breastfeeding mother and the details of the milk ladder.",
+  "idea": "The immune system reacts to the protein in milk. Lactose, the sugar, isn't the problem.",
+  "idea_rows": [
+    28
+  ],
+  "steps": [
+    {
+      "h": "Is it anaphylaxis?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Sudden swelling of the lips or throat, or struggling to breathe: call an ambulance. If they have adrenaline, use it straight away, before the call. Call even if they seem better."
+        }
+      ]
+    },
+    {
+      "h": "What else could it look like?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Skin: hives, eczema, swelling, or a rash where milk touched."
+        },
+        {
+          "row": 10,
+          "short": "Gut: vomiting, colic, loose stools, sometimes with blood."
+        },
+        {
+          "row": 11,
+          "short": "Breathing: a runny nose, wheeze, or a swollen voice box."
+        },
+        {
+          "row": 12,
+          "short": "None of these proves it."
+        },
+        {
+          "row": 14,
+          "short": "Take it more seriously if there are several, they are severe, or they won't settle."
+        },
+        {
+          "row": 29,
+          "short": "The delayed kind can look like reflux."
+        }
+      ]
+    },
+    {
+      "h": "Why does it happen?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 28,
+          "short": "It is an immune reaction to a protein. Lactose intolerance is a missing enzyme for a sugar."
+        },
+        {
+          "row": 4,
+          "short": "Some reactions are fast, driven by IgE. Others are delayed, driven by cells. Some are both."
+        },
+        {
+          "row": 7,
+          "short": "Being prone to allergy may play a part."
+        }
+      ],
+      "more": [
+        {
+          "row": 6,
+          "short": "Fast ones usually start within minutes to 2 hours. Delayed ones are harder to pin on milk."
+        }
+      ]
+    },
+    {
+      "h": "Prove it",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Fast kind: a skin prick or IgE blood test can help."
+        },
+        {
+          "row": 18,
+          "short": "Delayed kind: no test can tell you."
+        },
+        {
+          "row": 19,
+          "short": "Strictly no milk, then bring it back. The proof is getting better, then getting symptoms again."
+        },
+        {
+          "row": 21,
+          "short": "Skip that, and babies who would have got better anyway may be labelled allergic."
+        },
+        {
+          "row": 22,
+          "short": "The fast kind, or severe delayed kinds: reintroduce milk only with medical supervision."
+        }
+      ],
+      "more": [
+        {
+          "row": 20,
+          "short": "The milk-free trial: 1 to 2 weeks for the fast kind, 2 to 4 for the delayed."
+        }
+      ]
+    },
+    {
+      "h": "Feed the baby",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 24,
+          "short": "Breastfeeding should carry on."
+        },
+        {
+          "row": 23,
+          "short": "The mother should cut out cow's milk completely."
+        },
+        {
+          "row": 25,
+          "short": "On formula: extensively hydrolysed, or even amino acid formula."
+        },
+        {
+          "row": 27,
+          "short": "Lactose itself is usually fine, unless the gut is damaged."
+        },
+        {
+          "row": 35,
+          "short": "Soya formula is not recommended for young babies with it."
+        }
+      ],
+      "more": [
+        {
+          "row": 26,
+          "short": "Under 6 months, soya formula is not recommended."
+        }
+      ]
+    },
+    {
+      "h": "Will they grow out of it?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Almost always, with the delayed kind, in early childhood."
+        },
+        {
+          "row": 33,
+          "short": "Many children outgrow it. Some allergies can last for life."
+        },
+        {
+          "row": 32,
+          "short": "High or rising IgE levels suggest it will last longer."
+        },
+        {
+          "row": 34,
+          "short": "A milk ladder brings milk back step by step at home. It was made for the delayed kind, and isn't established for the fast kind."
+        },
+        {
+          "row": 30,
+          "short": "A wrong label can mean a diet that isn't needed, and poor nutrition."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Food allergies in babies and young children",
+          "url": "https://www.nhs.uk/baby/weaning-and-feeding/food-allergies-in-babies-and-young-children/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Protein, not sugar.",
+    "Better without milk isn't proof. It must come back with milk.",
+    "Most delayed allergies go in early childhood."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How long an infant should stay milk-free before trying again"
+    },
+    {
+      "t": "Calcium and vitamin D for a mother on a milk-free diet"
+    },
+    {
+      "t": "How each step of a milk ladder is done"
+    }
+  ],
+  "predict": {
+    "q": "A baby's symptoms settle after a milk-free trial. Is it cow's milk allergy?",
+    "opts": [
+      "Not proven until milk brings it back",
+      "Yes, getting better proves it",
+      "No, allergy never settles"
+    ],
+    "a": 0,
+    "step": 3,
+    "why": "Without giving milk again, it is only a presumption. Some babies would have got better anyway.",
+    "rows": [
+      19,
+      21
+    ]
+  },
+  "explain": {
+    "q": "How do you prove cow's milk allergy?",
+    "check": [
+      "It improves when milk is strictly avoided",
+      "It comes back when milk is reintroduced",
+      "Without that, some babies are wrongly labelled"
+    ],
+    "rows": [
+      19,
+      21
+    ]
+  },
+  "remember_rows": [
+    [
+      28
+    ],
+    [
+      19
+    ],
+    [
+      31
+    ]
+  ],
+  "trim": true
+}

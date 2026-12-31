@@ -1,0 +1,590 @@
+{
+ "topic": "Sarcoidosis",
+ "writer": "gpt",
+ "written": "2026-12-19",
+ "questions": [
+  {
+   "id": "sarcoid-dry-cough",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How organ involvement shows",
+   "stem": "A woman with sarcoidosis has a persistent dry cough and shortness of breath.",
+   "task": "Which site of involvement best accounts for these symptoms?",
+   "options": [
+    {
+     "t": "The lungs",
+     "role": "key",
+     "rows": [
+      12,
+      13
+     ]
+    },
+    {
+     "t": "The skin",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "Skin involvement can cause tender bumps or patches. Breathlessness and a persistent dry cough are the main symptoms of pulmonary sarcoidosis."
+    },
+    {
+     "t": "The eyes",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      15
+     ],
+     "why": "Eye involvement can cause red or sore eyes. Breathlessness and a persistent dry cough are the main symptoms of pulmonary sarcoidosis."
+    }
+   ],
+   "idea": "Persistent dry cough and breathlessness are the main symptoms of pulmonary sarcoidosis."
+  },
+  {
+   "id": "sarcoid-lung-biopsy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How doctors investigate",
+   "stem": "A clinician investigates suspected pulmonary sarcoidosis and wants to examine a small sample of lung tissue under a microscope.",
+   "task": "Which investigation can provide the sample?",
+   "options": [
+    {
+     "t": "Endoscopic examination of the lungs",
+     "role": "key",
+     "rows": [
+      21
+     ]
+    },
+    {
+     "t": "Computed tomography of the lungs",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "CT can look for signs of pulmonary sarcoidosis. Tissue can be removed for biopsy during endoscopic examination."
+    },
+    {
+     "t": "Plain radiography of the chest",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      21
+     ],
+     "why": "A chest X-ray can look for signs of pulmonary sarcoidosis. Tissue can be removed for biopsy during endoscopic examination."
+    }
+   ],
+   "idea": "An endoscope may be passed down the throat to examine the lungs. A small tissue sample can also be removed for biopsy."
+  },
+  {
+   "id": "sarcoid-gradual-course",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the course can differ",
+   "stem": "A man has sarcoidosis. His symptoms develop gradually and worsen over time.",
+   "task": "Which course does this describe?",
+   "options": [
+    {
+     "t": "Chronic sarcoidosis with progressive symptoms",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Acute sarcoidosis with sudden symptoms",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      17
+     ],
+     "why": "In acute sarcoidosis, symptoms start suddenly and usually clear within a few months or years."
+    },
+    {
+     "t": "Incidental sarcoidosis without any symptoms",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      17
+     ],
+     "why": "Sarcoidosis can be found after an X-ray for another reason when the person has no symptoms. This person has progressively worse symptoms."
+    }
+   ],
+   "idea": "A few people have gradually worsening symptoms of chronic sarcoidosis. Many granulomas can form in an organ and impair its function."
+  },
+  {
+   "id": "sarcoid-usual-medicine",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When treatment is needed",
+   "stem": "A doctor recommends treatment for sarcoidosis to relieve symptoms and help prevent organ damage.",
+   "task": "Which medicine is usually used?",
+   "options": [
+    {
+     "t": "Steroid tablets",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Paracetamol tablets",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      27
+     ],
+     "why": "Paracetamol is an example of a painkiller that can help with flare-up pain when sarcoidosis is resolving on its own and does not need treatment."
+    },
+    {
+     "t": "An alternative immunosuppressant",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      32
+     ],
+     "why": "Another immunosuppressant may be used if steroids are insufficient or there are concerns about steroid side effects."
+    }
+   ],
+   "idea": "When treatment is recommended, steroid tablets are usually used to reduce inflammation, prevent scarring and help protect affected organs."
+  },
+  {
+   "id": "sarcoid-steroid-dose-pattern",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What to watch during treatment",
+   "stem": "A patient with sarcoidosis starts treatment with steroid tablets.",
+   "task": "Which dose pattern might be used?",
+   "options": [
+    {
+     "t": "A short high-dose period followed by a longer low-dose period",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "A short low-dose period followed by a longer high-dose period",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "The pattern described is an initial high dose for a short period, followed by a low dose."
+    },
+    {
+     "t": "A high dose that continues unchanged for months or years",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "If an initial high dose is used, the described pattern switches to a low dose for the following months or years."
+    }
+   ],
+   "idea": "An initial high dose may be used briefly, followed by a low dose for months or years. The condition is monitored to see how well treatment is working."
+  },
+  {
+   "id": "sarcoid-bone-supplements",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What to watch during treatment",
+   "stem": "A man taking long-term steroid tablets for sarcoidosis asks about calcium and vitamin D to help protect his bones.",
+   "task": "How should he approach these supplements?",
+   "options": [
+    {
+     "t": "Take them only if a doctor advises it",
+     "role": "key",
+     "rows": [
+      30
+     ]
+    },
+    {
+     "t": "Start them now without asking the doctor",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "Supplements may help reduce osteoporosis risk in some cases, but they should be taken only if a doctor advises them."
+    },
+    {
+     "t": "Avoid them regardless of a doctor's advice",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "A doctor may advise them in some cases to help reduce osteoporosis risk from long-term steroids."
+    }
+   ],
+   "idea": "Calcium or vitamin D may reduce osteoporosis risk in some people taking long-term steroids for sarcoidosis. Take supplements only if advised by a doctor."
+  },
+  {
+   "id": "sarcoid-sba-watch",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When treatment is needed",
+   "stem": "A 34-year-old woman had a chest X-ray for a pre-employment check. It showed changes, and after further tests she was diagnosed with pulmonary sarcoidosis. She has no symptoms and works full time. At review six months later her X-ray changes are smaller than before.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Monitoring without treatment",
+     "role": "key",
+     "rows": [
+      24,
+      26
+     ]
+    },
+    {
+     "t": "A course of steroid tablets",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      27
+     ],
+     "why": "Many people do not need treatment; she has no symptoms and is improving."
+    },
+    {
+     "t": "Oral methotrexate",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      24
+     ],
+     "why": "Other medicines may be used if steroids are not enough; she needs no treatment now."
+    },
+    {
+     "t": "Infliximab infusions",
+     "role": "elsewhere",
+     "rows": [
+      32,
+      24
+     ],
+     "why": "Many people need no treatment, and hers is already improving."
+    },
+    {
+     "t": "Long-term oxygen at home",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "She has no symptoms and her X-ray is improving."
+    }
+   ],
+   "idea": "Many people with sarcoidosis do not need treatment, as it often goes away on its own; doctors monitor those not having treatment to check whether it is getting better or worse."
+  },
+  {
+   "id": "sarcoid-sba-steroid-sparing",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "When treatment is needed",
+   "stem": "A 51-year-old man has chronic pulmonary sarcoidosis with breathlessness that has slowly worsened over two years. He has taken steroid tablets for most of that time. His symptoms are still not controlled, and he has gained weight and had mood swings on higher doses.",
+   "task": "Which medicine is most appropriate to add?",
+   "options": [
+    {
+     "t": "Methotrexate",
+     "role": "key",
+     "rows": [
+      32
+     ]
+    },
+    {
+     "t": "Inhaled salbutamol",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "An immunosuppressant might be recommended when steroids are not enough."
+    },
+    {
+     "t": "Naproxen",
+     "role": "elsewhere",
+     "rows": [
+      25
+     ],
+     "why": "Simple painkillers suit mild disease that is going away by itself."
+    },
+    {
+     "t": "Higher-dose prednisolone",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      32
+     ],
+     "why": "Higher doses have already caused side effects without controlling his symptoms."
+    },
+    {
+     "t": "Long-term doxycycline",
+     "role": "elsewhere",
+     "rows": [
+      32
+     ],
+     "why": "An immunosuppressant might be recommended when steroids are not enough."
+    }
+   ],
+   "idea": "If steroids are not enough or there are concerns about their side effects, an immunosuppressant might be recommended to improve symptoms by reducing immune system activity."
+  },
+  {
+   "id": "sarcoid-sba-tissue",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What sarcoidosis is",
+   "stem": "A 43-year-old woman has had a dry cough and breathlessness on hills for four months. A chest X-ray and a CT scan suggest sarcoidosis in her lungs. Her specialist wants to see granulomas under the microscope before deciding on treatment.",
+   "task": "Which investigation is most appropriate next?",
+   "options": [
+    {
+     "t": "Endoscopy of the lungs with biopsy",
+     "role": "key",
+     "rows": [
+      21,
+      2
+     ]
+    },
+    {
+     "t": "Repeat CT scan of the lungs",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "CT looks for signs of sarcoidosis in the lungs. It has been done, and it cannot provide tissue."
+    },
+    {
+     "t": "Breathing tests in three months",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "Breathing tests are used to monitor people who are not having treatment. They do not provide tissue."
+    },
+    {
+     "t": "Blood tests for the granulomas",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      21
+     ],
+     "why": "Blood tests are used to monitor the condition. A sample of tissue is needed for the microscope."
+    },
+    {
+     "t": "Scans of the heart and the skin",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "These are done if doctors think that other organs may be affected. Her symptoms are from her lungs."
+    }
+   ],
+   "idea": "In some cases of suspected pulmonary sarcoidosis, an endoscope is passed into the lungs and a small sample of tissue is taken for the microscope."
+  },
+  {
+   "id": "sarcoid-sba-outlook",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How the course can differ",
+   "stem": "A 30-year-old man developed tender bumps on his shins, painful ankles and tiredness over a few days. Tests show acute sarcoidosis. His breathing tests are normal, and his symptoms are already easing. He asks what is likely to happen.",
+   "task": "What is the most accurate answer about the usual course?",
+   "options": [
+    {
+     "t": "It usually clears and does not come back",
+     "role": "key",
+     "rows": [
+      16,
+      18
+     ]
+    },
+    {
+     "t": "It usually clears but returns each year",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Acute sarcoidosis usually clears within a few months or years, and does not come back."
+    },
+    {
+     "t": "It usually worsens until an organ fails",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      19
+     ],
+     "why": "This describes the chronic form, which starts gradually and affects only a few people."
+    },
+    {
+     "t": "It usually needs steroid tablets for life",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      28
+     ],
+     "why": "Many people need no treatment, and steroids are only used when necessary because of their side effects."
+    },
+    {
+     "t": "It usually passes to any future children",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "It can occasionally affect more than one family member, but there is no evidence that it is inherited."
+    }
+   ],
+   "idea": "Most people with sarcoidosis develop symptoms suddenly. These usually clear within a few months or years and do not come back."
+  },
+  {
+   "id": "sarcoid-sba-eyes",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "How organ involvement shows",
+   "stem": "A 37-year-old woman has pulmonary sarcoidosis that is being monitored without treatment. Her breathing is stable. She mentions that both her eyes have been red and sore for ten days. There is no discharge.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Arrange an examination of her eyes",
+     "role": "key",
+     "rows": [
+      22,
+      15
+     ]
+    },
+    {
+     "t": "Repeat the CT scan of her lungs",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      15
+     ],
+     "why": "This looks for lung disease. Her breathing is stable, and her new symptom is in her eyes."
+    },
+    {
+     "t": "Ask her to stay away from others",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "Sarcoidosis is not infectious, so it cannot be passed from person to person."
+    },
+    {
+     "t": "Advise paracetamol for any soreness",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      22
+     ],
+     "why": "Painkillers can be enough for flare-ups when the condition is going away. New eye symptoms need an examination."
+    },
+    {
+     "t": "Wait for her next routine chest review",
+     "role": "do not",
+     "rows": [
+      15,
+      22
+     ],
+     "why": "Red or sore eyes can mean that sarcoidosis is affecting another organ, so her eyes should be examined."
+    }
+   ],
+   "idea": "Sarcoidosis can cause red or sore eyes. If doctors think that it may be affecting other organs, such as the eyes, those areas are usually examined."
+  },
+  {
+   "id": "sarcoid-sba-steroid-plan",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What to watch during treatment",
+   "stem": "A 49-year-old man has pulmonary sarcoidosis. His breathlessness and breathing tests have become steadily worse over eight months without treatment. His specialist recommends steroid tablets, and he asks how they are usually taken.",
+   "task": "Which plan is most typical?",
+   "options": [
+    {
+     "t": "A short high dose, then a long low dose",
+     "role": "key",
+     "rows": [
+      29
+     ]
+    },
+    {
+     "t": "A short low dose, then a long high dose",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "It is the other way round. High doses can cause weight gain and mood swings, so they are kept short."
+    },
+    {
+     "t": "A high dose for as long as he has disease",
+     "role": "do not",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "High doses can cause weight gain and mood swings, and long use can weaken the bones. The dose is lowered after a short time."
+    },
+    {
+     "t": "A single short course with no follow-up",
+     "role": "do not",
+     "rows": [
+      29
+     ],
+     "why": "Treatment may last months or years, and he will be monitored to see how well it is working."
+    },
+    {
+     "t": "A low dose on the days he feels breathless",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      29
+     ],
+     "why": "Steroids are taken to reduce inflammation and prevent scarring, with a planned course and monitoring."
+    }
+   ],
+   "idea": "In sarcoidosis, steroid tablets may be given at a high dose for a short time, then at a low dose for the months or years that follow, with monitoring."
+  },
+  {
+   "id": "sarcoid-sba-supplements",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What to watch during treatment",
+   "stem": "A 58-year-old woman has taken low-dose steroid tablets for sarcoidosis for two years. She passed a kidney stone last winter. She has read that steroids weaken bones, and she plans to buy calcium and vitamin D tablets.",
+   "task": "What is the best advice about the supplements?",
+   "options": [
+    {
+     "t": "Ask her doctor before she takes them",
+     "role": "key",
+     "rows": [
+      30,
+      31
+     ]
+    },
+    {
+     "t": "Start them, as all steroid users should",
+     "role": "do not",
+     "rows": [
+      30
+     ],
+     "why": "They can help in some cases, but should be taken only if a doctor advises it."
+    },
+    {
+     "t": "Start them, as they treat sarcoidosis",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      27
+     ],
+     "why": "They may lower the risk of osteoporosis from steroids. They do not treat the sarcoidosis itself."
+    },
+    {
+     "t": "Avoid them, as steroids protect bones",
+     "role": "elsewhere",
+     "rows": [
+      28
+     ],
+     "why": "Steroids can weaken the bones if they are taken for a long time."
+    },
+    {
+     "t": "Take them and stop the steroid tablets",
+     "role": "do not",
+     "rows": [
+      29,
+      30
+     ],
+     "why": "Supplements do not replace her steroids, and her treatment should be reviewed with her doctor."
+    }
+   ],
+   "idea": "Calcium or vitamin D can help reduce the risk of osteoporosis from long-term steroids in some cases of sarcoidosis, but only if advised by a doctor."
+  }
+ ]
+}
