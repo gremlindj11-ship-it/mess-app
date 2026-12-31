@@ -1,0 +1,5 @@
+row,figure,where,verdict,why
+5,five minutes,pmc8139870 b1.s4,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.043, below 0.15; not sent to the judge"
+40,1 mg,pmc12328063 b20.s2,rejected,"llama: The source sentence mentions 1 mg/mL concentration, but the figure in the statement is 1 mg, which is a different quantity."
+41,0.5 mg,pmc12328063 b15.s5,rejected,"llama: The source sentence mentions the dose of 0.5 mg for children and adults over 12 years, but the statement specifically mentions adults, and the source sentence does not explicitly state the dose is for"
+53,1 mg,pmc12328063 b23.s1,rejected,"llama: The source sentence mentions a dose of 0.5 mg, but the figure in the statement is 1 mg, which is actually mentioned in the source sentence as an IV dose for cardiac arrest, not the IM dose for anaphyl"

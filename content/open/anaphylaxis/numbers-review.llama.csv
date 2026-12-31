@@ -1,0 +1,9 @@
+row,figure,where,verdict,stamp,same_figure,same_thing,supports,notes
+5,five minutes,pmc8139870 b59.s1,accepted,58243ce2797b,yes,yes,yes,The source sentence directly supports the statement's figure of five minutes.
+40,0.5 mg,pmc12328063 b20.s2,accepted,ed305df3860b,yes,yes,yes,The source sentence explicitly mentions the dose of 0.5 mg per dose of 1 mg/mL adrenaline for adults.
+40,1 mg,pmc12328063 b20.s2,rejected,38859baa54b5,no,no,no,"The source sentence mentions 1 mg/mL concentration, but the figure in the statement is 1 mg, which is a different quantity."
+41,0.5 mg,pmc12328063 b15.s5,rejected,9a2e5c250ad9,yes,no,no,"The source sentence mentions the dose of 0.5 mg for children and adults over 12 years, but the statement specifically mentions adults, and the source sentence does not explicitly state the dose is for anaphylaxis in adults as the statement does."
+41,five minutes,pmc8139870 b1.s4,accepted,7f118948537b,yes,yes,yes,"The source sentence explicitly mentions repeating doses after 5 minutes, matching the statement's figure and context."
+53,0.5 mg,pmc12328063 b23.s1,accepted,715651c22bf8,yes,yes,yes,The source sentence mentions the same dose of 0.5 mg per dose of 1 mg/mL concentration [1:1000] as the statement.
+53,1 mg,pmc12328063 b23.s1,rejected,4740e1039b38,no,no,no,"The source sentence mentions a dose of 0.5 mg, but the figure in the statement is 1 mg, which is actually mentioned in the source sentence as an IV dose for cardiac arrest, not the IM dose for anaphylaxis."
+54,5 minutes,nhs-anaphylaxis b28.s1,accepted,9b487c2abda2,yes,yes,yes,The source sentence directly supports the statement's figure of 5 minutes.
