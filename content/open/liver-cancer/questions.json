@@ -1,0 +1,283 @@
+{
+ "topic": "Liver cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "livca-sba-surv",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Look before it shows",
+   "stem": "A 57-year-old man has compensated cirrhosis from hepatitis C, which has been cured with antiviral treatment. He feels well and has stopped drinking. Liver blood tests are normal. He asks how his doctors will look for liver cancer.",
+   "task": "What is the most appropriate surveillance for him?",
+   "options": [
+    {
+     "t": "Regular abdominal ultrasound",
+     "role": "key",
+     "rows": [
+      16,
+      4
+     ]
+    },
+    {
+     "t": "Regular liver biopsy",
+     "role": "do not",
+     "rows": [
+      22,
+      16
+     ],
+     "why": "Biopsy carries risks of bleeding and tumour seeding, and is not a surveillance test."
+    },
+    {
+     "t": "Regular liver blood tests alone",
+     "role": "do not",
+     "rows": [
+      16,
+      10
+     ],
+     "why": "The recommended test is abdominal ultrasound. Alpha-fetoprotein may be added to it; liver blood tests are not the surveillance test."
+    },
+    {
+     "t": "No surveillance now that his virus is cured",
+     "role": "do not",
+     "rows": [
+      4,
+      16
+     ],
+     "why": "He still has cirrhosis, which is why surveillance is recommended."
+    },
+    {
+     "t": "Regular PET scans",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      16
+     ],
+     "why": "This may be used when a previous cancer might have spread to the liver."
+    }
+   ],
+   "idea": "Curing the virus has not removed his cirrhosis, and hepatocellular carcinoma typically follows cirrhosis. Guidelines recommend surveillance for people with cirrhosis by abdominal ultrasound, with or without alpha-fetoprotein."
+  },
+  {
+   "id": "livca-sba-ct",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Prove it",
+   "stem": "A 63-year-old woman with cirrhosis has a new 2.5 cm lesion in the right lobe of the liver on a surveillance ultrasound. She feels well and has never had cancer.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Contrast-enhanced CT of the liver",
+     "role": "key",
+     "rows": [
+      20,
+      4,
+      10
+     ]
+    },
+    {
+     "t": "Ultrasound-guided biopsy of the lesion",
+     "role": "do not",
+     "rows": [
+      22,
+      21,
+      20
+     ],
+     "why": "Biopsy carries a risk of bleeding and of seeding tumour along the needle track. The diagnosis was traditionally made mainly from the findings on contrast-enhanced imaging."
+    },
+    {
+     "t": "PET scan",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This may be used when someone has already had another cancer that might have spread to the liver. She has never had cancer."
+    },
+    {
+     "t": "Repeat ultrasound at her next routine visit",
+     "role": "do not",
+     "rows": [
+      20,
+      15
+     ],
+     "why": "Ultrasound has already found the lesion. Contrast-enhanced CT or MRI detects hepatocellular carcinoma better, and it is at an early stage that the cancer is potentially curable."
+    },
+    {
+     "t": "No further test, as she has no symptoms",
+     "role": "do not",
+     "rows": [
+      10,
+      20
+     ],
+     "why": "Liver cancer may cause no symptoms in its early stages, so feeling well does not rule it out."
+    }
+   ],
+   "idea": "A new lesion in a liver with cirrhosis could be hepatocellular carcinoma, which typically follows cirrhosis and may cause no symptoms early on. Contrast-enhanced CT or MRI detects it better and has traditionally been able to make the diagnosis."
+  },
+  {
+   "id": "livca-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Silent, then not",
+   "stem": "A 66-year-old man has had cirrhosis after hepatitis for many years, unchanged at each clinic visit. Over 2 months he has lost weight without trying and has pain at the top right of his abdomen. His abdomen has become swollen and a hard lump can be felt on the right side below the ribs. He has never had cancer.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Hepatocellular carcinoma",
+     "role": "key",
+     "rows": [
+      4,
+      2,
+      11,
+      12
+     ]
+    },
+    {
+     "t": "Cholangiocarcinoma",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      4
+     ],
+     "why": "This is another primary liver cancer, which develops from the bile ducts. Hepatocellular carcinoma is the most common primary liver cancer and typically follows cirrhosis, which he has."
+    },
+    {
+     "t": "Secondary liver cancer",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      3,
+      4
+     ],
+     "why": "Its symptoms are the same, so symptoms alone cannot separate the two. It comes from a cancer elsewhere in the body, which he has never had, and he has the cirrhosis that hepatocellular carcinoma typically follows."
+    },
+    {
+     "t": "Cancer of the head of the pancreas",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12,
+      4
+     ],
+     "why": "Weight loss fits. A lump in the right side with a swollen abdomen, in a man with cirrhosis, points to the liver."
+    },
+    {
+     "t": "Worsening cirrhosis without cancer",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "A swollen abdomen fits. Weight loss, pain at the top right and a lump in the right side together are symptoms of liver cancer."
+    }
+   ],
+   "idea": "He has cirrhosis, which hepatocellular carcinoma typically follows. Weight loss, pain at the top right, a swollen abdomen and a lump in the right side are all symptoms of liver cancer, and hepatocellular carcinoma is the most common primary liver cancer."
+  },
+  {
+   "id": "livca-sba-tx",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Can it be cured?",
+   "stem": "A 54-year-old man has decompensated cirrhosis with ascites and a single small hepatocellular carcinoma. The team offers assessment for liver transplantation and not resection.",
+   "task": "What best explains why transplantation suits him better?",
+   "options": [
+    {
+     "t": "It treats the tumour and the cirrhosis",
+     "role": "key",
+     "rows": [
+      25,
+      24
+     ]
+    },
+    {
+     "t": "It avoids any need for a donor organ",
+     "role": "do not",
+     "rows": [
+      25
+     ],
+     "why": "Transplantation depends on a donor liver."
+    },
+    {
+     "t": "It is best for cancer that has spread",
+     "role": "do not",
+     "rows": [
+      28,
+      25
+     ],
+     "why": "Cancer that has spread is treated with targeted medicines or immunotherapy."
+    },
+    {
+     "t": "It treats secondary cancers in the liver",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      25
+     ],
+     "why": "His tumour started in his liver."
+    },
+    {
+     "t": "It preserves most of his own liver tissue",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "That is the aim of resection, which needs well-compensated cirrhosis."
+    }
+   ],
+   "idea": "Liver transplantation removes both the tumour and the diseased liver in which tumours form."
+  },
+  {
+   "id": "livca-sba-tace",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Can it be cured?",
+   "stem": "A 70-year-old woman has several hepatocellular carcinomas confined to both lobes of the liver. She is active, has well-compensated cirrhosis and has no spread or invasion of blood vessels. The multidisciplinary team agrees that surgery cannot remove the cancer and that the tumours are too large for ablation.",
+   "task": "Which treatment is most likely to be offered next?",
+   "options": [
+    {
+     "t": "Chemoembolisation through the liver arteries",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Resection of both lobes of the affected liver",
+     "role": "do not",
+     "rows": [
+      24
+     ],
+     "why": "Resection is generally limited to a single tumour with enough liver left afterwards."
+    },
+    {
+     "t": "Palliative care and no cancer treatment",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      27
+     ],
+     "why": "She is well and has a treatment that can shrink or control the cancer."
+    },
+    {
+     "t": "Endoscopic stenting of the common bile duct",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      27
+     ],
+     "why": "This relieves obstruction of a bile duct, which she does not have."
+    },
+    {
+     "t": "Chemotherapy by mouth after resection",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Chemotherapy is usually given into the blood vessels of the cancer, and she cannot have resection."
+    }
+   ],
+   "idea": "Chemotherapy for liver cancer is usually given into the blood vessels of the cancer to shrink it or control symptoms when surgery is not possible."
+  }
+ ]
+}

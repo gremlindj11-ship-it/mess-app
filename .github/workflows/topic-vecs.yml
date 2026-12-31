@@ -1,0 +1,29 @@
+name: Topic vectors
+# Topic suggestions (12 Dec 2026): makes the topic meaning vectors and scores the models on the dev set, on a runner,
+# because the cloud machine that builds Mess can't reach huggingface.co. Runs on a push to an app/topic-suggest* branch
+# that changes tests/suggest/ or this file, and commits tests/suggest/out/ back to that branch.
+on:
+  push:
+    branches: ['app/topic-suggest*']
+    paths: ['tests/suggest/build-vecs.mjs', 'tests/suggest/real-load.cjs', 'app/js/suggest.js', 'app/assets/tf/**', 'tests/suggest/set/**', '.github/workflows/topic-vecs.yml', 'app/assets/topics.js']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  vecs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: mkdir -p /tmp/tf && cd /tmp/tf && npm init -y >/dev/null && npm i @huggingface/transformers@4.3.2 --no-audit --no-fund
+      - run: cp tests/suggest/build-vecs.mjs /tmp/tf/b.mjs && sed -i "s#new URL('../../', import.meta.url).pathname#process.env.GITHUB_WORKSPACE + '/'#" /tmp/tf/b.mjs && cd /tmp/tf && node b.mjs
+      - run: npm i playwright@1 --no-audit --no-fund --prefix /tmp/pw
+      - run: |
+          (node tests/serve.mjs $GITHUB_WORKSPACE/app 8790 &) ; sleep 2
+          NODE_PATH=/tmp/pw/node_modules node tests/suggest/real-load.cjs || true
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tests/suggest/out && git commit -m "Topic vectors and dev-set report (runner)" && git push || echo "nothing to commit"
