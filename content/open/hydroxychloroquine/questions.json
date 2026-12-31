@@ -1,0 +1,221 @@
+{
+ "topic": "Hydroxychloroquine",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hcq-sba-macrolide",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Cautions and interactions",
+   "stem": "A 62-year-old woman takes hydroxychloroquine for rheumatoid arthritis. She has ischaemic heart disease, and a recent ECG showed a borderline long QT interval. She now has a chest infection that needs an antibiotic. She has no drug allergies.",
+   "task": "Which antibiotic carries the most concern with her regular medicine?",
+   "options": [
+    {
+     "t": "Clarithromycin",
+     "role": "key",
+     "rows": [
+      16,
+      14
+     ]
+    },
+    {
+     "t": "Amoxicillin",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "The warning is about macrolides; in the study behind it, amoxicillin was the comparison drug."
+    },
+    {
+     "t": "Doxycycline",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "This is a tetracycline; the cardiovascular warning is about systemic macrolides."
+    },
+    {
+     "t": "Co-amoxiclav",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "This is a penicillin; the cardiovascular warning is about systemic macrolides."
+    },
+    {
+     "t": "Phenoxymethylpenicillin",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      14
+     ],
+     "why": "This is a penicillin; the cardiovascular warning is about systemic macrolides."
+    }
+   ],
+   "idea": "Giving a systemic macrolide to a person taking hydroxychloroquine needs careful thought, because of cardiovascular risk."
+  },
+  {
+   "id": "hcq-sba-risk",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Retinopathy",
+   "stem": "A 57-year-old woman has taken hydroxychloroquine for lupus for 11 years. Her dose has never been changed, although she has lost 14 kg. She has hypothyroidism and mild asthma, and her eGFR is 38 mL/min/1.73 m². Retinal imaging shows early hydroxychloroquine retinopathy.",
+   "task": "Which set of features most increased her risk?",
+   "options": [
+    {
+     "t": "Dose for weight, duration and poor kidney function",
+     "role": "key",
+     "rows": [
+      9
+     ]
+    },
+    {
+     "t": "Lupus, asthma and raised blood pressure",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Exposure and kidney function are the best supported risk factors, and she has no raised blood pressure."
+    },
+    {
+     "t": "Hypothyroidism, asthma and female sex",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Exposure and kidney function are the best supported risk factors."
+    },
+    {
+     "t": "Slow onset, tablet form and antacid use",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      21,
+      9
+     ],
+     "why": "Slow onset is normal, and antacids may reduce absorption of the drug."
+    },
+    {
+     "t": "Early mood change, headache and nausea",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      17,
+      9
+     ],
+     "why": "These are side effects of the drug; they are not risk factors for retinopathy."
+    }
+   ],
+   "idea": "The best supported risk factors for retinopathy are a higher dose for real body weight, longer treatment, higher cumulative exposure and poor kidney function."
+  },
+  {
+   "id": "hcq-sba-psych",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Other side effects and why",
+   "stem": "A 34-year-old woman started hydroxychloroquine for lupus three weeks ago. Her partner says she has become anxious, sleeps badly and hears voices. She has no psychiatric history and takes no steroids. Temperature, urine dip, inflammatory markers and complement levels are normal.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Hydroxychloroquine psychiatric reaction",
+     "role": "key",
+     "rows": [
+      17
+     ]
+    },
+    {
+     "t": "Hydroxychloroquine cardiomyopathy",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      17
+     ],
+     "why": "This leads to signs of heart failure, not hallucinations."
+    },
+    {
+     "t": "Hydroxychloroquine retinopathy",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      17
+     ],
+     "why": "This causes blurred vision or colour change, usually after long exposure."
+    },
+    {
+     "t": "Failure of absorption with antacids",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      17
+     ],
+     "why": "This would reduce the effect of the drug; it would not explain new psychosis."
+    },
+    {
+     "t": "Expected delay before the drug works",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      17
+     ],
+     "why": "It does take several weeks to work, but that does not explain new hallucinations."
+    }
+   ],
+   "idea": "Psychiatric reactions to hydroxychloroquine, such as anxiety, hallucinations and psychosis, can affect people with no psychiatric history."
+  },
+  {
+   "id": "hcq-sba-screen",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Monitoring and advice",
+   "stem": "A 49-year-old man has taken hydroxychloroquine for rheumatoid arthritis for many years. He has no visual symptoms, and his fundus looks normal through an ophthalmoscope. He asks whether this means that his eyes are unaffected.",
+   "task": "Which test is most useful for finding early damage?",
+   "options": [
+    {
+     "t": "Optical coherence tomography",
+     "role": "key",
+     "rows": [
+      13,
+      11
+     ]
+    },
+    {
+     "t": "Repeat ophthalmoscopy",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      13
+     ],
+     "why": "Bull's-eye maculopathy on fundus examination is a late sign, so this can miss early damage."
+    },
+    {
+     "t": "Electrocardiogram",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This looks for a long QT interval, not retinal damage."
+    },
+    {
+     "t": "Echocardiogram",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This would look for cardiomyopathy, not retinal damage."
+    },
+    {
+     "t": "Serum complement levels",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "This gives no information about the retina; screening uses retinal imaging and tests of function."
+    }
+   ],
+   "idea": "Optical coherence tomography is much more sensitive than looking at the fundus for early hydroxychloroquine toxicity."
+  }
+ ]
+}
