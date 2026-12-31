@@ -1,0 +1,221 @@
+{
+  "topic": "Immune thrombocytopenia",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers platelet destruction, bruising and petechiae, the basic work-up, who needs treatment, children, corticosteroids, immunoglobulin, emergencies, second-line treatment and splenectomy.",
+  "not_covered": "The gaps list platelet count thresholds, drug doses, pregnancy and anti-D.",
+  "idea": "The body coats its own platelets with antibodies and destroys them, and doesn't make enough to keep up.",
+  "idea_rows": [
+    3,
+    4
+  ],
+  "steps": [
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Bruises and tiny red spots (petechiae)."
+        },
+        {
+          "row": 7,
+          "short": "Many adults have mild bleeding or none. Some bleed badly."
+        },
+        {
+          "row": 8,
+          "short": "A big spleen, swollen glands, fever or weight loss don't fit. Look for another disease."
+        },
+        {
+          "row": 22,
+          "short": "In children it often follows a virus and settles by itself. In most adults it lasts."
+        }
+      ]
+    },
+    {
+      "h": "Why do platelets fall?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Antibodies coat them, and the body's clean-up cells eat them early."
+        },
+        {
+          "row": 3,
+          "short": "The bone marrow doesn't make enough either."
+        },
+        {
+          "row": 5,
+          "short": "Sometimes something sets it off: HIV, hepatitis C, H. pylori, lupus or another immune disease."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 2,
+          "short": "There is no test for it. You rule out the rest."
+        },
+        {
+          "row": 9,
+          "short": "Start with a full blood count and a blood film."
+        },
+        {
+          "row": 10,
+          "short": "Add HIV, hepatitis B and C, immunoglobulins and a blood group."
+        },
+        {
+          "row": 11,
+          "short": "Look-alikes: myelodysplasia, cancer, other immune disease and drugs."
+        },
+        {
+          "row": 12,
+          "short": "If treatment isn't working or something new appears, question the diagnosis."
+        }
+      ]
+    },
+    {
+      "h": "Who needs treatment?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Bleeding decides, more than the count."
+        },
+        {
+          "row": 14,
+          "short": "More risk: older, other illnesses, or on a blood thinner or antiplatelet."
+        },
+        {
+          "row": 19,
+          "short": "Most children do not need any. If they bleed more, a short course of steroids."
+        },
+        {
+          "row": 21,
+          "short": "In a child, a low count alone is not a reason to treat."
+        }
+      ],
+      "more": [
+        {
+          "row": 26,
+          "short": "A bleed in the brain is very rare in children."
+        }
+      ]
+    },
+    {
+      "h": "Treat it",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Life-threatening bleed: immunoglobulin, steroids and platelets, all together."
+        },
+        {
+          "row": 15,
+          "short": "Adults: steroids first."
+        },
+        {
+          "row": 16,
+          "short": "Prolonged courses are not recommended, because of the side effects."
+        },
+        {
+          "row": 17,
+          "short": "Immunoglobulin works fast, but the effect usually wears off."
+        }
+      ]
+    },
+    {
+      "h": "If it comes back",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Medicines that push the marrow to make platelets, such as eltrombopag, or rituximab."
+        },
+        {
+          "row": 24,
+          "short": "Taking out the spleen works, but most guidelines say wait. Some people recover by themselves."
+        },
+        {
+          "row": 25,
+          "short": "Before the spleen comes out, vaccinate against pneumococcus, meningococcus and Haemophilus."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "Open review: How we treat primary immune thrombocytopenia in adults",
+          "url": "https://europepmc.org/article/PMC/PMC9850343"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Big spleen, fever or weight loss: look for something else.",
+    "Treat the bleeding, not only the number.",
+    "Do not use long courses of steroids."
+  ],
+  "moves": [
+    {
+      "move": "illness script",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Platelet count thresholds for treatment"
+    },
+    {
+      "t": "Doses of corticosteroids and immunoglobulin"
+    },
+    {
+      "t": "ITP in pregnancy"
+    },
+    {
+      "t": "The place of anti-D"
+    },
+    {
+      "t": "When someone with it should go to A&E, such as after a head injury"
+    }
+  ],
+  "predict": {
+    "q": "Someone with ITP has a very low platelet count but no bleeding. Does the number decide the treatment?",
+    "opts": [
+      "Yes, treat every low count",
+      "No, bleeding matters more",
+      "Yes, transfuse platelets straight away"
+    ],
+    "a": 1,
+    "step": 3,
+    "why": "When deciding whether to treat, bleeding matters more than the count. Age, other illnesses and blood thinners add to the risk.",
+    "rows": [
+      13,
+      14
+    ]
+  },
+  "explain": {
+    "q": "What decides whether someone with ITP needs treatment?",
+    "check": [
+      "Bleeding, more than the platelet count",
+      "Older age, other illnesses and blood thinners raise the risk"
+    ],
+    "rows": [
+      13,
+      14
+    ]
+  },
+  "remember_rows": [
+    [
+      8
+    ],
+    [
+      13
+    ],
+    [
+      16
+    ]
+  ],
+  "trim": true
+}
