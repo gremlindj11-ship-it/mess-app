@@ -1,0 +1,182 @@
+{
+  "topic": "Somatic symptom disorder",
+  "shape": "comparison",
+  "writer": "claude",
+  "from": "open-access articles (CC BY)",
+  "covers": "It covers the DSM-5 criteria, look-alikes and why the name changed. The criteria rest on one review.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "The diagnosis rests on two things together: a distressing physical symptom, and thoughts, worry or time about it that are out of proportion.",
+  "idea_rows": [
+    2,
+    3
+  ],
+  "predict": {
+    "q": "Someone has a proven physical disease and out-of-proportion worry about its symptoms. Can they have somatic symptom disorder too?",
+    "opts": [
+      "No, a physical disease rules it out",
+      "Only if every test is normal",
+      "Yes, it can be diagnosed alongside a physical disease"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "It can be diagnosed alongside a physical disease, so it does not mean the same as medically unexplained symptoms.",
+    "rows": [
+      9
+    ]
+  },
+  "explain": {
+    "q": "How is somatic symptom disorder different from medically unexplained symptoms?",
+    "check": [
+      "It can be diagnosed alongside a physical disease",
+      "It needs persistent, out-of-proportion thoughts, high anxiety, or too much time and energy spent on symptoms"
+    ],
+    "rows": [
+      9,
+      3
+    ]
+  },
+  "steps": [
+    {
+      "h": "What does it need?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 2,
+          "short": "In the DSM criteria it needs at least one physical symptom that is distressing or disabling."
+        },
+        {
+          "row": 3,
+          "short": "It also needs persistent, out-of-proportion thoughts about how serious symptoms are, high anxiety about them, or too much time and energy spent on them."
+        },
+        {
+          "row": 4,
+          "short": "Symptoms should have lasted over 6 months."
+        },
+        {
+          "row": 7,
+          "short": "People with it are significantly impaired, both physically and psychologically."
+        }
+      ]
+    },
+    {
+      "h": "What is it not?",
+      "section": "Presentation",
+      "bridge": "The physical symptom is what separates it from its look-alikes.",
+      "pts": [
+        {
+          "row": 8,
+          "short": "In the DSM criteria, severe health anxiety without physical symptoms is illness anxiety disorder."
+        },
+        {
+          "row": 9,
+          "short": "It can be diagnosed alongside a physical disease, so it does not mean the same as medically unexplained symptoms."
+        },
+        {
+          "row": 14,
+          "short": "Factitious disorder imposed on self is falsifying signs or symptoms, or causing injury or disease, with identified deception."
+        },
+        {
+          "row": 15,
+          "short": "Functional neurological symptom disorder involves one or more symptoms of altered voluntary movement or sensation."
+        }
+      ],
+      "table": {
+        "cap": "Which diagnosis in DSM-5?",
+        "head": [
+          "Question",
+          "Somatic symptom disorder",
+          "Illness anxiety disorder"
+        ],
+        "rows": [
+          [
+            "Physical symptoms?",
+            "At least one, distressing or disabling",
+            "None"
+          ],
+          [
+            "Health anxiety?",
+            "Can be high",
+            "Severe"
+          ]
+        ],
+        "claims": [
+          2,
+          3,
+          8
+        ],
+        "rule": "Is there a distressing physical symptom? That separates them."
+      }
+    },
+    {
+      "h": "What helps?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 12,
+          "short": "The two treatments with the strongest evidence are a psychiatric consultation intervention and cognitive behavioural therapy."
+        },
+        {
+          "row": 13,
+          "short": "Evidence for medicines is unclear, and they are generally not widely used for it."
+        }
+      ]
+    },
+    {
+      "h": "Why the name changed",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 5,
+          "short": "In DSM-5 it took over from undifferentiated somatoform disorder, hypochondriasis and the pain disorders."
+        },
+        {
+          "row": 6,
+          "short": "ICD-11 uses the name bodily distress disorder, which is in large part similar."
+        },
+        {
+          "row": 10,
+          "short": "One aim of these DSM criteria was less stigma, because older diagnoses described patients as \"difficult\"."
+        },
+        {
+          "row": 11,
+          "short": "Critics said the criteria were imprecise and too broad, risking over-diagnosis."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Somatic symptom disorder needs a distressing physical symptom and an out-of-proportion response to it.",
+    "It can be diagnosed alongside a physical disease.",
+    "Severe health anxiety without physical symptoms is illness anxiety disorder."
+  ],
+  "remember_rows": [
+    [
+      2,
+      3
+    ],
+    [
+      9
+    ],
+    [
+      8
+    ]
+  ],
+  "moves": [
+    {
+      "move": "tell apart",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Malingering"
+    },
+    {
+      "t": "How distress shows as physical symptoms in different cultures"
+    },
+    {
+      "t": "A second source for the criteria"
+    }
+  ]
+}
