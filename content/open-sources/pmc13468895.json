@@ -1,0 +1,811 @@
+{
+ "id": "pmc13468895",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC13468895",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13468895/fullTextXML",
+ "doi": "10.3389/fmed.2026.1907636",
+ "title": "Precision diagnostics in bronchiectasis: current advances in imaging, microbiology, biomarkers, and digital health",
+ "authors": "Wu B, Lu S, Liu H",
+ "journal": "Frontiers in Medicine",
+ "year": "2026",
+ "updated": "2026-07-30",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does ",
+ "credit": "Wu B, Lu S, Liu H. Precision diagnostics in bronchiectasis: current advances in imaging, microbiology, biomarkers, and digital health. Frontiers in Medicine. 2026. https://doi.org/10.3389/fmed.2026.1907636. Licensed under CC BY 4.0. Reworded by Mess.",
+ "fetched": "2026-12-23",
+ "sha256": "0a5c54d69d5225329888eccefa43af0ce032bf6410afb8b9e891c15c684a6b33",
+ "sentences": 292,
+ "set_aside": 0,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Bronchiectasis is a complex, chronic airway syndrome driven by a vicious cycle of irreversible bronchial dilatation, impaired mucociliary clearance, recurrent infection, and tissue-destructive inflammation.",
+    "Reflecting its profound clinical heterogeneity, patients with identical structural damage on high-resolution computed tomography (HRCT) often exhibit divergent profiles in airway microbiology, inflammatory endotypes, exacerbation frequencies, and therapeutic responses, indicating that static anatomical classification fails to capture disease complexity.",
+    "Sole reliance on visual CT inspection, standard sputum cultures, and subjective symptom tracking misses the driving mechanisms of individual disease progression.",
+    "Emerging modalities—artificial intelligence (AI)-driven quantitative imaging, molecular microbiology, high-throughput biomarker profiling, and digital remote monitoring—aim to address these gaps.",
+    "Our analysis shows that while these tools cannot substitute for bedside clinical acumen, they clarify obscure phenotypes, expose actionable treatable traits, and enable earlier, preemptive strategies.",
+    "This review evaluates these contemporary diagnostic frameworks in non-cystic fibrosis bronchiectasis, dissecting their clinical utility, evidentiary maturity, and the economic and logistical barriers to routine adoption.",
+    "Given that current evidence remains fragmented, advancing the field demands standardized imaging protocols, transparent algorithmic pipelines, clinically actionable metagenomic reporting, and robust validation in underrepresented Asian and Chinese cohorts.",
+    "The real challenge lies not in generating more data, but in integrating these heterogeneous, high-dimensional datasets into pragmatic, point-of-care decision pathways that improve patient outcomes without widening disparities in global healthcare delivery."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "Keywords: artificial intelligence, biomarkers, bronchiectasis, digital health, metagenomic next-generation sequencing, microbiome, precision medicine, quantitative CT"
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Bronchiectasis presents as a heterogeneous, chronic clinical syndrome rather than a monolithic disease entity.",
+    "Radiologically defined by abnormal and usually irreversible bronchial dilatation, its clinical course reflects a destructive interplay among impaired mucociliary clearance, microbial colonization, persistent airway inflammation, structural tissue injury, and host susceptibility (,)."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "The classic “vicious cycle” model provides a useful conceptual baseline.",
+    "However, individual patient trajectories diverge upon encountering this pathology.",
+    "While certain individuals exhibit profiles dominated by intense neutrophilic inflammation and chronic bacterial infection, others feature allergic, eosinophilic, immunological, post-infective, genetic, or aspiration-related drivers.",
+    "These distinct etiologies demand tailored diagnostic hierarchies and divergent therapeutic interventions."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "The global burden of non-cystic fibrosis bronchiectasis continues to climb across aging healthcare systems.",
+    "This epidemiological rise stems from population aging, widespread adoption of high-resolution chest computed tomography (CT), improved survival rates following severe pulmonary infections, and heightened recognition of secondary bronchiectasis in systemic inflammatory and immune-mediated disorders ().",
+    "Registries and large population-based cohorts in China emphasize the expanding public health relevance of this syndrome, highlighting substantial regional variations in both etiology and microbial colonization ().",
+    "Consequently, traditional diagnostic touchstones no longer suffice.",
+    "Traditional, purely descriptive radiological reporting no longer fulfills the requirements of targeted clinical care."
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Current international consensus guidelines dictate confirmation via high-resolution CT (HRCT), objective severity staging, meticulous exacerbation tracking, screening for modifiable underlying causes, and serial microbiological surveillance (–).",
+    "These steps form a baseline standard.",
+    "Yet, conventional clinical frameworks frequently overlook critical pathological variations between patients.",
+    "Visual CT scoring remains notoriously subjective.",
+    "Sputum cultures often return negative results despite active, tissue-destructive microbial processes.",
+    "Similarly, systemic blood tests rarely mirror the localized microenvironment of airway inflammation.",
+    "Standard clinic visits offer nothing more than intermittent, disconnected snapshots of a disease that fluctuates continuously over time.",
+    "These systemic shortcomings expose the pressing need for objective, precision diagnostic metrics."
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Therefore, the primary objective of this review is to critically evaluate three core diagnostic domains—advanced imaging, microbiome-driven microbiology, and systemic inflammatory biomarkers—within the context of evolving bronchiectasis management.",
+    "By synthesizing recent evidence, we identify actionable diagnostic strategies, highlight persistent knowledge gaps, and outline a framework for translating precision diagnostics into equitable clinical practice across diverse healthcare settings.",
+    "Our analysis shifts focus entirely toward this pragmatic clinical utility."
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "Scope of the review",
+   "kind": "p",
+   "s": [
+    "This article provides a critical narrative review of contemporary diagnostic and evaluative tools for adult non-cystic fibrosis bronchiectasis.",
+    "Our target audience includes respiratory clinicians, translational scientists, radiologists, microbiologists, and clinical researchers.",
+    "We prioritized peer-reviewed cohort data, international guidelines, consensus statements, randomized controlled trials, and official regulatory filings published up to May 2026.",
+    "This text does not function as a systematic review or meta-analysis.",
+    "We calculated no pooled effect estimates.",
+    "Instead, we synthesize heterogeneous evidence with a strict focus on biological plausibility, reproducibility, and real-world deployment readiness."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "Scope of the review",
+   "kind": "p",
+   "s": [
+    "Our critical lens is deliberately conservative.",
+    "Several widely discussed technologies—specifically radiomics, artificial intelligence (AI)-driven image analysis, metagenomic sequencing, and wearable-based exacerbation forecasting—are currently transitioning from isolated research environments into active clinical workflows.",
+    "Evidence here remains preliminary.",
+    "Where data rely on single-center, retrospective, or unvalidated cohorts, we state these limitations explicitly.",
+    "We discarded all quantitative assertions lacking verifiable primary sources."
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "Scope of the review",
+   "kind": "p",
+   "s": [
+    "A systematic literature search of PubMed and Web of Science (2020–2026) was conducted using the following terms: “bronchiectasis,” “precision medicine,” “biomarker,” “microbiome,” and “imaging.” Studies were included if they addressed diagnostic innovations, biomarker validation, or clinical classification in adult bronchiectasis populations.",
+    "Priority was given to randomized controlled trials, large cohort studies, meta-analyses, and multinational consensus statements.",
+    "Ongoing clinical trials were identified through ClinicalTrials.gov."
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "Imaging assessment beyond descriptive HRCT",
+   "kind": "p",
+   "s": [
+    "HRCT remains the diagnostic baseline for this condition.",
+    "The established radiological signature comprises an elevated broncho-arterial ratio, impaired bronchial tapering, peripheral airway visibility near the costal pleura, bronchial wall thickening, mucus impaction, mosaic perfusion, tree-in-bud opacities, and segmental volume loss (,).",
+    "Classical scoring systems, notably the Bhalla index and the subsequent Bronchiectasis Radiologically Indexed CT Score (BRICS), provided foundational frameworks to standardize radiological descriptions and enable research stratifications (,).",
+    "Manual scoring remains inherently cumbersome.",
+    "These tools demand significant reader expertise and suffer from substantial inter-observer variability, particularly when evaluating mild cylindrical changes or subtle longitudinal progression."
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "Imaging assessment beyond descriptive HRCT",
+   "kind": "p",
+   "s": [
+    "Practical clinical optimization begins with disciplined standardization rather than complex novel algorithms.",
+    "Proper CT acquisition requires strict documentation of slice thickness, inspiratory effort, reconstruction kernels, radiation metrics, and expiratory trapping sequences.",
+    "Radiologists must systematically document spatial distribution, wall thickness, mucus load, atelectasis, comorbid emphysema, air trapping, specific nodules, and features indicating distinct etiologies.",
+    "These etiologies include allergic bronchopulmonary aspergillosis ((ABPA)), nontuberculous mycobacterial (NTM) disease, post-tuberculous architectural destruction, primary ciliary dyskinesia (PCD), or chronic aspiration.",
+    "Longitudinal evaluations must carefully differentiate true structural progression from technical variations in inspiratory volume or scanner physics."
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "Imaging assessment beyond descriptive HRCT",
+   "kind": "p",
+   "s": [
+    "Artificial intelligence-assisted quantitative CT (AI-QCT) attempts to mitigate human error by automating airway segmentation and measuring broncho-arterial metrics across thousands of branches simultaneously.",
+    "Data from the COPDGene study demonstrate how automated CT analysis can successfully quantify bronchiectasis-like airway alterations and map their correlation with objective respiratory outcomes ().",
+    "Such digital toolsets could theoretically standardize longitudinal surveillance, eliminate reporting bias, and flag early, spatially isolated disease that eludes human visual inspection."
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "Imaging assessment beyond descriptive HRCT",
+   "kind": "p",
+   "s": [
+    "Significant technical caveats remain unresolved.",
+    "AI-derived airway metrics vary wildly based on CT protocols, inspiratory effort, airway generation depth, vessel segmentation logic, reconstruction kernels, and the specific demographic distributions of the training datasets.",
+    "A broncho-arterial ratio threshold optimized for one proprietary scanner or ethnic cohort frequently fails when applied to alternative hardware or distinct disease contexts.",
+    "Consequently, we argue that AI-QCT must be utilized strictly as an adjunct to expert chest radiology rather than a standalone diagnostic standard.",
+    "Routine clinical adoption remains challenging without extensive multicenter validation, transparent algorithmic benchmarking, cross-scanner calibration, and hard, clinically meaningful outcome endpoints."
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "Imaging assessment beyond descriptive HRCT",
+   "kind": "p",
+   "s": [
+    "Radiomics extends traditional image analysis by extracting thousands of high-dimensional mathematical features from conventional CT scans, analyzing texture, intensity distributions, shape descriptors, and spatial heterogeneity.",
+    "In theory, unique radiomic signatures can map hidden patterns linked to regional mucus burden, localized air trapping, persistent infection, or underlying inflammatory activity.",
+    "Methodological discipline here is critical.",
+    "Stable feature extraction requires highly standardized image acquisition, precise segmentation boundaries, feature harmonization across platforms, and external validation ().",
+    "Radiomic applications in bronchiectasis remain immature compared to direct quantitative airway anatomy.",
+    "We recommend extreme caution when interpreting claims of high predictive accuracy unless they are backed by independent replication cohorts and fully transparent model reporting."
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "Imaging assessment beyond descriptive HRCT",
+   "kind": "p",
+   "s": [
+    "Functional imaging offers a valuable adjunct when clinical symptoms, physiological lung function, and structural anatomy conflict.",
+    "Hyperpolarized gas magnetic resonance imaging (MRI), utilizing helium-3 or xenon-129, uncovers regional ventilation defects and subtle small-airway dysfunction.",
+    "Comparative investigations in chronic obstructive lung diseases reveal that free-breathing proton MRI and hyperpolarized gas MRI provide localized functional data completely missed by standard spirometry ().",
+    "These modalities will not replace HRCT.",
+    "Instead, their utility lies in translational research, early-stage pathology detection, drug-response tracking, and monitoring patients where cumulative radiation exposure presents a legitimate clinical concern."
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "Biomarkers and inflammatory endotyping",
+   "kind": "p",
+   "s": [
+    "Bronchiectasis has historically been categorized as a neutrophil-dominated pathology.",
+    "This paradigm holds true for the vast majority of patients suffering from chronic bacterial colonization, persistent mucus retention, and frequent clinical exacerbations.",
+    "Active sputum neutrophil elastase represents one of the most thoroughly validated and clinically informative airway biomarkers investigated to date.",
+    "The available data are noteworthy.",
+    "Large-scale observational data confirm that elevated neutrophil elastase activity closely correlates with heightened exacerbation risks and accelerated lung-function decline ().",
+    "This supports its role as an indicator of localized disease activity and a viable pharmacodynamic biomarker for emerging neutrophil-targeted therapeutics."
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "Biomarkers and inflammatory endotyping",
+   "kind": "p",
+   "s": [
+    "Despite this biological relevance, routine clinical deployment of sputum neutrophil elastase remains virtually non-existent.",
+    "Formidable practical barriers persist.",
+    "These include variations in sputum induction, prolonged processing times, unpredictable sample dilution, conflicting assay platforms, storage instabilities, and poorly defined diagnostic thresholds.",
+    "Biomarker standardization is non-negotiable.",
+    "A laboratory metric that cannot be reliably replicated across institutions holds no real value for clinical decision-making.",
+    "Future prospective trials must thoroughly document pre-analytical handling protocols, precise patient exacerbation status, concurrent antibiotic exposure, background microbiological status, and whether the biomarker score actively alters therapeutic selection or predicts clinical response."
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "Biomarkers and inflammatory endotyping",
+   "kind": "p",
+   "s": [
+    "Eosinophilic bronchiectasis represents a major challenge to the historical assumption that all bronchiectasis inflammation is purely neutrophilic.",
+    "A granular European multicohort study successfully isolated an eosinophilic subgroup, demonstrating that peripheral blood eosinophil counts can identify patients harboring a distinct, type 2-driven inflammatory profile ().",
+    "Therapeutic implications are immediate.",
+    "While international guidelines strongly discourage the indiscriminate use of inhaled corticosteroids in generic bronchiectasis, these agents become highly rational choices when managing patients presenting with coexisting asthma, allergic bronchopulmonary aspergillosis, eosinophilic chronic obstructive pulmonary disease (COPD), or a highly reproducible type 2 inflammatory signature."
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "Biomarkers and inflammatory endotyping",
+   "kind": "p",
+   "s": [
+    "Peripheral blood eosinophil metrics are highly attractive due to their low cost and universal availability.",
+    "However, clinical interpretation demands extreme caution.",
+    "Eosinophil counts fluctuate dynamically in response to active bacterial infections, systemic corticosteroid administration, biological therapies, smoking habits, occult parasitic infections, and concurrent asthmatic flares.",
+    "We warn against overinterpreting an isolated, single-point blood eosinophil value.",
+    "A superior approach integrates longitudinal eosinophil dynamics with clinical symptom patterns, historical exacerbation rates, serial spirometry, fractional exhaled nitric oxide (FeNO), detailed allergy profiles, and high-resolution imaging features.",
+    "The core clinical question is straightforward.",
+    "Do eosinophils expose a modifiable trait that changes the treatment pathway?",
+    "()."
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "Biomarkers and inflammatory endotyping",
+   "kind": "p",
+   "s": [
+    "Systemic inflammatory markers—including C-reactive protein, total leukocyte counts, the neutrophil-to-lymphocyte ratio, serum albumin, and multi-component frailty or nutritional indexes—help contextualize baseline physiological risk, particularly within aging or multimorbid patient populations.",
+    "Contextual risk tracking is essential.",
+    "These markers operate best as components of an integrated risk matrix rather than disease-specific diagnostic readouts.",
+    "Consequently, our analysis supports a layered, pragmatic biomarker strategy for modern bronchiectasis management.",
+    "Use inexpensive systemic markers to establish baseline vulnerability.",
+    "Deploy validated airway biomarkers to track localized disease activity when feasible.",
+    "Reserve resource-intensive, targeted inflammatory endotyping exclusively for clinical scenarios where the selection of a specific therapy hinges directly on the molecular result."
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "Biomarkers and inflammatory endotyping",
+   "kind": "p",
+   "s": [
+    "This diagnostic duality underscores an important conceptual distinction (): assays that perform well in controlled research environments—where sample handling, patient selection, and outcome ascertainment are standardized—may not translate seamlessly into real-world clinical workflows.",
+    "Clinicians must therefore evaluate biomarker evidence not only by statistical significance but also by pre-analytical robustness, assay reproducibility, and incremental value beyond routine clinical parameters.",
+    "Future studies should prioritize pragmatic trial designs that embed biomarker assessment within routine care pathways."
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "Molecular microbiology and the lung microbiome",
+   "kind": "p",
+   "s": [
+    "Microbiota dynamics drive bronchiectasis pathology.",
+    "Chronic airway infection directly dictates clinical symptom severity, annual exacerbation frequencies, localized tissue inflammation, overall quality of life, and long-term mortality tracking.",
+    "While standard sputum culture persists as our frontline surveillance mechanism due to low costs, universal accessibility, and its unique capacity to isolate viable vegetative organisms for phenotypic antimicrobial susceptibility testing, its diagnostic utility remains constrained by inherent methodology limitations.",
+    "Specifically, diagnostic sensitivity decreases significantly following empirical antibiotic exposure, which frequently allows fastidious or obligate anaerobic species to evade standard detection.",
+    "Furthermore, prolonged turnaround times often delay timely therapeutic adjustments, meaning that a culture-negative status may inadvertently mask an active, ongoing infection.",
+    "Most importantly, an isolated streak plate cannot map the architectural complexity of the collective airway microbial ecosystem.",
+    "Clinicians must not conflate an empty petri dish with a sterile, quiescent airway environment."
+   ]
+  },
+  {
+   "at": "b24",
+   "path": "Molecular microbiology and the lung microbiome",
+   "kind": "p",
+   "s": [
+    "High-throughput microbiome sequencing has substantially revised historical paradigms, reframing bronchiectasis from a state of episodic pathogen invasion to one of perpetual ecological dysbiosis.",
+    "Early genomic profiling demonstrated that even during periods of apparent clinical stability, the bronchiectatic airway maintains a complex, highly dynamic polymicrobial ecosystem that undergoes profound compositional and quantitative shifts during acute exacerbations ().",
+    "Recent data confirm that longitudinal microbiota stratification accurately forecasts upcoming exacerbation risks and maps directly onto long-term patient survival curves (,).",
+    "These microbial ecosystems undergo profound compositional and quantitative shifts during acute exacerbations, particularly characterized by Pseudomonas aeruginosa dominance that triggers unchecked neutrophilic recruitment, accelerated structural architectural destruction, and a precipitous decline in independent clinical outcomes ()."
+   ]
+  },
+  {
+   "at": "b25",
+   "path": "Molecular microbiology and the lung microbiome",
+   "kind": "p",
+   "s": [
+    "Molecular diagnostic toolsets span a spectrum.",
+    "Targeted multiplex polymerase chain reaction (PCR) arrays and localized next-generation sequencing assays confine their search to predetermined pathogen panels or specific antimicrobial resistance alleles.",
+    "This narrow scope permits rapid, high-yield diagnostic returns during acute clinical deterioration.",
+    "Metagenomic next-generation sequencing (mNGS) casts a far wider net.",
+    "By indiscriminately extracting and sequencing all total genomic DNA and RNA from an unselected clinical sample, this open-ended platform maps millions of raw sequencing reads against vast, continuously updated microbial reference databases.",
+    "Enthusiasm has, in some areas, outpaced the available evidence.",
+    "While the broader utility of clinical mNGS for undifferentiated pathogen detection is well documented (), emerging bronchiectasis-specific data suggest its practical deployment must be tightly restricted.",
+    "Our analysis shows that mNGS should be reserved for scenarios where conventional cultures fail, occult or atypical pathogens are strongly suspected, or when analyzing invasive bronchoalveolar lavage fluid from severe, treatment-refractory cohorts (,).",
+    "We observe similar limitations regarding genotypic resistance screening.",
+    "Detecting a resistance gene accelerates preliminary clinical decisions, but it cannot predict true phenotypic expression or establish absolute minimum inhibitory concentrations ().",
+    "The underlying biology is often more nuanced."
+   ]
+  },
+  {
+   "at": "b26",
+   "path": "Molecular microbiology and the lung microbiome",
+   "kind": "p",
+   "s": [
+    "The primary interpretative hurdle for metagenomic next-generation sequencing (mNGS) shifts from mere analytical detection to true clinical attribution.",
+    "Given that the respiratory tract is never sterile, diseased bronchiectatic airways harbor a complex, structural flux of background colonizers, harmless commensals, residual nucleic acids from dead bacteria following recent antibiotic exposure, and exogenous environmental contaminants introduced during specimen sampling or laboratory processing.",
+    "Context dictates clinical meaning.",
+    "Consequently, an actionable mNGS readout requires meticulous documentation of sample types, stringently defined quality metrics, total microbial read counts alongside relative abundance data, negative background controls, biological plausibility of the identified genus, and prospective genotypic resistance determinants.",
+    "We must mandate clear statements of inherent interpretative limitations.",
+    "Clinicians must integrate these molecular data with clinical symptomatology, pyrexia, sputum purulence, systemic inflammatory markers, high-resolution imaging, historical microbiology, and proximal antibiotic exposure.",
+    "Sequencing cannot dictate therapy automatically.",
+    "Knee-jerk resorting to broad-spectrum antimicrobials based on raw molecular readouts alone threatens global antimicrobial stewardship."
+   ]
+  },
+  {
+   "at": "b27",
+   "path": "Molecular microbiology and the lung microbiome",
+   "kind": "p",
+   "s": [
+    "High-throughput microbiome characterization actively dismantles the historical, reductionist single-pathogen paradigm.",
+    "Given the vast pathological heterogeneity, one individual presenting with chronic, recurrent Pseudomonas aeruginosa isolation often harbors a highly stable, low-diversity, perpetually inflammation-prone microbial ecosystem, whereas another clinically identical patient may feature rich anaerobic syndromic communities, viral triggers, or volatile, intermittent Haemophilus influenzae dominance.",
+    "Future diagnostic platforms will likely merge conventional cultivation techniques, focused multiplex molecular assays, untargeted mNGS, and mathematical microbiome alpha- and beta-diversity indices (Table 1).",
+    "This integration remains unstandardized.",
+    "Transitioning these multi-omic data to the bedside demands strict collection harmonization and robust, prospective evidence demonstrating that microbiome-guided therapeutic alterations yield superior long-term clinical outcomes."
+   ]
+  },
+  {
+   "at": "b28",
+   "path": "Molecular microbiology and the lung microbiome",
+   "kind": "caption",
+   "s": [
+    "Table 1 Comparison of microbiological diagnostic tools in bronchiectasis."
+   ]
+  },
+  {
+   "at": "b29",
+   "path": "Molecular microbiology and the lung microbiome",
+   "kind": "row",
+   "s": [
+    "Feature | Conventional sputum culture | Targeted molecular testing (multiplex PCR/tNGS) | Metagenomic NGS (mNGS)"
+   ]
+  },
+  {
+   "at": "b30",
+   "path": "Molecular microbiology and the lung microbiome",
+   "kind": "row",
+   "s": [
+    "Analytical scope | Cultivable bacteria/fungi; strongest for common organisms | Predefined pathogen panel ± resistance genes | Unbiased detection of bacterial, fungal, viral, and atypical nucleic acids"
+   ]
+  },
+  {
+   "at": "b31",
+   "path": "Molecular microbiology and the lung microbiome",
+   "kind": "row",
+   "s": [
+    "Sensitivity/yield | Reduced post-antibiotics/poor sputum; misses fastidious/anaerobic organisms | Higher yield for included targets; panel-dependent | High analytical sensitivity, especially in BALF; clinical specificity depends on contamination control and interpretation (–)"
+   ]
+  },
+  {
+   "at": "b32",
+   "path": "Molecular microbiology and the lung microbiome",
+   "kind": "row",
+   "s": [
+    "Time to actionable result | 48–96 h (longer for slow-growing organisms) | Hours to 1–2 days | 2–4 days (rapid pipelines developing)"
+   ]
+  },
+  {
+   "at": "b33",
+   "path": "Molecular microbiology and the lung microbiome",
+   "kind": "row",
+   "s": [
+    "Resistance information | Phenotypic susceptibility testing available and interpretable | Rapid genotypic detection of selected determinants | Broad genotypic resistance inference is possible, but clinical interpretation requires organism abundance and gene-context assessment ()"
+   ]
+  },
+  {
+   "at": "b34",
+   "path": "Molecular microbiology and the lung microbiome",
+   "kind": "row",
+   "s": [
+    "Effect of prior antibiotics | Yield substantially reduced (non-viable organisms do not grow) | Less affected (nucleic acid persists) | Less affected analytically; DNA/RNA from non-viable organisms complicates interpretation"
+   ]
+  },
+  {
+   "at": "b35",
+   "path": "Molecular microbiology and the lung microbiome",
+   "kind": "row",
+   "s": [
+    "Strengths and indications | Low cost, routine availability; baseline surveillance and chronic infection management | Fast, focused; early pathogen-directed decisions during exacerbations | Detection in culture-negative/severe/atypical disease; specialist evaluation of difficult cases"
+   ]
+  },
+  {
+   "at": "b36",
+   "path": "Molecular microbiology and the lung microbiome",
+   "kind": "row",
+   "s": [
+    "Limitations | Slow turnaround, variable sensitivity, sputum quality concerns, limited ecological data | Panel-dependent blind spots; cannot fully characterize microbiome | Cost, contamination, colonization-vs.-infection uncertainty, database bias, and limited standardization of reporting thresholds"
+   ]
+  },
+  {
+   "at": "b37",
+   "path": "Molecular microbiology and the lung microbiome",
+   "kind": "note",
+   "s": [
+    "BALF, bronchoalveolar lavage fluid; DNA, deoxyribonucleic acid; mNGS, metagenomic next-generation sequencing; PCR, polymerase chain reaction; RNA, ribonucleic acid; tNGS, targeted next-generation sequencing."
+   ]
+  },
+  {
+   "at": "b38",
+   "path": "Etiological investigation and deep phenotyping",
+   "kind": "p",
+   "s": [
+    "Diagnostic investigations in bronchiectasis achieve clinical utility only when they expose underlying etiologies that directly modify therapeutic management.",
+    "International consensus guidelines mandate systematic screening for humoral immune deficiencies, allergic bronchopulmonary aspergillosis (ABPA), nontuberculous mycobacterial (NTM) disease, concomitant asthma, chronic obstructive pulmonary disease (COPD), systemic autoimmune conditions, inflammatory bowel disease, occult chronic aspiration, primary ciliary dyskinesia (PCD), and CFTR -related dysfunctions (–).",
+    "Causes dictate outcomes.",
+    "Data from the US Bronchiectasis Research Registry emphasize the extreme phenotypic diversity characterizing adult cohorts, confirming that comorbid obstructive airway pathologies and chronic microbial colonization represent the clinical rule rather than the exception ()."
+   ]
+  },
+  {
+   "at": "b39",
+   "path": "Etiological investigation and deep phenotyping",
+   "kind": "p",
+   "s": [
+    "Deep phenotyping must be clinically directed, as unfocused screening strategies may impose unnecessary financial and logistical burdens on healthcare systems.",
+    "The co-occurrence of early-onset diffuse disease, neonatal respiratory distress, recalcitrant otitis media, chronic rhinosinusitis, unexplained subfertility, situs inversus, or an established family history must trigger immediate, targeted screening for underlying primary ciliary dyskinesia.",
+    "Conversely, histories marked by recurrent pyogenic infections, opportunistic or unusual pathogens, blunted vaccine challenges, or depressed baseline serum immunoglobulin concentrations require prompt evaluation for primary humoral immune deficiencies.",
+    "Spatial distribution guides suspicion.",
+    "Upper-lobe dominant disease featuring extensive mucus impaction and refractory asthmatic symptoms strongly points toward allergic bronchopulmonary aspergillosis ().",
+    "Isolated, localized architectural damage, by contrast, suggests mechanical airway obstruction, remote foreign body aspiration, focal post-infective scarring, or specific congenital anatomical abnormalities."
+   ]
+  },
+  {
+   "at": "b40",
+   "path": "Etiological investigation and deep phenotyping",
+   "kind": "p",
+   "s": [
+    "Widespread commercial accessibility has democratized clinical genetic testing.",
+    "Yield remains low without high pre-test probability.",
+    "While expansive high-throughput sequencing panels readily identify clear pathogenic variants within CFTR or ciliary assembly genes, the frequent discovery of variants of uncertain significance (VUS) drives profound clinical ambiguity.",
+    "Context resolves genetic doubt.",
+    "Genetic data are uninterpretable unless aligned with granular clinical phenotypes, sweat chloride quantitative assessments, nasal nitric oxide metrics, high-speed video ciliary beating analyses, systemic immunological baselines, and extended family pedigrees.",
+    "Genomics is a double-edged sword.",
+    "Precision medicine discourages the indiscriminate generation of raw genetic datasets.",
+    "It demands the strategic selection of diagnostic assays possessing clear, biologically plausible pathways to target-specific clinical management."
+   ]
+  },
+  {
+   "at": "b41",
+   "path": "Treatable traits, digital health, and therapeutic consequences",
+   "kind": "p",
+   "s": [
+    "The treatable-traits paradigm bridges the gap between multi-omic diagnostic complexity and practical, bedside medical decision-making.",
+    "Rather than treating bronchiectasis as an undifferentiated, monolithic diagnostic label, clinicians must systematically isolate specific, overlapping pulmonary, extrapulmonary, and behavioral components that remain uniquely amenable to targeted modification (,).",
+    "Pulmonary traits encompass chronic Pseudomonas colonization, accelerated exacerbation phenotypes, severe mucus hypersecretion, fixed or reversible airflow limitation, localized nontuberculous mycobacterial disease, or polarized neutrophilic or eosinophilic inflammatory endotypes.",
+    "Extrapulmonary axes introduce further clinical complexity.",
+    "These traits require active screening for gastroesophageal reflux with occult aspiration, chronic rhinosinusitis, systemic immunodeficiencies, physical frailty, clinical anxiety or depression, severe malnutrition, and deep sedentary behavior.",
+    "Finally, behavioral dimensions demand close interrogation.",
+    "We frequently observe that poor adherence to airway clearance regimens, critical inhaler handling errors, active tobacco dependence, and socioeconomic barriers to specialist access undermine otherwise optimal therapeutic strategies."
+   ]
+  },
+  {
+   "at": "b42",
+   "path": "Treatable traits, digital health, and therapeutic consequences",
+   "kind": "p",
+   "s": [
+    "Mechanical airway clearance forms the bedrock of long-term therapy.",
+    "Systematic Cochrane evaluations confirm that structured airway clearance techniques significantly alleviate respiratory symptoms and improve health-related quality of life indices in non-cystic fibrosis cohorts, despite significant trial heterogeneity and a persistent scarcity of long-term survival data (,).",
+    "This operational reality reshapes routine diagnostic follow-ups.",
+    "Clinicians cannot simply assume compliance or efficacy.",
+    "Sputum volume, localized mucus impaction, cough mechanics, and physical patient adherence must be dynamically re-evaluated at every clinical encounter.",
+    "Objective radiological evidence of progressive mucus plugging or subsegmental atelectasis provides a clear mandate to escalate mechanical clearance regimens, initiate hypertonic saline nebulization, request specialized chest physiotherapy review, or intensify targeted antimicrobial interventions."
+   ]
+  },
+  {
+   "at": "b43",
+   "path": "Treatable traits, digital health, and therapeutic consequences",
+   "kind": "p",
+   "s": [
+    "Physical deconditioning represents a similarly impactful modifiable trait.",
+    "Formal pulmonary rehabilitation significantly enhances functional exercise capacity and mitigates baseline dyspnea in non-cystic fibrosis cohorts, though sustaining these clinical gains depends entirely on continuous physical activity and structured self-management frameworks ().",
+    "Systematic diagnostic profiling must extend beyond traditional microbiological assays and anatomic thoracic imaging.",
+    "Our analysis shows that systematic deployment of the 6-min walk distance test, validated dyspnea scales, objective fatigue assessments, frailty indexes, nutritional metrics, and comorbidity profiling isolates a distinct subgroup of patients whose functional decline is driven not by active infectious processes, but by severely depleted physiological reserve."
+   ]
+  },
+  {
+   "at": "b44",
+   "path": "Treatable traits, digital health, and therapeutic consequences",
+   "kind": "p",
+   "s": [
+    "The most notable recent validation of endotype-directed pharmacotherapy comes from dipeptidyl peptidase-1 (DPP-1) inhibition.",
+    "Targeting endotypes works.",
+    "In the phase 2 WILLOW trial, the novel oral DPP-1 inhibitor brensocatib successfully suppressed neutrophil serine protease activity in sputum, significantly extending the time to first clinical exacerbation ().",
+    "The subsequent multicenter phase 3 ASPEN trial confirmed these findings, demonstrating that once-daily brensocatib administration resulted in a significantly lower annualized rate of pulmonary exacerbations compared with placebo across a broad bronchiectasis population ().",
+    "Regulatory frameworks have responded rapidly (Figure 1).",
+    "In the United States, brensocatib has received regulatory labeling approval for managing non-cystic fibrosis bronchiectasis in adults and pediatric patients aged 12 years and older ().",
+    "This pharmacological breakthrough provides a strong clinical rationale for the routine quantification and deep characterization of neutrophilic airway inflammation.",
+    "Questions persist.",
+    "Moving forward, the respiratory community must resolve uncertainties regarding optimal patient sub-selection, long-term safety profiles, absolute cost-effectiveness, and real-world implementation alongside baseline mechanical clearance and cycling antibiotic regimens ()."
+   ]
+  },
+  {
+   "at": "b45",
+   "path": "Treatable traits, digital health, and therapeutic consequences",
+   "kind": "caption",
+   "s": [
+    "Figure 1 Pathophysiology of neutrophil-driven inflammation in bronchiectasis and the mechanism of action of brensocatib (DPP-1 inhibitor).",
+    "The schematic illustrates the stark contrast between a normal airway (left) with healthy mucociliary clearance and a bronchiectatic airway (right) characterized by neutrophil infiltration, chronic bacterial colonization, and tissue remodeling.",
+    "Inset: within the bone marrow during neutrophil maturation, Dipeptidyl peptidase 1 (DPP-1) cleaves and activates pro-neutrophil elastase into active neutrophil elastase (NE) stored in azurophilic granules.",
+    "Brensocatib selectively inhibits DPP-1 activity, blocking the maturation of these neutrophil serine proteases (NSPs).",
+    "Consequently, neutrophils released into the airway secrete less active NE, effectively decoupling the pathogenic vicious vortex of inflammation, mucus hypersecretion, and structural airway damage."
+   ]
+  },
+  {
+   "at": "b46",
+   "path": "Treatable traits, digital health, and therapeutic consequences",
+   "kind": "p",
+   "s": [
+    "Digital health technologies promise to enhance the temporal resolution of longitudinal disease surveillance.",
+    "Continuous passive monitoring captures hidden trends.",
+    "Smartphone-enabled symptom diaries, home-based micro-spirometry, automated acoustic cough-frequency monitors, serial pulse oximetry, wearable physical activity trackers, and synchronous telemedicine consultations collectively harvest granular physiological shifts occurring entirely outside traditional clinic appointments.",
+    "Digital remote monitoring networks operate as high-utility adjuncts in advanced bronchiectasis care, especially when deployed to protect high-exacerbation phenotypes or geographically isolated individuals lacking direct access to tertiary specialty centers ().",
+    "A measured degree of caution remains appropriate.",
+    "Digital surrogate endpoints must undergo rigorous prospective validation against hard, clinically meaningful outcomes before widespread clinical integration.",
+    "A summary of advanced diagnostic dimensions is presented in Table 2.",
+    "Data volume is not utility.",
+    "We observe an urgent need for multi-center data defining which digital signals reliably forecast imminent clinical deterioration, how algorithmic false alarms can be safely triaged, and how remote care frameworks can be seamlessly delivered without inflating clinical workloads or systematically marginalizing vulnerable patients suffering from low digital literacy."
+   ]
+  },
+  {
+   "at": "b47",
+   "path": "Treatable traits, digital health, and therapeutic consequences",
+   "kind": "caption",
+   "s": [
+    "Table 2 Comparison of advanced diagnostic dimensions."
+   ]
+  },
+  {
+   "at": "b48",
+   "path": "Treatable traits, digital health, and therapeutic consequences",
+   "kind": "row",
+   "s": [
+    "Domain | Representative tool | Evidence base | Clinical value | Current limitation"
+   ]
+  },
+  {
+   "at": "b49",
+   "path": "Treatable traits, digital health, and therapeutic consequences",
+   "kind": "row",
+   "s": [
+    "Imaging | AI-assisted quantitative CT | Validated against large cohorts for airway quantification and outcome prediction () | Objective airway mapping, longitudinal comparison, reduced reader variability | Scanner variation, threshold uncertainty, limited external validation"
+   ]
+  },
+  {
+   "at": "b50",
+   "path": "Treatable traits, digital health, and therapeutic consequences",
+   "kind": "row",
+   "s": [
+    "Microbiology | Targeted molecular testing and mNGS | Value in culture-negative/severe/refractory cases (,) | Earlier pathogen detection, broader coverage, resistance-gene information | Colonization vs. infection ambiguity, cost, reporting heterogeneity"
+   ]
+  },
+  {
+   "at": "b51",
+   "path": "Treatable traits, digital health, and therapeutic consequences",
+   "kind": "row",
+   "s": [
+    "Inflammatory endotype | Sputum neutrophil elastase, blood eosinophils | Neutrophil elastase predicts exacerbations and lung-function decline; eosinophilic bronchiectasis is a reproducible subgroup (,) | Risk stratification and endotype-directed therapy selection | Assay standardization, threshold variability, incomplete therapeutic algorithms"
+   ]
+  },
+  {
+   "at": "b52",
+   "path": "Treatable traits, digital health, and therapeutic consequences",
+   "kind": "row",
+   "s": [
+    "Etiology | Guideline-guided immunology, ABPA, NTM, CFTR/PCD, aspiration and autoimmune evaluation | Guideline-supported systematic etiological assessment (–) | Cause-specific treatment, family counseling, infection prevention | Variable access, specialist interpretation, and uncertain yield of broad genetic panels in unselected adults"
+   ]
+  },
+  {
+   "at": "b53",
+   "path": "Treatable traits, digital health, and therapeutic consequences",
+   "kind": "row",
+   "s": [
+    "Digital monitoring | Telemedicine, symptom diaries, home physiology and cough/activity tracking | Feasible for follow-up in selected patients () | Earlier exacerbation detection, adherence support, specialist access | Validated endpoints, privacy safeguards, workflow integration, equity concerns"
+   ]
+  },
+  {
+   "at": "b54",
+   "path": "Treatable traits, digital health, and therapeutic consequences",
+   "kind": "note",
+   "s": [
+    "ABPA, allergic bronchopulmonary aspergillosis; AI, artificial intelligence; CFTR, cystic fibrosis transmembrane conductance regulator; CT, computed tomography; mNGS, metagenomic next-generation sequencing; NTM, nontuberculous mycobacteria; PCD, primary ciliary dyskinesia."
+   ]
+  },
+  {
+   "at": "b55",
+   "path": "Treatable traits, digital health, and therapeutic consequences",
+   "kind": "p",
+   "s": [
+    "The divergence between promising preclinical data and negative trial results warrants reflection.",
+    "The ORBIT-3 and ORBIT-4 trials of inhaled ciprofloxacin failed to meet their primary endpoints despite strong in vitro activity, highlighting that microbiological eradication does not guarantee clinical benefit (–).",
+    "These failures collectively suggest that single-pathogen targeting may be insufficient in a disease characterized by polymicrobial colonization and host heterogeneity.",
+    "Future therapeutic trials should incorporate biomarker-based patient stratification—for example, selecting patients with elevated neutrophilic activity for anti-neutrophil interventions—rather than enrolling unselected bronchiectasis populations."
+   ]
+  },
+  {
+   "at": "b56",
+   "path": "Multimodal integration, clinical translation, and global implementation",
+   "kind": "p",
+   "s": [
+    "Multimodal data integration dictates the real-world efficacy of advanced diagnostics.",
+    "Isolated data points fail.",
+    "When quantitative high-resolution computed tomography (HRCT) captures macrostructural deterioration, molecular microbiological platforms characterize localized pathogens, airway biomarkers expose immediate inflammatory kinetics, etiological screenings unearth baseline disease drivers, and digital health networks log longitudinal real-time fluctuations, they must act in concert.",
+    "Fractional analysis breeds error.",
+    "Our analysis shows that orchestrating these separate streams shifts the clinical focus from static anatomical description to a dynamic, multi-dimensional trajectory, exposing the most actionable modifiable trait for any given patient."
+   ]
+  },
+  {
+   "at": "b57",
+   "path": "Multimodal integration, clinical translation, and global implementation",
+   "kind": "p",
+   "s": [
+    "We advocate a staged, rather than indiscriminate, diagnostic hierarchy.",
+    "Basic screening suffices initially.",
+    "For patients presenting with mild, stable, culture-positive disease, standard HRCT, baseline spirometry, meticulous exacerbation histories, and routine guideline-directed etiological tracking provide sufficient clinical clarity without escalating to high-throughput sequencing or radiomics.",
+    "Conversely, complex cohorts—marked by frequent unexplained exacerbations, culture-negative clinical deterioration, atypical structural patterns, or repeated empirical antibiotic failures—demand aggressive diagnostic escalation via bronchoscopy-directed sampling, metagenomic sequencing, and expert multi-disciplinary review.",
+    "Phenotypes dictate the therapeutic pathway.",
+    "Intense sputum burden paired with extensive mucus impaction demands mechanical airway clearance prioritization over alternative antimicrobials, whereas highly reproducible eosinophilic profiles necessitate direct secondary evaluation for coexisting asthmatic endotypes or allergic bronchopulmonary aspergillosis."
+   ]
+  },
+  {
+   "at": "b58",
+   "path": "Multimodal integration, clinical translation, and global implementation",
+   "kind": "p",
+   "s": [
+    "Regional heterogeneity challenges Western-centric diagnostic paradigms.",
+    "Geographic and environmental factors influence clinical presentation ().",
+    "In China, the clinical presentation of bronchiectasis diverges substantially from North American and European cohorts due to a high prevalence of post-tuberculous architectural destruction, distinct environmental particulate exposures, variable healthcare access, and unique regional pathogen distributions.",
+    "The BE-China registry (,) and similar regional initiatives, such as the Indian registry (,), address this knowledge gap by generating prospective, multicenter data that map the regional atlas of patient characteristics, overlapping comorbidities, and localized microbiology.",
+    "We observe that diagnostic models derived exclusively from Western cohorts regularly fail to generalize across large Asian populations, making indigenous registry data indispensable for defining localized phenotypes."
+   ]
+  },
+  {
+   "at": "b59",
+   "path": "Multimodal integration, clinical translation, and global implementation",
+   "kind": "p",
+   "s": [
+    "International collaborative platforms such as the European Multicentre Bronchiectasis Audit and Research Collaboration (EMBARC) (,,) and the newly established Child-BEAR-Net (Bronchiectasis in Children and Adolescents Research Network) have demonstrated the power of standardized data collection across diverse populations.",
+    "These registries have enabled risk-stratification model validation, treatment pattern analysis, and identification of regional etiological differences that would be impossible to discern from single-center studies.",
+    "Expanding such networks to include low- and middle-income country (LMIC) representation remains a priority for global bronchiectasis research."
+   ]
+  },
+  {
+   "at": "b60",
+   "path": "Multimodal integration, clinical translation, and global implementation",
+   "kind": "p",
+   "s": [
+    "Implementing these models requires a tiered infrastructure.",
+    "Resource allocation must match clinical capacity.",
+    "Primary and secondary care frameworks should prioritize early syndrome recognition, standardized HRCT confirmation, basic sputum cultivation, vaccination updates, and clear triggers for specialist referral.",
+    "Tertiary academic centers can then reserve their resources for deep phenotyping, invasive bronchoscopy, complex immunologic panels, mycobacterial isolation, genetic counseling, and untargeted sequencing assays.",
+    "Bridging these distinct healthcare tiers via national registries and digital telemedicine infrastructure ensures continuous longitudinal monitoring, actively narrowing the care equity gap between affluent urban centers and resource-limited regional clinics."
+   ]
+  },
+  {
+   "at": "b61",
+   "path": "Multimodal integration, clinical translation, and global implementation",
+   "kind": "p",
+   "s": [
+    "However, translating these tiered diagnostic models into global clinical practice requires addressing stark resource disparities.",
+    "The advanced diagnostic innovations discussed above—such as clinical proteomics, metagenomic sequencing, and computational imaging—remain largely confined to specialized academic centers in high-income countries (HICs).",
+    "For the majority of bronchiectasis patients worldwide who receive care in LMICs, even basic spirometry and sputum culture may be unavailable.",
+    "Without deliberate implementation strategies, the precision medicine revolution risks widening, rather than narrowing, global health disparities."
+   ]
+  },
+  {
+   "at": "b62",
+   "path": "Multimodal integration, clinical translation, and global implementation",
+   "kind": "p",
+   "s": [
+    "Pragmatic adaptation is possible.",
+    "Simplified diagnostic algorithms using widely available parameters (blood eosinophil counts, basic spirometry, chest X-ray) can risk-stratify patients when advanced tools are inaccessible.",
+    "Partnerships with national tuberculosis programs—which already maintain microscopy and culture infrastructure in many LMICs—offer a platform for bronchiectasis diagnostic capacity building.",
+    "Essential medicines lists should include affordable inhaled therapies and mucoactive agents alongside novel biologics.",
+    "Most urgently, prospective epidemiological studies in LMIC populations are needed to establish region-specific prevalence estimates, etiological profiles, and outcome determinants, since data derived predominantly from European and North American cohorts may not generalize."
+   ]
+  },
+  {
+   "at": "b63",
+   "path": "Future directions and implementation barriers",
+   "kind": "p",
+   "s": [
+    "Definitive clinical translation faces substantial implementation hurdles.",
+    "Technical harmonization represents the primary obstacle.",
+    "Imaging metrics require cross-platform standardizations governing image acquisition protocols, automated segmentation logics, airway generation boundaries, and clinical reporting templates.",
+    "Similarly, molecular microbiology platforms lack universal consensus regarding quantitative thresholds for clinical significance, strict contamination filters, and actionable genotypic resistance reporting.",
+    "Airway biomarkers suffer from unharmonized pre-analytical sputum processing, while digital health frameworks remain decoupled from validated clinical intervention algorithms."
+   ]
+  },
+  {
+   "at": "b64",
+   "path": "Future directions and implementation barriers",
+   "kind": "p",
+   "s": [
+    "Moving beyond technical uniformity, external validation should be required.",
+    "Predictive models frequently suffer from extreme overfitting within single-center or demographically narrow training datasets.",
+    "Algorithms optimized for a single proprietary scanner configuration or a localized microbial ecosystem regularly collapse when deployed externally.",
+    "We argue that future prospective trials must rigorously report algorithmic calibration, spatial discrimination, decision-curve analyses, and distinct subgroup performance stratified by age, sex, biological ethnicity, tobacco exposure, comorbid obstructive airway pathologies, post-tuberculous anatomy, and colonization profiles.",
+    "Validation within underrepresented Asian cohorts represents a fundamental scientific necessity rather than an optional geographic extension."
+   ]
+  },
+  {
+   "at": "b65",
+   "path": "Future directions and implementation barriers",
+   "kind": "p",
+   "s": [
+    "True clinical utility demands pragmatic evaluation.",
+    "Technical novelty cures nothing.",
+    "A diagnostic platform may achieve remarkable mathematical precision yet remain a functional failure if its outputs fail to modify therapeutic decisions or alter patient-centric outcomes.",
+    "We need multicenter, randomized implementation trials to determine whether AI-guided monitoring, mNGS-driven antimicrobial selections, biomarker-stratified anti-inflammatory interventions, or wearable-based early warning networks actively minimize annualized exacerbation rates, reduce cumulative antibiotic exposure, prevent hospitalizations, attenuate lung-function decline, or lower systemic healthcare expenditures.",
+    "Cost-effectiveness must be benchmarked directly against diagnostic accuracy."
+   ]
+  },
+  {
+   "at": "b66",
+   "path": "Future directions and implementation barriers",
+   "kind": "p",
+   "s": [
+    "Administrative governance and provider literacy cap these logistical barriers.",
+    "High-dimensional datasets generated by genomic sequencing, multi-omic microbiome profiling, and continuous wearable networks introduce complex data privacy, ownership, and cross-border sharing vulnerabilities.",
+    "Provider literacy introduces an equally steep hurdle; frontline clinicians often lack the specialized training required to interpret complex algorithmic probability outputs, raw metagenomic sequencing readouts, or shifting biomarker panels.",
+    "Black boxes invite clinical error.",
+    "An opaque, uninterpretable computational report that cannot be translated into a transparent patient communication strategy or an actionable bedside intervention holds zero clinical value.",
+    "Precision medicine in this field will succeed only when advanced diagnostic tools remain universally interpretable, promote equity, and link directly to interventions that matter to the patient."
+   ]
+  },
+  {
+   "at": "b67",
+   "path": "Conclusions",
+   "kind": "p",
+   "s": [
+    "Bronchiectasis evaluation is undergoing an irreversible shift away from purely descriptive, anatomy-based models toward a dynamic precision paradigm that characterizes structural destruction, microbial ecology, localized inflammation, host etiology, comorbidities, and patient behavior as interacting, modifiable axes.",
+    "Descriptive medicine alone is no longer sufficient.",
+    "High-resolution CT remains the diagnostic anchor, but automated quantitative imaging and algorithmic airway tracking improve longitudinal reproducibility.",
+    "Conventional cultivation preserves its role in phenotypic resistance testing, yet molecular sequencing and microbiome metrics expose hidden ecological dysbiosis that routine culture plates miss entirely.",
+    "Similarly, sputum neutrophil elastase and peripheral blood eosinophil counts successfully isolate distinct inflammatory endotypes, a capability that gains clinical importance as targeted, endotype-directed pharmacotherapies emerge.",
+    "Wearable sensors and digital inputs may extend clinical surveillance into the home, provided their signals undergo strict validation and integrate smoothly into practical care algorithms."
+   ]
+  },
+  {
+   "at": "b68",
+   "path": "Conclusions",
+   "kind": "p",
+   "s": [
+    "The immediate priority demands disciplined translation.",
+    "Novel diagnostic modalities must be rigorously standardized, externally replicated, regionally calibrated, and explicitly tested for real-world clinical utility.",
+    "Within vast, heterogeneous healthcare networks like China, multi-center registries, tiered medical delivery systems, and localized validation frameworks represent key pathways toward equitable implementation.",
+    "Ultimately, precision medicine for bronchiectasis must not be evaluated by the sheer volume of high-dimensional data collected.",
+    "Success will likely depend on whether these advanced diagnostic tools enable earlier clinical recognition, optimize therapeutic selection, minimize exacerbations, halt structural disease progression, and preserve long-term patient quality of life."
+   ]
+  },
+  {
+   "at": "b69",
+   "path": "Funding Statement",
+   "kind": "p",
+   "s": [
+    "The author(s) declared that financial support was not received for this work and/or its publication."
+   ]
+  },
+  {
+   "at": "b70",
+   "path": "Generative AI statement",
+   "kind": "p",
+   "s": [
+    "The author(s) declared that Generative AI was not used in the creation of this manuscript."
+   ]
+  },
+  {
+   "at": "b71",
+   "path": "Generative AI statement",
+   "kind": "p",
+   "s": [
+    "Any alternative text (alt text) provided alongside figures in this article has been generated by Frontiers with the support of artificial intelligence and reasonable efforts have been made to ensure accuracy, including review by the authors wherever possible.",
+    "If you identify any issues, please contact us."
+   ]
+  }
+ ]
+}
