@@ -1,0 +1,227 @@
+{
+  "topic": "Study designs",
+  "shape": "comparison",
+  "writer": "claude",
+  "from": "open-access articles",
+  "covers": "It covers the hierarchy of evidence, trials, cohort, case-control and cross-sectional studies, and what each cannot show.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Study designs differ in where they start and what they can control. That decides how far you can trust them to show what caused what.",
+  "idea_rows": [
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "predict": {
+    "q": "You want to study a disease that is rare. Which design may not be very useful?",
+    "opts": [
+      "A case-control study",
+      "A case report",
+      "A cohort study"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Cohort studies may not be very useful when the outcome is rare.",
+    "rows": [
+      10,
+      17,
+      20
+    ]
+  },
+  "explain": {
+    "q": "Why does a rare disease suit a case-control study better than a cohort study?",
+    "check": [
+      "A case-control study starts with people who already have the outcome",
+      "A cohort study starts with an exposure and compares people with and without it",
+      "Cohort studies may not be very useful when the outcome is rare"
+    ],
+    "rows": [
+      8,
+      10,
+      17
+    ]
+  },
+  "steps": [
+    {
+      "h": "The hierarchy",
+      "pts": [
+        {
+          "row": 2,
+          "short": "The hierarchy of evidence ranks study designs by their ability to minimise bias and provide reliable conclusions."
+        },
+        {
+          "row": 3,
+          "short": "Top: systematic reviews and meta-analyses of high-quality randomised trials. They find, appraise and statistically combine many studies."
+        },
+        {
+          "row": 7,
+          "short": "Base: expert opinion, narrative reviews, and laboratory or animal studies. They help to generate hypotheses, but give the lowest level of evidence."
+        }
+      ]
+    },
+    {
+      "h": "Why trials rank high",
+      "bridge": "The ranking is about bias, so the best single studies are the ones built to reduce it.",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Randomised controlled trials are considered the gold standard for evaluating treatments: random allocation reduces selection bias and confounding."
+        },
+        {
+          "row": 5,
+          "short": "Double blinding means neither participants nor investigators know which treatment is given. It further reduces performance and assessment bias."
+        }
+      ]
+    },
+    {
+      "h": "Where does it start?",
+      "bridge": "You can't always randomise people, so sometimes you can only watch.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Cohort and case-control studies are valuable when randomisation is impractical or unethical, but are more open to confounding and bias."
+        },
+        {
+          "row": 8,
+          "short": "A cohort study starts with an exposure of interest, and compares exposed people with people who are not exposed."
+        },
+        {
+          "row": 10,
+          "short": "A case-control study starts with the outcome and looks back for likely exposures, comparing people who have it with matched controls."
+        },
+        {
+          "row": 17,
+          "short": "Cohort studies may not be very useful when the outcome is rare."
+        },
+        {
+          "row": 23,
+          "short": "Case-control studies can have selection bias, and cannot estimate absolute incidence."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "A cohort study can be prospective (following people over time) or retrospective (using records made for other purposes)."
+        },
+        {
+          "row": 11,
+          "short": "Controls in a case-control study should match the cases in most respects except the outcome of interest, and should be selected from the same setting."
+        }
+      ],
+      "table": {
+        "cap": "Cohort or case-control?",
+        "head": [
+          "",
+          "Cohort",
+          "Case-control"
+        ],
+        "rows": [
+          [
+            "Starts with",
+            "The exposure",
+            "The outcome"
+          ],
+          [
+            "Good for",
+            "Several outcomes of one exposure; relative risk",
+            "Diseases with a long latent period; relatively fast"
+          ],
+          [
+            "Less useful for",
+            "A rare outcome",
+            "A rare exposure; cannot estimate incidence"
+          ],
+          [
+            "Watch for",
+            "Loss to follow-up (prospective)",
+            "Observation and recall bias"
+          ]
+        ],
+        "claims": [
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "rule": "A cohort study starts with the exposure. A case-control study starts with the outcome."
+      }
+    },
+    {
+      "h": "What goes wrong?",
+      "bridge": "Each starting point brings its own weakness.",
+      "pts": [
+        {
+          "row": 16,
+          "short": "In a prospective cohort study, loss to follow-up is a critical problem."
+        },
+        {
+          "row": 15,
+          "short": "A cohort study can measure relative risk and look at several outcomes, but a prospective one takes much time and money."
+        },
+        {
+          "row": 22,
+          "short": "Case-control studies are prone to recall bias, especially if it differs between the case and control groups."
+        },
+        {
+          "row": 14,
+          "short": "Case-control studies are relatively fast compared with prospective cohorts, and feasible for diseases with a long latent period."
+        }
+      ]
+    },
+    {
+      "h": "Snapshots and single cases",
+      "bridge": "Some studies do not follow anyone at all.",
+      "pts": [
+        {
+          "row": 18,
+          "short": "Cross-sectional studies show how common a disease is, and what it is linked to, at a single point in time. They cannot show what caused what."
+        },
+        {
+          "row": 19,
+          "short": "Ecological studies present results for whole groups, not the exposure or outcome of particular individuals."
+        },
+        {
+          "row": 20,
+          "short": "Case reports and series are particularly useful for new or rare conditions and unexpected harms, but give limited evidence that a treatment works."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Cohort starts with the exposure. Case-control starts with the outcome.",
+    "Randomising reduces selection bias and confounding.",
+    "Cross-sectional studies cannot show which came first."
+  ],
+  "remember_rows": [
+    [
+      8,
+      10
+    ],
+    [
+      4
+    ],
+    [
+      18
+    ]
+  ],
+  "moves": [
+    {
+      "move": "tell apart",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Choosing the right design for a question"
+    },
+    {
+      "t": "Qualitative studies"
+    }
+  ]
+}
