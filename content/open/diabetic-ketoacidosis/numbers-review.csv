@@ -16,3 +16,13 @@ row,figure,where,verdict,why
 19,7.3,pmc5375966 b11.s3,rejected,"llama: The source sentence mentions pH <7.3, which is the opposite of what is stated in the review."
 44,first hour,pmc10416834 b19.s3,rejected,"llama: The source sentence mentions 'at least 1 h' after the initiation of fluid administration, which implies a range of time, whereas the statement specifies 'the first hour'."
 52,13.9 mmol,pmc10289692 b28.s1,accepted,two checkers: gemini and llama
+8,3 mmol,pmc12080986 b8.s2,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.057, below 0.15; not sent to the judge"
+8,2,pmc12080986 b8.s2,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.057, below 0.15; not sent to the judge"
+52,11.1 mmol,pmc13284666 b25.s1,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.008, below 0.15; not sent to the judge"
+6,0.6 mmol,pmc13284666 b25.s16,rejected,"gemini: The source refers to plasma ketone criteria for the resolution of DKA, whereas the statement refers to NHS home blood ketone testing ranges."
+6,3 mmol,pmc12080986 b8.s2,rejected,"gemini: The source sentence refers to the diagnostic threshold for DKA (>3.0 mmol/L), whereas the statement describes NHS home blood ketone testing ranges for patient action."
+8,3 mmol,pmc12080986 b18.s1,rejected,"gemini: The statement references NHS patient advice for calling 999, whereas the source sentence defines research criteria for DKA in a study."
+19,3.0 mmol,pmc12080986 b8.s2,rejected,"gemini: The source sentence discusses blood ketone concentration for DKA, while the statement refers to beta-hydroxybutyrate limits in HHS."
+19,7.3,pmc12080986 b8.s2,rejected,"gemini: The source sentence defines criteria for DKA, whereas the statement describes hyperosmolar hyperglycaemic state in a paediatric review."
+19,15 mmol,pmc12080986 b8.s2,rejected,"gemini: The source sentence discusses bicarbonate concentration for diabetic ketoacidosis (DKA), whereas the statement refers to bicarbonate levels in hyperosmolar hyperglycaemic state (HHS)."
+63,7.3,pmc13284666 b10.s4,rejected,"gemini: The statement specifies a venous pH below 7.3, while the source states pH < 7.3 without specifying venous pH specifically."
