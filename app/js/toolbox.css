@@ -1,0 +1,18 @@
+/* The Toolbox, What moved and Make it yours (js/toolbox.js, which loads this). The box itself is the app's own sheet (.overlay, .mbox). */
+.tblock,.tblock body{overflow:hidden}
+.tbsheet{overscroll-behavior:contain}.tbsheet .ihead{position:sticky;top:-22px;z-index:2}.tbsheet .ihead h2{flex:1;outline:none}.tbsheet .ihead .tbic{width:20px;height:20px}
+.tbsheet h3{margin:18px 0 8px;font-size:15px;font-weight:600;color:var(--text)}.tbsheet p{margin:0 0 10px;font-size:15px;color:var(--muted)}.tbsheet p.tbend{margin:16px 0 0}.tbsheet p.tbend a{color:var(--mark)}
+.tbic{flex:none;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.tbl{list-style:none;margin:0;padding:0}.tbl li+li{border-top:1px solid var(--line)}
+.tbr{display:flex;align-items:center;gap:14px;width:100%;min-height:54px;padding:7px 0;border:0;background:none;color:var(--text);font:inherit;font-size:16px;text-align:left;text-decoration:none;cursor:pointer}
+.tbr>.tbic:first-child{color:var(--mark)}.tbr>.tbic:last-child{width:18px;height:18px;color:var(--muted)}
+.tbr>span{flex:1;min-width:0;overflow-wrap:anywhere}.tbr b{font-weight:600}.tbr small{display:block;color:var(--muted);font-size:14px;line-height:1.35}.tbr em{flex:none;font-style:normal;color:var(--muted);font-size:15px}
+.tbl button.tbr:hover b,.tbl a.tbr:hover b{text-decoration:underline;text-underline-offset:3px}
+.tblink{display:flex;align-items:center;gap:8px}.tblink .ib{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%}
+.tbpins{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}.tbpin{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 14px;border-radius:var(--r-ctl);background:var(--bg);color:var(--text);font-size:15px;font-weight:600;text-decoration:none}.tbpin:hover{background:var(--tint)}
+.tbfind{position:relative}.tbfind .tbic{position:absolute;left:14px;top:12px;color:var(--muted);pointer-events:none}.tbfind input{width:100%;height:46px;padding:0 14px 0 44px;border:0;border-radius:99px;background:var(--bg);color:var(--text);font:inherit;font-size:16px}
+.tbsheet .calcchip{min-height:44px;padding:6px 12px;font-size:15px}
+.tbcandle{display:flex;align-items:center;gap:16px;margin-top:14px;padding:14px;border-radius:var(--r-card);background:var(--bg)}.tbcandle>div{flex:1;min-width:0}.tbcandle h3{margin:0;font-size:16px}.tbsheet .tbcandle p{margin:0 0 8px;font-size:14px}
+.tblens{display:flex;gap:4px;margin:0 0 10px}.tblens .seg{flex:1 1 34px;min-width:0;min-height:44px;padding:0 2px;font-size:14.5px}.tblens .seg:last-child{flex-grow:1.5}.tbgo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}.tbgo .btn{min-height:44px}
+.tb-yours .wayp:has(+.waylist){display:none}
+.tbsheet .ihead .ib{width:44px;height:44px}
