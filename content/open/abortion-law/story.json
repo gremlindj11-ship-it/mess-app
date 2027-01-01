@@ -1,0 +1,183 @@
+{
+  "topic": "Abortion law",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "UK legislation",
+  "covers": "It covers the grounds, the two doctors, where treatment can happen, emergencies and conscientious objection under the Abortion Act 1967, and the 2026 pardons.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "The 1967 Act lists the grounds on which a doctor who ends a pregnancy commits no offence. It also says who has to agree that a ground is met.",
+  "idea_rows": [
+    4,
+    13
+  ],
+  "predict": {
+    "q": "Does the 24-week limit apply to every abortion?",
+    "opts": [
+      "Yes, to all of them",
+      "No, it is part of one ground only",
+      "No, there is no limit at all"
+    ],
+    "a": 1,
+    "step": 0,
+    "why": "The limit belongs to one ground. It is not part of the other three.",
+    "rows": [
+      2,
+      3
+    ]
+  },
+  "explain": {
+    "q": "Why can some abortions lawfully happen after 24 weeks?",
+    "check": [
+      "The limit is part of only one ground: risk of injury to the health of the woman or her existing children",
+      "It is not part of the grounds of grave permanent injury, risk to life, or substantial risk of serious handicap in the child"
+    ],
+    "rows": [
+      2,
+      3
+    ]
+  },
+  "steps": [
+    {
+      "h": "On what grounds?",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Two registered medical practitioners must be of the opinion, in good faith, that one of the grounds in the Act is met."
+        },
+        {
+          "row": 2,
+          "short": "Up to the end of the 24th week, if two doctors agree in good faith: continuing would risk injury to the physical or mental health of the woman or her existing children, greater than ending it."
+        },
+        {
+          "row": 3,
+          "short": "Three grounds have no such limit: grave permanent injury to her health, greater risk to her life, or a substantial risk of serious handicap in the child."
+        },
+        {
+          "row": 5,
+          "short": "When judging the risk to her health, doctors may take account of her actual or reasonably foreseeable environment."
+        }
+      ],
+      "more": [
+        {
+          "row": 13,
+          "short": "When a doctor ends a pregnancy under the conditions in the Abortion Act 1967, they are not guilty of an offence under the law relating to abortion."
+        }
+      ],
+      "table": {
+        "cap": "The four grounds",
+        "head": [
+          "",
+          "Has the time limit",
+          "No time limit"
+        ],
+        "rows": [
+          [
+            "Ground",
+            "Risk of injury to the health of the woman or her existing children, greater than ending it",
+            "Grave permanent injury to her health, a greater risk to her life, or a substantial risk of serious handicap in the child"
+          ]
+        ],
+        "claims": [
+          2,
+          3
+        ],
+        "rule": "Only the ground about risk of injury to health carries the time limit."
+      }
+    },
+    {
+      "h": "Where can it happen?",
+      "bridge": "The Act controls the place as well as the reason.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Unless an exception in the Act applies, treatment must be carried out in an NHS hospital or another approved place."
+        },
+        {
+          "row": 7,
+          "short": "In England and Wales, she may take the medicines at home if she has had a consultation and the pregnancy will not exceed ten weeks at the first dose (more in the full wording)."
+        },
+        {
+          "row": 8,
+          "short": "In England and Wales, that consultation can be in person, by telephone or by electronic means, with a doctor, nurse or midwife."
+        }
+      ]
+    },
+    {
+      "h": "In an emergency",
+      "bridge": "Finding a second doctor takes time that a dying patient does not have.",
+      "pts": [
+        {
+          "row": 9,
+          "short": "A second doctor's opinion is not needed if one doctor believes, in good faith, that it is immediately necessary to save her life or prevent grave permanent injury."
+        }
+      ]
+    },
+    {
+      "h": "If you object",
+      "bridge": "The Act also protects staff who feel they cannot take part, up to a point.",
+      "pts": [
+        {
+          "row": 10,
+          "short": "Under the Abortion Act 1967, a person with a conscientious objection has no duty to participate in treatment authorised by the Act."
+        },
+        {
+          "row": 11,
+          "short": "That objection does not remove a duty to take part in treatment needed to save her life or prevent grave permanent injury to her health."
+        },
+        {
+          "row": 12,
+          "short": "If it comes to legal proceedings, the person who claims a conscientious objection has to prove it."
+        }
+      ]
+    },
+    {
+      "h": "What changed in 2026?",
+      "bridge": "The conditions in the Act are not the only law here. Women have had records over their own pregnancy.",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Since 16 November 2026, women convicted, cautioned, arrested or investigated for abortion offences over their own pregnancy are pardoned, and the records deleted."
+        },
+        {
+          "row": 15,
+          "short": "The pardon does not apply to anyone convicted, cautioned, arrested or investigated over another woman's pregnancy."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Two doctors, in good faith, on one of the grounds.",
+    "The 24-week limit belongs to one ground only.",
+    "Conscientious objection stops where life or grave injury is at stake."
+  ],
+  "remember_rows": [
+    [
+      4
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      11
+    ]
+  ],
+  "moves": [
+    {
+      "move": "tell apart",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "What the law now says about a woman who ends her own pregnancy outside the Act: only the pardons page is saved"
+    },
+    {
+      "t": "What a doctor who objects must do for the patient (GMC)"
+    },
+    {
+      "t": "Northern Ireland, which has its own law"
+    }
+  ]
+}
