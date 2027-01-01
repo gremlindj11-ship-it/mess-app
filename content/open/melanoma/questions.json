@@ -1,0 +1,331 @@
+{
+ "topic": "Melanoma",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mela-sba-biopsy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How do you prove it?",
+   "stem": "A 46-year-old man sees a dermatologist about a mole on his upper back that has darkened over four months. It is 9 mm wide with an irregular edge and three shades of brown. Dermoscopy shows an atypical pigment network. No lymph nodes are palpable.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Excision biopsy of the whole lesion",
+     "role": "key",
+     "rows": [
+      26,
+      27
+     ]
+    },
+    {
+     "t": "Punch biopsy of the palest part",
+     "role": "do not",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "Partial biopsy may under-stage melanoma; if it is unavoidable, it should include the most atypical part."
+    },
+    {
+     "t": "Photograph it and review in six months",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "An excision biopsy is recommended for all lesions suspicious for melanoma."
+    },
+    {
+     "t": "Sentinel lymph node biopsy",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      26
+     ],
+     "why": "This depends mainly on tumour thickness, which needs the biopsy result first."
+    },
+    {
+     "t": "Wide excision without histology",
+     "role": "do not",
+     "rows": [
+      26,
+      39
+     ],
+     "why": "Histopathology is the gold standard for diagnosis, and the margin depends on thickness."
+    }
+   ],
+   "idea": "His mole has darkened, is irregular with three shades of brown, and dermoscopy is atypical, so it is suspicious for melanoma. An excision biopsy is recommended for all suspicious lesions, because histopathology is the gold standard for diagnosis."
+  },
+  {
+   "id": "mela-sba-nail",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Which ones break the rules?",
+   "stem": "A 61-year-old woman with brown skin has a dark lengthwise band in her thumbnail that has widened over eight months. The pigment now extends onto the skin at the base of the nail. She recalls no trauma. Her other nails are normal, and she has no pain.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Acral lentiginous melanoma",
+     "role": "key",
+     "rows": [
+      23,
+      11
+     ]
+    },
+    {
+     "t": "Lentigo maligna melanoma",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      23
+     ],
+     "why": "This usually arises as a macule in skin damaged by long-term sun exposure."
+    },
+    {
+     "t": "Superficial spreading melanoma",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      23
+     ],
+     "why": "This is the most common subtype overall, but a band with nail fold involvement points to the acral type."
+    },
+    {
+     "t": "Bruise from an old nail injury",
+     "role": "do not",
+     "rows": [
+      16,
+      23
+     ],
+     "why": "She recalls no injury, and the nail fold is involved."
+    },
+    {
+     "t": "Seborrhoeic keratosis",
+     "role": "elsewhere",
+     "rows": [
+      30,
+      23
+     ],
+     "why": "This can resemble melanoma on the skin, but nail fold involvement is an important clue to acral melanoma."
+    }
+   ],
+   "idea": "She has a widening lengthwise dark band in one nail, pigment that has reached the nail fold, and no injury. In the nail, acral lentiginous melanoma usually appears as a lengthwise dark band, and involvement of the nail fold (Hutchinson's sign) is an important clue. People with brown skin most often get melanoma on the soles, palms or under a nail."
+  },
+  {
+   "id": "mela-sba-nodular",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Which ones break the rules?",
+   "stem": "A 70-year-old man has a firm, dome-shaped black lump on his calf. It has grown quickly over six weeks and bled once. It is 5 mm wide, symmetrical and evenly coloured, with a smooth border. His GP notes that it does not meet most ABCDE criteria.",
+   "task": "What is the most appropriate action?",
+   "options": [
+    {
+     "t": "Urgent specialist referral",
+     "role": "key",
+     "rows": [
+      24,
+      18,
+      21
+     ]
+    },
+    {
+     "t": "Reassurance, as it is symmetrical",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Nodular melanoma usually appears as a brown, grey or black nodule, and a mole that changes size or bleeds may be a melanoma."
+    },
+    {
+     "t": "Punch biopsy of the centre, then review with the result",
+     "role": "do not",
+     "rows": [
+      18,
+      14
+     ],
+     "why": "A partial biopsy risks under-staging a melanoma. A lesion that could be cancer may be referred urgently for a specialist to assess."
+    },
+    {
+     "t": "Treatment as a wart",
+     "role": "do not",
+     "rows": [
+      24,
+      15
+     ],
+     "why": "A changing, bleeding lesion could be melanoma and needs assessment."
+    },
+    {
+     "t": "CT scan before any review",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      26
+     ],
+     "why": "Staging scans come after melanoma has been diagnosed."
+    }
+   ],
+   "idea": "He has a black nodule that has grown over six weeks and bled. Nodular melanoma usually appears as a brown, grey or black nodule, and a mole that changes size or bleeds may be a melanoma. A GP may refer urgently when the symptoms could be cancer."
+  },
+  {
+   "id": "mela-sba-colitis",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "What if it has spread?",
+   "stem": "A 58-year-old woman finished ipilimumab and nivolumab for advanced melanoma four months ago. For five days she has had cramping abdominal pain and loose, bloody stools eight times a day. Stool cultures are negative. She has not travelled, and nobody at home is unwell.",
+   "task": "Which cause must be considered first?",
+   "options": [
+    {
+     "t": "Immune-related colitis",
+     "role": "key",
+     "rows": [
+      45,
+      44
+     ]
+    },
+    {
+     "t": "Ischaemic colitis",
+     "role": "elsewhere",
+     "rows": [
+      45
+     ],
+     "why": "Checkpoint inhibitors commonly inflame the gut, and these side effects may appear even months after treatment stops, which fits her history."
+    },
+    {
+     "t": "Ulcerative colitis",
+     "role": "elsewhere",
+     "rows": [
+      45
+     ],
+     "why": "Her bowel symptoms began after checkpoint inhibitors, which can inflame any organ and commonly the gut."
+    },
+    {
+     "t": "Bacterial gastroenteritis",
+     "role": "elsewhere",
+     "rows": [
+      45
+     ],
+     "why": "Her stool cultures are negative and nobody else is unwell."
+    },
+    {
+     "t": "Adrenal insufficiency",
+     "role": "elsewhere",
+     "rows": [
+      47,
+      45
+     ],
+     "why": "This is a late endocrine side effect with insidious symptoms. Bloody diarrhoea points to the gut."
+    }
+   ],
+   "idea": "She has bloody diarrhoea and cramping four months after ipilimumab and nivolumab, with negative cultures. Checkpoint inhibitors can inflame any organ, most commonly including the gut, and these side effects may appear even months after treatment stops."
+  },
+  {
+   "id": "mela-sba-node",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What is the treatment?",
+   "stem": "A 52-year-old man had a melanoma excised from his arm. A sentinel lymph node biopsy finds melanoma cells in one node. His armpit feels normal, and scans show no distant spread.",
+   "task": "What is the standard approach to his armpit?",
+   "options": [
+    {
+     "t": "Observation with ultrasound",
+     "role": "key",
+     "rows": [
+      40
+     ]
+    },
+    {
+     "t": "Complete lymph node removal",
+     "role": "do not",
+     "rows": [
+      40
+     ],
+     "why": "This adds morbidity without improving survival."
+    },
+    {
+     "t": "No further follow-up",
+     "role": "do not",
+     "rows": [
+      40,
+      52
+     ],
+     "why": "The node area is observed, and patients are taught to look for recurrence."
+    },
+    {
+     "t": "Radiotherapy to the armpit",
+     "role": "elsewhere",
+     "rows": [
+      49,
+      40
+     ],
+     "why": "This is sometimes used to shrink large melanomas and relieve symptoms."
+    },
+    {
+     "t": "Chemotherapy",
+     "role": "elsewhere",
+     "rows": [
+      50,
+      40
+     ],
+     "why": "This is sometimes used for advanced melanoma when other medicines are not possible."
+    }
+   ],
+   "idea": "He has a positive sentinel node, an armpit that feels normal and no distant spread. For a positive sentinel node, observation of the node basin with ultrasound is standard care, because complete lymph node removal adds morbidity without a survival benefit."
+  },
+  {
+   "id": "mela-sba-insitu",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How does a melanoma grow?",
+   "stem": "A 44-year-old woman has a flat pigmented lesion removed from her calf. It was 15 mm wide and had slowly enlarged over two years. Histology shows a melanoma in its radial growth phase, confined to the epidermis, and it has been completely excised. No lymph nodes are palpable.",
+   "task": "What is the best summary of her position?",
+   "options": [
+    {
+     "t": "Excision alone is likely to have cured it",
+     "role": "key",
+     "rows": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "Its width means it has probably spread",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      3
+     ],
+     "why": "The potential to metastasise comes when a melanoma grows down into the dermis. Hers is still growing horizontally in the epidermis, however wide."
+    },
+    {
+     "t": "She needs a sentinel lymph node biopsy",
+     "role": "elsewhere",
+     "rows": [
+      36,
+      3
+     ],
+     "why": "This is recommended according to the risk of nodal spread, which is predicted mainly by thickness. Hers is confined to the epidermis."
+    },
+    {
+     "t": "She should start a checkpoint inhibitor",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      3
+     ],
+     "why": "Immunotherapy is sometimes used for melanomas that cannot be treated with surgery or have spread. Hers has been excised at a stage when excision alone mostly cures."
+    },
+    {
+     "t": "She needs a CT scan to stage it",
+     "role": "elsewhere",
+     "rows": [
+      35,
+      3
+     ],
+     "why": "Scans may be among the tests after a diagnosis, to show how far a melanoma has spread. Hers is in the phase before it gains the potential to metastasise."
+    }
+   ],
+   "idea": "Her melanoma is wide but in the radial growth phase and confined to the epidermis. In that phase melanoma is mostly curable by excision alone. It gains the potential to metastasise only when it enters the vertical growth phase and infiltrates the dermis."
+  }
+ ]
+}
