@@ -1,0 +1,206 @@
+{
+  "trim": true,
+  "topic": "Indapamide",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how thiazide and thiazide-like diuretics act, what indapamide treats, low potassium and sodium, glucose, calcium and urate changes, interactions and blood tests.",
+  "not_covered": "The gaps list how often sodium, potassium and kidney function are checked, the kidney function at which it stops working, and how low sodium is corrected.",
+  "idea": "It makes the kidneys let go of more salt and water. Blood pressure falls, but the blood's chemistry can shift.",
+  "idea_rows": [
+    2,
+    3,
+    4,
+    7
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It blocks a salt pump in the distal tubule, so more sodium leaves in the urine."
+        },
+        {
+          "row": 13,
+          "short": "They may pass urine more often at first. That should settle."
+        }
+      ]
+    },
+    {
+      "h": "What is it for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 4,
+          "short": "High blood pressure. It helps lower the risk of a heart attack or stroke."
+        },
+        {
+          "row": 21,
+          "short": "It goes in the morning."
+        }
+      ]
+    },
+    {
+      "h": "What can go wrong in the blood?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Sodium down: thiazides are the biggest drug cause. Even a modest amount of water can lower it."
+        },
+        {
+          "row": 10,
+          "short": "Older woman, just started it, now confused, falling or vomiting? Low sodium is a leading possibility."
+        },
+        {
+          "row": 5,
+          "short": "Potassium down: tired, constipated, cramps, arrhythmia."
+        },
+        {
+          "row": 6,
+          "short": "That is because aldosterone makes the end of the tubule lose potassium."
+        },
+        {
+          "row": 7,
+          "short": "Up: sugar, calcium, lipids and uric acid."
+        },
+        {
+          "row": 12,
+          "short": "Common too: a rash, headaches, sickness, and dizziness on standing."
+        }
+      ]
+    },
+    {
+      "h": "Who should you worry about?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Gout, diabetes, kidney or liver disease, an arrhythmia, Addison's, or salts already off: it may not suit them."
+        },
+        {
+          "row": 17,
+          "short": "NSAIDs, calcium supplements and lithium may not mix well with it."
+        },
+        {
+          "row": 18,
+          "short": "Nor may amitriptyline, allopurinol or some heart rhythm drugs."
+        },
+        {
+          "row": 16,
+          "short": "It is not usually recommended in pregnancy, or used when breastfeeding."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "Lithium can build up."
+        }
+      ]
+    },
+    {
+      "h": "What do you keep an eye on?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 19,
+          "short": "They may need regular blood tests for potassium."
+        },
+        {
+          "row": 26,
+          "short": "In older people, sodium and potassium should be checked after starting or changing the dose."
+        },
+        {
+          "row": 20,
+          "short": "Vomiting, diarrhoea or a fever: they could get dehydrated, so they should ask a pharmacist or doctor."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Indapamide",
+          "url": "https://www.nhs.uk/medicines/indapamide/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Swollen lips, throat or tongue, a tight throat, or struggling to breathe: call 999."
+        },
+        {
+          "row": 29,
+          "short": "Another serious side effect: call NHS 111."
+        },
+        {
+          "row": 28,
+          "short": "Too much: a pharmacist as soon as possible, or NHS 111 if they can't. If it was on purpose, NHS 111."
+        },
+        {
+          "row": 27,
+          "short": "Missed a dose: take it when they remember. If the next is nearly due, skip it. Never double up."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "New confusion or a fall: check sodium.",
+    "Low potassium can upset the heart rhythm.",
+    "Vomiting or diarrhoea? They should ask for advice."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 3
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How soon after starting to check the blood"
+    },
+    {
+      "t": "How to correct a low sodium"
+    }
+  ],
+  "predict": {
+    "q": "An older woman has just started indapamide. Now she is confused and has had a fall. What should be high on your list?",
+    "opts": [
+      "An overactive thyroid",
+      "It is just her age",
+      "Low sodium"
+    ],
+    "a": 2,
+    "step": 2,
+    "why": "Thiazide-type drugs are a leading cause of low sodium. With confusion, a fall or vomiting soon after starting one, think of it early, and look for other causes too.",
+    "rows": [
+      10,
+      9
+    ]
+  },
+  "explain": {
+    "q": "Why think of sodium when an older woman on indapamide gets confused?",
+    "check": [
+      "Thiazides are the biggest drug cause of low sodium",
+      "They make it harder to dilute the urine"
+    ],
+    "rows": [
+      9,
+      10
+    ]
+  },
+  "remember_rows": [
+    [
+      10
+    ],
+    [
+      5
+    ],
+    [
+      20
+    ]
+  ]
+}
