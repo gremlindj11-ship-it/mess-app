@@ -1,0 +1,215 @@
+{
+ "topic": "Ibuprofen",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ibup-sba-aki",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Interactions",
+   "stem": "A 76-year-old man takes ramipril and furosemide. For the past week he has bought ibuprofen tablets for knee pain. Blood tests show that his creatinine has doubled and his potassium is high. He has no rash, black stools or urinary symptoms.",
+   "task": "Which effect of ibuprofen best explains the results?",
+   "options": [
+    {
+     "t": "Constriction of the afferent arterioles",
+     "role": "key",
+     "rows": [
+      9,
+      10
+     ]
+    },
+    {
+     "t": "Bleeding from a stomach ulcer",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "Ibuprofen can cause this, but he has no black stools and it would not be the usual cause of this picture with ramipril and furosemide."
+    },
+    {
+     "t": "Reduced renal lithium clearance",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "This matters for people taking lithium, which he does not."
+    },
+    {
+     "t": "Anaphylaxis to the drug",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "He has no features of an allergic reaction."
+    },
+    {
+     "t": "Interference with low-dose aspirin",
+     "role": "elsewhere",
+     "rows": [
+      19
+     ],
+     "why": "This may affect heart protection, and he does not take aspirin."
+    }
+   ],
+   "idea": "By blocking prostaglandins, NSAIDs constrict the afferent arterioles, which is dangerous with a renin-angiotensin system inhibitor and a diuretic."
+  },
+  {
+   "id": "ibup-sba-lithium",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Interactions",
+   "stem": "A 45-year-old woman with bipolar disorder has taken lithium for eight years, and her level is stable. She has had aching shoulders for two days after moving house. She has no other conditions and no allergies.",
+   "task": "Which painkiller is the safest first choice?",
+   "options": [
+    {
+     "t": "Paracetamol",
+     "role": "key",
+     "rows": [
+      4,
+      18
+     ]
+    },
+    {
+     "t": "Ibuprofen",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "An NSAID can lower lithium clearance, so her level could rise."
+    },
+    {
+     "t": "Naproxen",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "This is also an NSAID, so it carries the same lithium risk."
+    },
+    {
+     "t": "Ibuprofen with omeprazole",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      18
+     ],
+     "why": "A proton pump inhibitor protects the gut but does not prevent the lithium interaction."
+    },
+    {
+     "t": "Ibuprofen with naproxen",
+     "role": "do not",
+     "rows": [
+      20,
+      18
+     ],
+     "why": "Two NSAIDs together raise the risk of stomach ulcers, and both can affect lithium."
+    }
+   ],
+   "idea": "NSAIDs can lower lithium clearance, and paracetamol should be tried before ibuprofen."
+  },
+  {
+   "id": "ibup-sba-fluid",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Who should avoid it",
+   "stem": "A 31-year-old woman who is 25 weeks pregnant has taken ibuprofen every day for two weeks for back pain. Her membranes are intact and she feels well. Ultrasound shows a normally grown fetus with too little amniotic fluid.",
+   "task": "What best explains the scan finding?",
+   "options": [
+    {
+     "t": "Fetal renal dysfunction",
+     "role": "key",
+     "rows": [
+      16
+     ]
+    },
+    {
+     "t": "Early closure of the ductus arteriosus",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This is another fetal risk of NSAIDs, but it affects the circulation, not the source of the fluid."
+    },
+    {
+     "t": "Weaker uterine contractions",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "NSAIDs can do this in labour; it does not reduce the fluid."
+    },
+    {
+     "t": "Longer maternal bleeding time",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "NSAIDs can cause this, but it does not reduce the fluid."
+    },
+    {
+     "t": "Maternal stomach ulceration",
+     "role": "elsewhere",
+     "rows": [
+      6
+     ],
+     "why": "This is a risk to the mother and does not explain the scan."
+    }
+   ],
+   "idea": "Prolonged NSAID use from the middle of pregnancy may be associated with oligohydramnios from fetal renal dysfunction."
+  },
+  {
+   "id": "ibup-sba-hf",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who should avoid it",
+   "stem": "A 70-year-old man has severe heart failure and is breathless at rest. He has been taking ibuprofen from a supermarket for a sore back. His blood pressure and kidney function are stable, and he has never had a stomach ulcer.",
+   "task": "What is the most appropriate advice about ibuprofen?",
+   "options": [
+    {
+     "t": "Stop it, because it is contraindicated",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Continue it with a proton pump inhibitor",
+     "role": "elsewhere",
+     "rows": [
+      8,
+      12
+     ],
+     "why": "This lowers gut risk but does not make ibuprofen safe in severe heart failure."
+    },
+    {
+     "t": "Continue it at the lowest effective dose",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      12
+     ],
+     "why": "This is good practice when an NSAID is suitable; here it is contraindicated."
+    },
+    {
+     "t": "Swap it for high-dose ibuprofen",
+     "role": "do not",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "High doses should be avoided in heart failure."
+    },
+    {
+     "t": "Add low-dose aspirin for heart protection",
+     "role": "do not",
+     "rows": [
+      20,
+      12
+     ],
+     "why": "Ibuprofen should not be combined with aspirin, and it is contraindicated here anyway."
+    }
+   ],
+   "idea": "Ibuprofen is contraindicated in severe heart failure."
+  }
+ ]
+}

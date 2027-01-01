@@ -1,0 +1,269 @@
+{
+ "topic": "Measles",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "measles-sba-report",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What do you do on suspicion?",
+   "stem": "A 3-year-old boy who has had no vaccines is seen in a side room at a GP surgery. He has had a high fever, cough and red watery eyes for 4 days, and today a blotchy rash on his face and neck. He is drinking and his breathing is normal. An oral fluid sample has been taken, and the GP plans rest, fluids and paracetamol at home.",
+   "task": "What else must the GP do today?",
+   "options": [
+    {
+     "t": "Telephone the local health protection team",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Report it once the sample is positive",
+     "role": "do not",
+     "rows": [
+      15,
+      13
+     ],
+     "why": "A suspicion is enough. The report must not wait for laboratory confirmation."
+    },
+    {
+     "t": "Arrange admission for intravenous immunoglobulin",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      18
+     ],
+     "why": "That may be needed by immunosuppressed people, who should be assessed urgently. Nothing suggests he is immunosuppressed, and most patients with uncomplicated measles recover with rest, fluids and antipyretics."
+    },
+    {
+     "t": "Send a serum sample as well before acting",
+     "role": "do not",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "Oral fluid or serum can confirm measles, and oral fluid is the ideal sample. Management often has to rest on the clinical and epidemiological risk, not on a result."
+    },
+    {
+     "t": "Give the MMR vaccine before he goes home",
+     "role": "elsewhere",
+     "rows": [
+      27
+     ],
+     "why": "The vaccine prevents measles. He already has the illness."
+    }
+   ],
+   "idea": "Fever, cough and red eyes followed by a rash on the face in an unvaccinated child is suspected measles. Measles is an urgent notifiable disease, so a suspected case must be reported by telephone to the local health protection team, without waiting for the result."
+  },
+  {
+   "id": "measles-sba-leukaemia",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How do you treat it?",
+   "stem": "A 6-year-old girl having chemotherapy for leukaemia has a fever, cough and conjunctivitis. Her unvaccinated brother has confirmed measles. She now has a faint rash on her face. She is alert, with oxygen saturation 97% on air.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Urgent hospital assessment for immunoglobulin",
+     "role": "key",
+     "rows": [
+      20
+     ]
+    },
+    {
+     "t": "Rest, fluids and paracetamol at home",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      20
+     ],
+     "why": "This suits uncomplicated measles in a healthy child; she is immunosuppressed."
+    },
+    {
+     "t": "An oral antiviral medicine at home",
+     "role": "do not",
+     "rows": [
+      18,
+      20
+     ],
+     "why": "There is no specific antiviral treatment for uncomplicated measles. What an immunosuppressed person may need is intravenous immunoglobulin, in hospital."
+    },
+    {
+     "t": "Urgent measles vaccination",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      20
+     ],
+     "why": "Vaccination prevents measles; she already has signs of the disease."
+    },
+    {
+     "t": "Wait for an oral fluid result first",
+     "role": "do not",
+     "rows": [
+      14,
+      20
+     ],
+     "why": "Management often has to rest on clinical risk, and her assessment is urgent."
+    }
+   ],
+   "idea": "Chemotherapy makes her immunosuppressed, and she has the early signs of measles after contact with a confirmed case. Immunosuppressed people with measles should be assessed urgently, as they may need admission for intravenous immunoglobulin."
+  },
+  {
+   "id": "measles-sba-prodrome",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What makes you suspect it?",
+   "stem": "A 14-month-old girl who missed her vaccines has had a high fever, runny nose, cough and red eyes for 3 days. Inside her cheeks are several tiny white spots on a red base. She has no rash. Her cousin had a rash and fever 2 weeks ago.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Measles",
+     "role": "key",
+     "rows": [
+      7
+     ]
+    },
+    {
+     "t": "Scarlet fever",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      7
+     ],
+     "why": "Its rash can sometimes be confused with the measles rash, but she has no rash. Runny nose, cough, red eyes and spots inside the mouth are among the earliest signs of measles."
+    },
+    {
+     "t": "Modified measles",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This is a milder form seen in people who have had measles or a measles vaccine before. She has had neither."
+    },
+    {
+     "t": "Rubella",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "High fever, runny nose, cough and red eyes with spots inside the mouth are, together, the earliest signs of measles."
+    },
+    {
+     "t": "Chickenpox",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "The spots are inside her mouth and she has no rash on her skin. With high fever, cough and red eyes these are the earliest signs of measles."
+    }
+   ],
+   "idea": "High fever, runny nose, cough, red eyes and spots inside the mouth (Koplik spots) are the earliest signs of measles, and she has had no vaccine."
+  },
+  {
+   "id": "measles-sba-sspe",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What can it do?",
+   "stem": "A 13-year-old boy has had falling school marks and personality change for 4 months. He now has repeated jerks of his limbs and is becoming less responsive. He had measles as a baby and recovered fully. He takes no medicines.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Subacute sclerosing panencephalitis",
+     "role": "key",
+     "rows": [
+      30
+     ]
+    },
+    {
+     "t": "Acute measles encephalitis",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      30
+     ],
+     "why": "Encephalitis is a less common complication of measles. A course over months, from personality change towards coma, is the pattern of subacute sclerosing panencephalitis."
+    },
+    {
+     "t": "Loss of immune memory after measles",
+     "role": "elsewhere",
+     "rows": [
+      5
+     ],
+     "why": "This may make him more susceptible to germs he has met before. It is not a progressive brain disease."
+    },
+    {
+     "t": "Modified measles",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "This is a milder form of measles in people who have had measles or a vaccine before."
+    },
+    {
+     "t": "Febrile convulsions",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      30
+     ],
+     "why": "Convulsions are a less common complication of measles. He has no fever and has been getting worse for months."
+    }
+   ],
+   "idea": "After measles, his illness has moved over months from personality change towards reduced responsiveness. Subacute sclerosing panencephalitis is a progressive neurological complication of measles whose stages range from personality change to coma."
+  },
+  {
+   "id": "measles-sba-test",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What do you do on suspicion?",
+   "stem": "A 22-year-old student has a 5-day fever with cough, sore red eyes and a rash that began on her face 2 days ago. She has never been vaccinated. The health protection team has been told and asks for a sample to confirm measles.",
+   "task": "Which sample is ideal?",
+   "options": [
+    {
+     "t": "Oral fluid",
+     "role": "key",
+     "rows": [
+      13,
+      14
+     ]
+    },
+    {
+     "t": "Urine for culture",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "Measles is confirmed on oral fluid or serum at the reference laboratory, not by urine culture."
+    },
+    {
+     "t": "Serum",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "Serum can also confirm measles at the reference laboratory, but oral fluid is the ideal sample."
+    },
+    {
+     "t": "Cerebrospinal fluid",
+     "role": "elsewhere",
+     "rows": [
+      23
+     ],
+     "why": "This would matter if encephalitis were suspected; she has no such signs."
+    },
+    {
+     "t": "Throat swab for bacteria",
+     "role": "elsewhere",
+     "rows": [
+      11
+     ],
+     "why": "This could help if scarlet fever were suspected; her illness fits measles."
+    }
+   ],
+   "idea": "Suspected measles should be confirmed by laboratory testing, ideally of oral fluid."
+  }
+ ]
+}

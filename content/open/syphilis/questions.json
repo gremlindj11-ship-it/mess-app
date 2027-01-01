@@ -1,0 +1,277 @@
+{
+ "topic": "Syphilis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "syphilis-sba-rash",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What do you see, and when?",
+   "stem": "A 29-year-old man has had a rash for 2 weeks. It does not itch and covers his trunk, palms and soles. He has patchy hair loss and swollen lymph nodes. He remembers a painless sore on his penis 2 months ago that healed by itself.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Secondary syphilis",
+     "role": "key",
+     "rows": [
+      9,
+      10,
+      6
+     ]
+    },
+    {
+     "t": "Palmoplantar psoriasis",
+     "role": "elsewhere",
+     "rows": [
+      17
+     ],
+     "why": "Secondary syphilis is the stage most prone to being mistaken for this, but psoriasis does not explain the earlier painless sore, the hair loss or the swollen nodes."
+    },
+    {
+     "t": "Erythema multiforme",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Secondary syphilis can be mistaken for this, but the painless sore 2 months ago is the chancre that secondary syphilis follows."
+    },
+    {
+     "t": "Primary HIV infection",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      9
+     ],
+     "why": "Syphilis is closely associated with HIV infection, but the healed painless sore is the chancre of primary syphilis, which can progress to secondary syphilis."
+    },
+    {
+     "t": "Cutaneous lymphoma",
+     "role": "elsewhere",
+     "rows": [
+      9
+     ],
+     "why": "Secondary syphilis can be mistaken for this, but a non-itchy rash on the trunk, palms and soles after a painless sore is typical of secondary syphilis."
+    }
+   ],
+   "idea": "His rash does not itch and involves the palms and soles, and he has patchy hair loss and swollen nodes, 2 months after a painless sore that healed. A painless chancre can progress to secondary syphilis, whose rash is typically like this."
+  },
+  {
+   "id": "syphilis-sba-pregnancy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How do you treat it?",
+   "stem": "A 26-year-old woman who is 14 weeks pregnant has a positive syphilis screen, confirmed on a second sample. She has no symptoms and has never been treated. She has no drug allergies. Her examination is normal.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "Benzathine penicillin now",
+     "role": "key",
+     "rows": [
+      30,
+      22,
+      23
+     ]
+    },
+    {
+     "t": "Doxycycline now",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      30
+     ],
+     "why": "It is an option in penicillin allergy outside pregnancy; in pregnancy penicillin is the only recommended treatment."
+    },
+    {
+     "t": "Benzathine penicillin after delivery",
+     "role": "do not",
+     "rows": [
+      29,
+      28
+     ],
+     "why": "Infection can pass to the baby before birth, so waiting is unsafe."
+    },
+    {
+     "t": "Repeat the blood tests in 4 weeks and treat if the RPR rises",
+     "role": "do not",
+     "rows": [
+      11,
+      28
+     ],
+     "why": "RPR is used to follow the response to treatment, not to decide whether to treat. Untreated syphilis can pass to the baby and raises the risk of miscarriage, premature birth and stillbirth."
+    },
+    {
+     "t": "Treatment of the baby alone at birth",
+     "role": "do not",
+     "rows": [
+      28,
+      29
+     ],
+     "why": "Treating in pregnancy aims to prevent miscarriage, stillbirth and infection of the baby."
+    }
+   ],
+   "idea": "She is pregnant, the screen is confirmed and she has never been treated. Penicillin is the only recommended treatment to prevent passing syphilis to the baby, and syphilis in pregnancy raises the risk of miscarriage, premature birth and stillbirth."
+  },
+  {
+   "id": "syphilis-sba-followup",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Which test tells you what?",
+   "stem": "A 41-year-old man had benzathine penicillin for early syphilis 12 months ago. He has no symptoms and no new partners. His RPR was high at diagnosis and is now negative. His treponemal test is still positive.",
+   "task": "What is the best interpretation of these results?",
+   "options": [
+    {
+     "t": "Treated infection that has responded",
+     "role": "key",
+     "rows": [
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Failed treatment",
+     "role": "do not",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "The RPR follows the response, and it has become negative."
+    },
+    {
+     "t": "New infection since his injection",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      19
+     ],
+     "why": "A treponemal test stays positive after cure, so it cannot show a new infection. His RPR, the test that follows the response, is negative, and he has had no new partners."
+    },
+    {
+     "t": "Latent infection needing more penicillin",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      18
+     ],
+     "why": "A reactive test can show latent infection in an untreated person, but he has been treated."
+    },
+    {
+     "t": "False positive from the first test",
+     "role": "elsewhere",
+     "rows": [
+      18
+     ],
+     "why": "The treponemal test usually stays positive for life after true infection."
+    }
+   ],
+   "idea": "His RPR, the non-treponemal test used to follow treatment, has gone from high to negative. His treponemal test is still positive because these usually stay positive for life, even in a cured person."
+  },
+  {
+   "id": "syphilis-sba-reaction",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How do you treat it?",
+   "stem": "A 33-year-old woman was given intramuscular benzathine penicillin for secondary syphilis this morning. Six hours later she has a temperature of 38.4°C, a headache and aching muscles. She has no wheeze, swelling or itching. Her blood pressure is 122/76.",
+   "task": "What is the most likely cause?",
+   "options": [
+    {
+     "t": "Flu-like reaction to treatment",
+     "role": "key",
+     "rows": [
+      26
+     ]
+    },
+    {
+     "t": "Anaphylaxis to penicillin",
+     "role": "elsewhere",
+     "rows": [
+      26
+     ],
+     "why": "She has no wheeze, swelling or itching and her blood pressure is normal. Fever, headache and aching muscles are the flu-like symptoms that syphilis treatment causes in some people."
+    },
+    {
+     "t": "Neurosyphilis",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "It may occur at any stage, as meningitis, stroke or dementia, but fever, headache and aching hours after the injection fit a reaction to treatment."
+    },
+    {
+     "t": "Injection site abscess",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      26
+     ],
+     "why": "Nothing is described at the injection site, and her symptoms are the flu-like ones that treatment can cause."
+    },
+    {
+     "t": "Sepsis from resistant infection",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      26
+     ],
+     "why": "Penicillin remains the cornerstone, and she is otherwise stable."
+    }
+   ],
+   "idea": "Her fever, headache and aching muscles began hours after the injection, with no wheeze, swelling or fall in blood pressure. In some people, treatment for syphilis causes flu-like symptoms like these."
+  },
+  {
+   "id": "syphilis-sba-latent",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What do you see, and when?",
+   "stem": "A 52-year-old man has blood tests at a sexual health clinic after a new partner was diagnosed with syphilis. He feels well, has never been treated for syphilis and recalls no ulcer or rash. Examination of his skin, mouth, genitals and nervous system is normal. His treponemal test and his RPR are both reactive.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Latent syphilis",
+     "role": "key",
+     "rows": [
+      11,
+      12
+     ]
+    },
+    {
+     "t": "Past infection, now cured",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      11
+     ],
+     "why": "A treponemal test usually stays positive for life after cure, but he has never been treated."
+    },
+    {
+     "t": "Primary syphilis",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      8
+     ],
+     "why": "The first sore is painless and may go unnoticed, but he has no sore on examination now."
+    },
+    {
+     "t": "Tertiary syphilis",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      11
+     ],
+     "why": "This is marked by inflammation of organs such as the heart, vessels and brain. He has no clinical findings."
+    },
+    {
+     "t": "Neurosyphilis",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      11
+     ],
+     "why": "It may occur at any stage, as meningitis, stroke or dementia. He has no symptoms and his nervous system examination is normal."
+    }
+   ],
+   "idea": "He has no symptoms, nothing to find on examination and has never been treated, yet his blood tests are reactive. Latent syphilis is the stage with no symptoms or signs, in which a reactive blood test is the only evidence. The infection remains and can cause serious problems later."
+  }
+ ]
+}
