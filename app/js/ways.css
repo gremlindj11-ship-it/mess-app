@@ -1,0 +1,16 @@
+/* The ways to practise (js/ways.js, which loads this): the switches, and the row that leads to them. */
+.waylist{display:flex;flex-direction:column}
+.wayrow{display:flex;align-items:center;gap:14px;width:100%;min-height:58px;padding:7px 0;border:0;border-bottom:1px solid var(--line);background:none;color:var(--text);font:inherit;font-size:16px;text-align:left;cursor:pointer}.wayrow:last-child{border-bottom:0}
+.wayrow svg{flex:none;width:22px;height:22px;fill:none;stroke:var(--mark);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.wayrow span{flex:1;min-width:0}.wayrow b{display:block;font-weight:600}.wayrow small{display:block;color:var(--muted);font-size:14px;line-height:1.3}
+.waysw{flex:none;width:44px;height:26px;border-radius:99px;background:radial-gradient(circle at 13px 50%,#fff 9px,transparent 9.500px) var(--muted)}
+.wayrow[aria-checked="true"] .waysw{background:radial-gradient(circle at 31px 50%,var(--on) 9px,transparent 9.500px) var(--acc)}
+.wayp{margin:0 0 8px}.waylist+.wayp{margin:12px 0 0}.wayp .tlink{min-height:44px}
+#wayh{outline:none}
+/* on a phone's Practice */
+.phr.wayplus>span,.phr.wayplus .phic{color:var(--muted)}
+.phr.wayplus{margin-top:12px;padding:6px 14px;border-radius:var(--r-card);background:var(--bg)}
+.phprac{padding:4px 10px;border-bottom:1px solid var(--line)}
+.phprac .phback{font-size:16px}
+/* in a computer's list */
+.lpi.wayplus{color:var(--muted)}
