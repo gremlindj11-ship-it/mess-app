@@ -1,0 +1,318 @@
+{
+  "topic": "Aortic stenosis",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how the valve calcifies, what pressure does to the ventricle, hidden symptoms, echocardiography, why medicines do not slow it, and valve replacement.",
+  "not_covered": "The gaps list what the agreed statements leave out.",
+  "idea": "In aortic stenosis, calcification restricts leaflet movement, makes the valve area smaller and obstructs flow. The left ventricle works under pressure overload, which in the long term can eventually lead to heart failure.",
+  "idea_rows": [
+    17,
+    19
+  ],
+  "predict": {
+    "q": "Severe aortic stenosis, and they say they have no symptoms. What should you wonder?",
+    "opts": [
+      "Have they cut down what they do?",
+      "Is the echocardiogram wrong?",
+      "Has the valve got better?"
+    ],
+    "a": 0,
+    "step": 2,
+    "why": "People with severe aortic stenosis often limit their daily activities to avoid symptoms such as breathlessness, so they can be mistakenly classed as having no symptoms.",
+    "rows": [
+      27
+    ]
+  },
+  "explain": {
+    "q": "Why check carefully when someone with severe aortic stenosis reports no symptoms?",
+    "check": [
+      "People often limit daily activities to avoid symptoms",
+      "They can be mistakenly classed as having no symptoms"
+    ],
+    "rows": [
+      27
+    ]
+  },
+  "steps": [
+    {
+      "h": "What stiffens the valve?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 16,
+          "short": "Calcification is an active process. Damage to the valve lining, lipid build-up and inflammation activate bone-forming cells, leading to fibrosis, thickening and severe calcification (more in the full wording)."
+        },
+        {
+          "row": 9
+        },
+        {
+          "row": 14
+        }
+      ],
+      "more": [
+        {
+          "row": 11
+        },
+        {
+          "row": 15
+        },
+        {
+          "row": 13
+        },
+        {
+          "row": 5
+        }
+      ]
+    },
+    {
+      "h": "Why is thick muscle a bad bargain?",
+      "answers": [
+        21
+      ],
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Pressure overload thickens the heart muscle, which helps early on but raises oxygen demand without enough extra capillaries. Muscle cells die, fibrosis follows and contraction declines (more in the full wording)."
+        },
+        {
+          "row": 22
+        }
+      ],
+      "more": [
+        {
+          "row": 19
+        },
+        {
+          "row": 74
+        },
+        {
+          "row": 76
+        },
+        {
+          "row": 69
+        },
+        {
+          "row": 77
+        }
+      ]
+    },
+    {
+      "h": "No symptoms, or no stairs?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 24
+        },
+        {
+          "row": 27
+        },
+        {
+          "row": 26
+        },
+        {
+          "row": 73,
+          "short": "AS can cause gut, skin and mucosal bleeding, partly via acquired von Willebrand syndrome (Heyde’s) from turbulent flow, often relieved after valve replacement."
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "Valve disease can cause dyspnoea, tiredness or weakness, dizziness, palpitations (sudden irregular or faster beats), ankle/foot swelling, chest pain/discomfort."
+        }
+      ],
+      "bridge": "Symptoms matter here, but people with severe aortic stenosis often limit what they do to avoid them."
+    },
+    {
+      "h": "How tight is it?",
+      "answers": [
+        31
+      ],
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 28
+        },
+        {
+          "row": 31
+        },
+        {
+          "row": 32
+        },
+        {
+          "row": 33
+        },
+        {
+          "row": 40
+        }
+      ],
+      "more": [
+        {
+          "row": 30,
+          "short": "Start the AS echo with parasternal long- and short-axis views of the valve to see cusp count, motion, thickness and calcification and find the cause."
+        },
+        {
+          "row": 35,
+          "short": "The mean gradient should always be measured. It averages the whole of systole and correlates better with the peak-to-peak gradient at catheterisation."
+        },
+        {
+          "row": 46
+        },
+        {
+          "row": 48
+        },
+        {
+          "row": 49,
+          "short": "In AS, colour and pulsed-wave Doppler plus LV outflow tract and ascending aorta anatomy distinguish valvular, supravalvular and subvalvular obstruction."
+        },
+        {
+          "row": 50,
+          "short": "Dynamic subvalvular obstruction often linked to HCM varies in severity during the cardiac cycle and prevails mid-to-late systole with a late velocity peak."
+        },
+        {
+          "row": 29,
+          "short": "Heart valve disease tests may include heart ultrasound (echocardiogram), chest X-ray and ECG, with sensors on the chest to check the heart."
+        }
+      ]
+    },
+    {
+      "h": "Check-ups and medicines",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 52
+        },
+        {
+          "row": 54
+        }
+      ],
+      "more": [
+        {
+          "row": 51
+        }
+      ]
+    },
+    {
+      "h": "Replacing the valve",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 88,
+          "short": "Severe heart valve disease usually needs surgery: repair the valve if it isn't seriously damaged, or replace it if it can't be repaired."
+        },
+        {
+          "row": 61,
+          "short": "In symptomatic severe aortic stenosis, valve replacement is advocated. Once the valve is classified as severe, the timing depends on the development of symptoms."
+        },
+        {
+          "row": 53
+        },
+        {
+          "row": 66,
+          "short": "Balloon valvuloplasty does not give long-term improvement, as the valve can narrow again. It is a bridge to replacement for high-risk patients needing urgent intervention."
+        }
+      ],
+      "table": {
+        "cap": "Two ways to replace the valve",
+        "head": [
+          "",
+          "Surgical (SAVR)",
+          "Transcatheter (TAVR)"
+        ],
+        "rows": [
+          [
+            "What it does",
+            "Improves symptoms and survival",
+            "A stented valve is delivered through a catheter and expanded in the native valve"
+          ],
+          [
+            "Who",
+            "First choice when rheumatic heart disease affects the aortic valve",
+            "First for older patients who were inoperable or at high surgical risk, now common practice for lower-risk patients"
+          ],
+          [
+            "Watch for",
+            "Thrombosis with mechanical valves, and calcification of bioprosthetic valves",
+            "Paravalvular leak and conduction abnormalities"
+          ]
+        ],
+        "claims": [
+          56,
+          57,
+          58,
+          70,
+          78
+        ],
+        "rule": "TAVR is the less invasive one: the new valve goes in through a catheter."
+      },
+      "more": [
+        {
+          "row": 65,
+          "short": "Balloon aortic valvuloplasty dilates the narrowed native opening by passing a balloon up the femoral artery and inflating it at the stenosed valve."
+        },
+        {
+          "row": 70,
+          "short": "Frequent complications of TAVR include malpositioning, coronary obstruction, paravalvular leak, thrombosis and conduction abnormalities (more in the full wording)."
+        },
+        {
+          "row": 71,
+          "short": "Conduction abnormalities after TAVR can be caused by tissue damage as the valve is deployed. Balloon-expandable valves generally need pacemakers less often than self-expanding ones."
+        },
+        {
+          "row": 78
+        },
+        {
+          "row": 67
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "People with severe aortic stenosis often cut back on daily activity to avoid symptoms such as breathlessness and can appear symptom-free.",
+    "Medicines have not been shown to slow the progression of calcific aortic stenosis.",
+    "In symptomatic severe aortic stenosis, valve replacement is advocated."
+  ],
+  "remember_rows": [
+    [
+      27
+    ],
+    [
+      51
+    ],
+    [
+      61
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    },
+    {
+      "move": "tell apart",
+      "step": 6
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The echo numbers for mild, moderate and severe"
+    },
+    {
+      "t": "Low-flow, low-gradient disease"
+    },
+    {
+      "t": "The murmur, pulse and second heart sound"
+    },
+    {
+      "t": "Testing someone who says they have no symptoms, and who should not have an exercise test"
+    },
+    {
+      "t": "When to get urgent help"
+    },
+    {
+      "t": "Blood thinners after a new valve, and how long each type lasts"
+    }
+  ],
+  "trim": true
+}
