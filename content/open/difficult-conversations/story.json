@@ -1,0 +1,185 @@
+{
+  "topic": "Difficult conversations",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "open-access articles and GOV.UK",
+  "covers": "It covers calming an angry patient, what to do afterwards, responding to a complaint, and relatives who do not want the patient told.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Anger may be a person trying to get some control back. Make things safe and calm first, and talk about it later.",
+  "idea_rows": [
+    6,
+    9
+  ],
+  "predict": {
+    "q": "A patient is shouting at you, and they have got the facts wrong. Do you correct them now?",
+    "opts": [
+      "Yes, straight away",
+      "No, calm things first",
+      "Yes, but louder"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "While a patient is being aggressive, it is not the time to reason or argue.",
+    "rows": [
+      6
+    ]
+  },
+  "explain": {
+    "q": "Why not argue with a patient who is shouting at you?",
+    "check": [
+      "Hostility may be an attempt to regain control of the situation",
+      "Acting on your own anger, frustration or fear tends to make the behaviour worse"
+    ],
+    "rows": [
+      9,
+      10
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why are they angry?",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Patients may be hostile in an attempt to regain control of a situation."
+        },
+        {
+          "row": 7,
+          "short": "It can help to check whether they need food, water, or medicine for pain or other symptoms."
+        },
+        {
+          "row": 11,
+          "short": "Because of clinician bias, the behaviour of Black patients may be perceived as aggressive more often than the same behaviour in White patients."
+        }
+      ]
+    },
+    {
+      "h": "In the moment",
+      "bridge": "Whatever the reason, safety and calm come before the conversation.",
+      "pts": [
+        {
+          "row": 2,
+          "short": "If a patient is physically aggressive, everyone's safety comes first, with hospital security involved."
+        },
+        {
+          "row": 6,
+          "short": "While a patient is being aggressive, it is not the time to reason or argue with them."
+        },
+        {
+          "row": 3,
+          "short": "If the aggression is verbal, you can talk quietly and slowly, to encourage the patient to lower their voice."
+        },
+        {
+          "row": 4,
+          "short": "Keep an open posture, with arms uncrossed and palms open."
+        },
+        {
+          "row": 5,
+          "short": "If talking quietly does not work, it is reasonable to say that you are leaving the room and will come back when things have calmed down."
+        },
+        {
+          "row": 10,
+          "short": "Staff often feel anger, frustration or fear. Acting on these feelings tends to make the behaviour worse."
+        }
+      ]
+    },
+    {
+      "h": "Afterwards",
+      "bridge": "The talk you could not have during the shouting still needs to happen.",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Once it has fully settled, a reasonable first step is to discuss the behaviour with empathy. Limits may need to be set."
+        }
+      ]
+    },
+    {
+      "h": "If they complain",
+      "bridge": "Sometimes that talk is not enough, or the person wants it looked into.",
+      "pts": [
+        {
+          "row": 17,
+          "short": "In the NHS, complaints about service often can and should be resolved straight away by the person receiving them, by apologising and putting the issue right."
+        },
+        {
+          "row": 18,
+          "short": "In England, an NHS body must usually acknowledge a complaint within 3 working days."
+        },
+        {
+          "row": 20,
+          "short": "If the person is unhappy with how it was settled locally, the next step is the Health Service Ombudsman."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "When it acknowledges a complaint, an NHS body in England must offer to discuss how it will be handled and how long the investigation is likely to take."
+        },
+        {
+          "row": 21,
+          "short": "After investigating, an NHS body in England must send a signed written response explaining how the complaint was considered and the conclusions."
+        }
+      ]
+    },
+    {
+      "h": "\"Please don't tell them\"",
+      "bridge": "A complaint may ask you to be open. Relatives may ask you not to be.",
+      "pts": [
+        {
+          "row": 16,
+          "short": "In some cultures and beliefs, families and carers wish to hide an incurable diagnosis and a poor prognosis, because the truth may harm the patient."
+        },
+        {
+          "row": 13,
+          "short": "When relatives and staff avoid giving a patient real information about a terminal illness, it makes further communication and care harder, and can mean symptoms are not treated well enough."
+        },
+        {
+          "row": 15,
+          "short": "If a patient names someone to involve in case they lose capacity, make clear that limited information will be shared with that person, if the patient does not object."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "In a small study of family carers in Thailand, reasons for hiding a cancer diagnosis were the patient's personality and worry about its negative effects."
+        },
+        {
+          "row": 14,
+          "short": "In a small study in Thailand, family carers hiding a cancer diagnosis had feelings of guilt and hesitation."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Safety first. Reason with them later.",
+    "Your own anger can make theirs worse.",
+    "Hiding a diagnosis makes later care harder."
+  ],
+  "remember_rows": [
+    [
+      2,
+      6
+    ],
+    [
+      10
+    ],
+    [
+      13
+    ]
+  ],
+  "moves": [
+    {
+      "move": "sequence",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "What to say to a relative who asks you not to tell the patient, and UK rules on this"
+    },
+    {
+      "t": "Talking after a mistake (see Duty of candour)"
+    }
+  ]
+}
