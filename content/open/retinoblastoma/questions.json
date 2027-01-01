@@ -1,0 +1,271 @@
+{
+ "topic": "Retinoblastoma",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "retbl-sba-refer",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What makes you suspect it?",
+   "stem": "An 18-month-old girl is brought by her father. In flash photographs from the past month, one pupil looks red and the other looks white. She is well, walks and points at things. Her eyes are straight, and there is no redness or swelling. With an ophthalmoscope, the red reflex is present on the right and absent on the left.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent referral to an eye specialist",
+     "role": "key",
+     "rows": [
+      15,
+      14
+     ]
+    },
+    {
+     "t": "Reassurance, as she is otherwise well",
+     "role": "do not",
+     "rows": [
+      13,
+      14
+     ],
+     "why": "A child with retinoblastoma may otherwise seem well."
+    },
+    {
+     "t": "Repeat the red reflex test in 4 weeks",
+     "role": "do not",
+     "rows": [
+      15,
+      14
+     ],
+     "why": "A changed red reflex is the first sign and she already has it. Tumours become advanced if treatment is delayed."
+    },
+    {
+     "t": "MRI scan of the head, arranged by the GP",
+     "role": "do not",
+     "rows": [
+      10
+     ],
+     "why": "MRI may be one of the tests, but tests are arranged once a specialist thinks a child has retinoblastoma. She needs to be seen urgently first."
+    },
+    {
+     "t": "Blood test for a gene change, then review",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "A blood test for gene changes may be one of the tests once a specialist is involved. It does not replace urgent assessment of a white pupil."
+    }
+   ],
+   "idea": "She has a white pupil in flash photographs and no red reflex on that side. A white reflection is the main symptom of retinoblastoma and needs an urgent appointment, and a child with it may otherwise seem well."
+  },
+  {
+   "id": "retbl-sba-biopsy",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "How do you find it?",
+   "stem": "A 2-year-old boy has a white pupil on the left. Under general anaesthetic, a specialist sees a raised, white retinal mass. Ultrasound shows a solid mass containing calcium. His parents ask how the team can be sure that it is cancer and what will happen next. He has no family history of eye disease.",
+   "task": "Which test should be avoided?",
+   "options": [
+    {
+     "t": "Needle biopsy of the mass",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "MRI scan of the head and eyes",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This may be one of the tests for retinoblastoma."
+    },
+    {
+     "t": "Blood test for a gene change",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      7
+     ],
+     "why": "This may be done, because disease in one eye does not rule out a germline mutation."
+    },
+    {
+     "t": "Examination of the other eye",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      6
+     ],
+     "why": "Retinoblastoma can affect both eyes, so close examination is part of the assessment."
+    },
+    {
+     "t": "Red reflex test in both eyes",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "This is one of the tests for retinoblastoma."
+    }
+   ],
+   "idea": "The mass has been seen and scanned, and his parents want proof that it is cancer. In retinoblastoma a biopsy is not performed, because of the risk of spreading the tumour. The other four may all be part of his tests."
+  },
+  {
+   "id": "retbl-sba-squint",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What makes you suspect it?",
+   "stem": "A 14-month-old boy has had a constant inward turn of the right eye for 6 weeks. He is well and growing normally. His grandmother wore glasses as a child. The pupil looks grey-white when light falls on it from the side. There is no pain, redness or discharge.",
+   "task": "Which diagnosis is most important to rule out?",
+   "options": [
+    {
+     "t": "Retinoblastoma",
+     "role": "key",
+     "rows": [
+      11,
+      9,
+      13
+     ]
+    },
+    {
+     "t": "Coats disease",
+     "role": "do not",
+     "rows": [
+      11
+     ],
+     "why": "Coats disease is in the differential, but it is retinoblastoma that is fatal if left untreated."
+    },
+    {
+     "t": "Ocular toxocariasis",
+     "role": "do not",
+     "rows": [
+      9
+     ],
+     "why": "Ocular toxocariasis is in the differential, but it is retinoblastoma that is fatal if left untreated."
+    },
+    {
+     "t": "Cataract",
+     "role": "do not",
+     "rows": [
+      28
+     ],
+     "why": "Cataract is in the differential of retinoblastoma, but retinoblastoma is universally fatal if left untreated, so it is the one to rule out."
+    },
+    {
+     "t": "Normal variation in infancy",
+     "role": "do not",
+     "rows": [
+      15
+     ],
+     "why": "A white reflection needs urgent assessment."
+    }
+   ],
+   "idea": "He has a squint and a white pupil, the two most common signs of retinoblastoma, and being well does not count against it. The other eye conditions are in its differential, but retinoblastoma is universally fatal if left untreated and curable if treated promptly."
+  },
+  {
+   "id": "retbl-sba-family",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What is treatment for?",
+   "stem": "A 29-year-old woman is 30 weeks pregnant. She had an eye removed at age 2 for retinoblastoma and was later told that she carries a change in the RB1 gene. She is well, and her other eye is healthy. Scans in pregnancy have been normal.",
+   "task": "When should screening of the baby's eyes start?",
+   "options": [
+    {
+     "t": "From birth",
+     "role": "key",
+     "rows": [
+      27,
+      5
+     ]
+    },
+    {
+     "t": "Only if a white pupil or squint appears",
+     "role": "do not",
+     "rows": [
+      27,
+      14
+     ],
+     "why": "Screening can find it early; waiting for signs risks late diagnosis."
+    },
+    {
+     "t": "At the routine check at 6 to 8 weeks",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Screening tests can be done from birth."
+    },
+    {
+     "t": "It is not needed, as only one of her eyes was affected",
+     "role": "do not",
+     "rows": [
+      7,
+      26
+     ],
+     "why": "Disease in one eye does not rule out a germline mutation, and she has been told she carries one. A child with a close relative who had retinoblastoma can be screened from birth."
+    },
+    {
+     "t": "At 1 year of age",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "Screening can be carried out from birth, and a first sign that goes unnoticed means a later diagnosis."
+    }
+   ],
+   "idea": "Her baby has a close relative who had retinoblastoma. Parents in that position are advised to ask about screening tests, which can pick it up early and can be carried out from birth."
+  },
+  {
+   "id": "retbl-sba-later",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What is treatment for?",
+   "stem": "A 16-year-old boy has had pain in his thigh for 2 months, worse at night, and now has a firm swelling above the knee. As a baby he was treated for tumours in both eyes. He has no fever, and he remembers no injury. X-ray shows a destructive lesion of the lower femur.",
+   "task": "What best links the two illnesses?",
+   "options": [
+    {
+     "t": "A germline mutation in the RB1 gene",
+     "role": "key",
+     "rows": [
+      26,
+      6
+     ]
+    },
+    {
+     "t": "Spread of the eye tumour to bone many years later",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      26
+     ],
+     "why": "Delay in treatment brings a risk of spread, but people with a constitutional RB1 mutation are at risk of new cancers such as osteosarcoma later in life."
+    },
+    {
+     "t": "Bone infection caused by lowered immunity",
+     "role": "do not",
+     "rows": [
+      26
+     ],
+     "why": "He has no fever, and the gene change raises the risk of osteosarcoma."
+    },
+    {
+     "t": "A late effect of the chemotherapy he had as a baby",
+     "role": "do not",
+     "rows": [
+      24,
+      26
+     ],
+     "why": "Chemotherapy may be used when both eyes are affected, but it is the constitutional RB1 mutation that puts him at risk of osteosarcoma later in life."
+    },
+    {
+     "t": "Two mutations confined to cells in the eye",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      6
+     ],
+     "why": "This causes tumours in one eye; tumours in both eyes mean a germline mutation."
+    }
+   ],
+   "idea": "Tumours in both eyes as a baby mean a germline mutation. People with a constitutional RB1 mutation are also at risk of other cancers later in life, such as osteosarcoma, which fits a destructive lesion of the femur at 16."
+  }
+ ]
+}
