@@ -1,0 +1,217 @@
+{
+ "topic": "Chlordiazepoxide",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "chl-sba-dt",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What if it gets severe?",
+   "stem": "A 48-year-old man with delirium tremens has needed repeated high doses of chlordiazepoxide overnight. He is now calm but drowsy. His observations were last recorded three hours ago.",
+   "task": "Which observations are most important to repeat often?",
+   "options": [
+    {
+     "t": "Respiratory rate and oxygen saturation",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Capillary glucose and blood ketones",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "These do not detect the main risk of high-dose benzodiazepines, respiratory depression."
+    },
+    {
+     "t": "Urine output and serum creatinine",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "These do not detect respiratory depression."
+    },
+    {
+     "t": "Temperature and white cell count",
+     "role": "elsewhere",
+     "rows": [
+      13
+     ],
+     "why": "The risk of high-dose benzodiazepines is respiratory depression."
+    },
+    {
+     "t": "QT interval on repeated ECGs",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      11
+     ],
+     "why": "The main risk of high-dose benzodiazepines is respiratory depression."
+    }
+   ],
+   "idea": "High-dose benzodiazepines for delirium tremens carry a risk of respiratory depression, so respiratory rate and oxygen saturation need frequent checks."
+  },
+  {
+   "id": "chl-sba-liver",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who should you worry about?",
+   "stem": "A 61-year-old woman with cirrhosis is on chlordiazepoxide for alcohol withdrawal. On day three she is drowsy, disorientated and has a flapping tremor. Oxygen saturation is 96% on air and respiratory rate is 12. The team judges that her hepatic encephalopathy has worsened.",
+   "task": "What should happen to her chlordiazepoxide?",
+   "options": [
+    {
+     "t": "Stop it, and use a lower dose later if needed",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Continue it at the same dose to complete the course",
+     "role": "do not",
+     "rows": [
+      18,
+      7
+     ],
+     "why": "It should be stopped if encephalopathy worsens; active metabolites can prolong sedation."
+    },
+    {
+     "t": "Increase it, as agitation may follow",
+     "role": "do not",
+     "rows": [
+      18,
+      13
+     ],
+     "why": "More benzodiazepine would deepen sedation and risk respiratory depression."
+    },
+    {
+     "t": "Switch it to regular haloperidol",
+     "role": "do not",
+     "rows": [
+      11,
+      18
+     ],
+     "why": "Haloperidol does not treat withdrawal alone and can lower the seizure threshold."
+    },
+    {
+     "t": "Switch it to regular morphine",
+     "role": "do not",
+     "rows": [
+      21,
+      18
+     ],
+     "why": "Opioids and benzodiazepines have additive effects on breathing, and morphine does not treat withdrawal."
+    }
+   ],
+   "idea": "If hepatic encephalopathy worsens, the benzodiazepine should be stopped and prescribed at a lower dose if needed later."
+  },
+  {
+   "id": "chl-sba-relapse",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "When does it stop?",
+   "stem": "A 38-year-old man has finished a reducing course of chlordiazepoxide for alcohol withdrawal. He feels well, has no tremor and wants to stay abstinent. He asks whether he can stay on a small dose to stop him drinking again.",
+   "task": "What is the best response?",
+   "options": [
+    {
+     "t": "Chlordiazepoxide should not be continued to prevent relapse",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "Chlordiazepoxide can be continued at a low dose with weekly review",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Benzodiazepines should not be continued to prevent relapse."
+    },
+    {
+     "t": "Chlordiazepoxide can be swapped for long-term diazepam",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Diazepam is also a benzodiazepine and should not be used for this."
+    },
+    {
+     "t": "Chlordiazepoxide can be swapped for long-term lorazepam",
+     "role": "do not",
+     "rows": [
+      23
+     ],
+     "why": "Lorazepam is also a benzodiazepine and should not be used for this."
+    },
+    {
+     "t": "Chlordiazepoxide should be restarted only on days when he craves alcohol",
+     "role": "do not",
+     "rows": [
+      23,
+      8
+     ],
+     "why": "Symptom-triggered dosing is for withdrawal symptoms, not for craving after withdrawal."
+    }
+   ],
+   "idea": "After alcohol withdrawal, benzodiazepines should not be continued to prevent relapse."
+  },
+  {
+   "id": "chl-sba-why",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How does it work?",
+   "stem": "A 55-year-old man who drinks heavily every day stops suddenly when he is admitted with a broken wrist. The next day he is anxious, sweating and tremulous. Chlordiazepoxide is started and his symptoms settle.",
+   "task": "Which change in the brain best explains his symptoms before treatment?",
+   "options": [
+    {
+     "t": "Less GABA activity and more glutamate activity",
+     "role": "key",
+     "rows": [
+      3
+     ]
+    },
+    {
+     "t": "More GABA activity and less glutamate activity",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      2
+     ],
+     "why": "This is the effect of alcohol or a benzodiazepine, not of withdrawal."
+    },
+    {
+     "t": "Blockade of the chloride channel by alcohol metabolites",
+     "role": "elsewhere",
+     "rows": [
+      2,
+      3
+     ],
+     "why": "Benzodiazepines act on this channel, but withdrawal comes from less GABA activity."
+    },
+    {
+     "t": "Loss of thiamine from the brain",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      3
+     ],
+     "why": "Low thiamine leads to Wernicke's encephalopathy."
+    },
+    {
+     "t": "Build-up of active benzodiazepine metabolites",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      3
+     ],
+     "why": "This prolongs sedation after treatment; he had taken no benzodiazepine."
+    }
+   ],
+   "idea": "When alcohol is stopped suddenly, GABA activity falls and glutamate activity rises."
+  }
+ ]
+}
