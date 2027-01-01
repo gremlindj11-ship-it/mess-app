@@ -1,0 +1,285 @@
+{
+ "topic": "Toxic shock syndrome",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "tss-sba-tampon",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What do you do?",
+   "stem": "A 17-year-old girl is brought to the emergency department with fever, vomiting and confusion that began this morning. She is on day three of her period. Temperature is 39.6°C, pulse 134/min and blood pressure 78/40 mmHg. She has a diffuse red rash and red conjunctivae. Oxygen, intravenous fluids and broad-spectrum antibiotics have been started.",
+   "task": "Which further step is needed immediately?",
+   "options": [
+    {
+     "t": "Vaginal examination and tampon removal",
+     "role": "key",
+     "rows": [
+      22,
+      5
+     ]
+    },
+    {
+     "t": "Intravenous immunoglobulin",
+     "role": "do not",
+     "rows": [
+      27,
+      22
+     ],
+     "why": "Its benefit is still uncertain, and it does not remove the source of the toxin."
+    },
+    {
+     "t": "CT of the abdomen and pelvis to look for a source",
+     "role": "elsewhere",
+     "rows": [
+      16,
+      22
+     ],
+     "why": "Imaging usually helps to find a soft tissue source in the streptococcal type. On day three of her period the likely source is a tampon, which is found by looking."
+    },
+    {
+     "t": "Await blood culture results before doing more",
+     "role": "do not",
+     "rows": [
+      17,
+      18
+     ],
+     "why": "In menstrual toxic shock syndrome blood cultures are negative, and no bedside test finds the toxin, so waiting only leaves the source in place."
+    },
+    {
+     "t": "Urgent surgical exploration",
+     "role": "elsewhere",
+     "rows": [
+      23,
+      22
+     ],
+     "why": "Surgery is for non-menstrual and streptococcal toxic shock syndrome. In the menstrual type the source is a tampon, cup or intrauterine device, which must be removed as soon as possible."
+    }
+   ],
+   "idea": "Fever, confusion, shock, a red rash and red eyes on day three of a period is menstrual toxic shock syndrome until proved otherwise. Resuscitation and antibiotics have started; the source of the toxin is still there, and a tampon, cup or intrauterine device must be removed as soon as possible."
+  },
+  {
+   "id": "tss-sba-pain",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What makes you suspect it?",
+   "stem": "A 52-year-old man with diabetes has severe pain in his left thigh, which has worsened since yesterday despite morphine. The skin shows only faint redness. Temperature is 38.9°C, pulse 126/min and blood pressure 84/46 mmHg after two litres of fluid. Creatinine is 212 µmol/L and platelets are 74 × 10⁹/L. Intravenous antibiotics have been given.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Urgent surgical exploration of the thigh",
+     "role": "key",
+     "rows": [
+      23,
+      13,
+      12
+     ]
+    },
+    {
+     "t": "Doppler ultrasound and anticoagulation",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      13
+     ],
+     "why": "Deep vein thrombosis is a classical first misdiagnosis. Severe pain with little to see, with shock, should raise suspicion of streptococcal toxic shock syndrome."
+    },
+    {
+     "t": "Oral antibiotics and leg elevation",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      26
+     ],
+     "why": "He is in shock with failing kidneys and low platelets. Toxic shock syndrome needs urgent hospital treatment, and in the streptococcal type antibiotics alone are not enough."
+    },
+    {
+     "t": "Review once blood cultures are back",
+     "role": "do not",
+     "rows": [
+      23,
+      26
+     ],
+     "why": "Waiting leaves the source in place, and antibiotics alone are not enough."
+    },
+    {
+     "t": "Intravenous immunoglobulin alone",
+     "role": "do not",
+     "rows": [
+      27,
+      23
+     ],
+     "why": "Its benefit is uncertain and it cannot replace source control."
+    }
+   ],
+   "idea": "His pain is severe while the skin shows only faint redness, and he is in shock with failing kidneys. That mismatch should raise suspicion of streptococcal toxic shock syndrome, most often from a necrotising soft tissue infection, and it needs urgent surgery to explore the site and remove dead tissue."
+  },
+  {
+   "id": "tss-sba-clinda",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What do you do?",
+   "stem": "A 22-year-old woman has recovered from menstrual toxic shock syndrome. She used high-absorbency tampons. She has no allergies and is otherwise well, and she asks how to lower the chance of it happening again.",
+   "task": "Which change is most appropriate?",
+   "options": [
+    {
+     "t": "Use sanitary pads in place of tampons",
+     "role": "key",
+     "rows": [
+      29,
+      8
+     ]
+    },
+    {
+     "t": "Use a menstrual cup in place of tampons",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      29
+     ],
+     "why": "Toxic shock syndrome can also follow use of a menstrual cup."
+    },
+    {
+     "t": "Use a diaphragm for contraception",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      29
+     ],
+     "why": "Doctors may advise against caps and diaphragms after this illness."
+    },
+    {
+     "t": "Keep using tampons but change them more often",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      8
+     ],
+     "why": "Her chance of toxic shock syndrome is higher now that she has had it, and after it doctors may advise not using tampons at all."
+    },
+    {
+     "t": "Use one tampon for the whole night",
+     "role": "elsewhere",
+     "rows": [
+      6,
+      29
+     ],
+     "why": "Tampons favour growth of the bacteria and their toxin."
+    }
+   ],
+   "idea": "She has had toxic shock syndrome, so her chance of getting it again is higher, and after it doctors may advise against tampons, contraceptive caps and diaphragms. Pads are the choice here that is not one of those and not a cup."
+  },
+  {
+   "id": "tss-sba-dx",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What makes you suspect it?",
+   "stem": "A 29-year-old woman had a breast reduction four days ago. She now has fever, watery diarrhoea and severe muscle aches. Her blood pressure is 82/44 mmHg and pulse 128/min. She has a widespread red rash like sunburn. The wound looks almost clean. Creatinine and bilirubin are raised.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Staphylococcal toxic shock syndrome",
+     "role": "key",
+     "rows": [
+      7,
+      9,
+      10,
+      4
+     ]
+    },
+    {
+     "t": "Streptococcal toxic shock syndrome",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      13,
+      7
+     ],
+     "why": "That type is linked to severe group A streptococcal infection, most often a necrotising soft tissue infection, with severe pain at the site. Her wound is almost clean, and toxic shock after an operation is most often staphylococcal."
+    },
+    {
+     "t": "Infective gastroenteritis with dehydration",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      4
+     ],
+     "why": "Vomiting and diarrhoea are part of toxic shock syndrome. Gastroenteritis would not explain a widespread red rash with organ failure four days after an operation."
+    },
+    {
+     "t": "Wound infection without toxic shock",
+     "role": "elsewhere",
+     "rows": [
+      7,
+      4
+     ],
+     "why": "The wound looks almost clean, yet she has shock, a rash and failing organs. That is the toxin at work: non-menstrual toxic shock syndrome can result from any staphylococcal infection with a toxin-producing strain."
+    },
+    {
+     "t": "Meningitis",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      10
+     ],
+     "why": "Fever, rash and shock overlap, but diarrhoea, muscle aches and a sunburn-like rash four days after surgery are the picture of toxic shock syndrome."
+    }
+   ],
+   "idea": "Four days after an operation she has fever, muscle aches, diarrhoea, a widespread red rash, shock and failing organs, with a wound that looks almost clean. Non-menstrual staphylococcal toxic shock syndrome is most often postoperative, even after fairly simple procedures."
+  },
+  {
+   "id": "tss-sba-culture",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "How do you find the source?",
+   "stem": "An 18-year-old woman is in intensive care with suspected menstrual toxic shock syndrome. She is improving on fluids, noradrenaline and intravenous antibiotics. Two sets of blood cultures taken before antibiotics are negative at 48 hours. A vaginal swab result is awaited.",
+   "task": "How should the negative blood cultures be interpreted?",
+   "options": [
+    {
+     "t": "They fit with menstrual toxic shock syndrome",
+     "role": "key",
+     "rows": [
+      17,
+      15
+     ]
+    },
+    {
+     "t": "They show that a virus is the cause",
+     "role": "do not",
+     "rows": [
+      17,
+      2
+     ],
+     "why": "The illness is caused by bacterial toxin, and the bacteria may stay in the vagina."
+    },
+    {
+     "t": "They mean antibiotics can be stopped now",
+     "role": "do not",
+     "rows": [
+      24,
+      17
+     ],
+     "why": "Antibiotics are still needed to clear the bacteria that make the toxin."
+    },
+    {
+     "t": "They make streptococcal infection more likely",
+     "role": "do not",
+     "rows": [
+      12,
+      17
+     ],
+     "why": "The streptococcal form comes from severe invasive infection, in which cultures are often positive."
+    },
+    {
+     "t": "They suggest the samples were contaminated",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Contamination would give growth, not a negative result."
+    }
+   ],
+   "idea": "In published menstrual toxic shock syndrome, blood cultures have been negative."
+  }
+ ]
+}
