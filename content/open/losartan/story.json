@@ -1,0 +1,224 @@
+{
+  "topic": "Losartan",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how angiotensin receptor blockers work, what losartan treats, potassium and kidney function, pregnancy, harmful combinations and monitoring.",
+  "not_covered": "The gaps list the potassium result that means stopping, how much creatinine may rise, and restarting after illness.",
+  "idea": "It blocks angiotensin II, so vessels relax. The price can be a high potassium and struggling kidneys.",
+  "idea_rows": [
+    3,
+    8
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "It blocks the receptor for angiotensin II, so blood vessels widen."
+        },
+        {
+          "row": 9,
+          "short": "Less aldosterone means more potassium stays in the blood."
+        }
+      ]
+    },
+    {
+      "h": "What is it for?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 4,
+          "short": "High blood pressure. Also heart failure, and kidney disease from type 2 diabetes."
+        },
+        {
+          "row": 5,
+          "short": "It is an option when an ACE inhibitor causes a dry cough."
+        },
+        {
+          "row": 6,
+          "short": "ARBs are thought to leave bradykinin almost alone."
+        }
+      ]
+    },
+    {
+      "h": "What can it do?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Dizzy, tired, headache, sickness, swollen ankles."
+        },
+        {
+          "row": 8,
+          "short": "Potassium can rise, and kidneys can get worse."
+        },
+        {
+          "row": 10,
+          "short": "More likely with kidney disease, diabetes or dehydration."
+        },
+        {
+          "row": 23,
+          "short": "Vomiting, diarrhoea or fever can dehydrate them. They should ask a pharmacist or doctor what to do."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "Rarely, a serious allergic reaction."
+        }
+      ]
+    },
+    {
+      "h": "What does it clash with?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 20,
+          "short": "With an NSAID and a diuretic: the triple whammy. The kidneys can fail."
+        },
+        {
+          "row": 17,
+          "short": "With an ACE inhibitor: not recommended."
+        },
+        {
+          "row": 18,
+          "short": "With spironolactone: potassium can go dangerously high."
+        },
+        {
+          "row": 19,
+          "short": "Some salt substitutes contain potassium."
+        },
+        {
+          "row": 24,
+          "short": "Co-trimoxazole: be careful if the kidneys are weak."
+        },
+        {
+          "row": 12,
+          "short": "Past angioedema, liver problems or severe heart failure? It may not suit them."
+        }
+      ]
+    },
+    {
+      "h": "Pregnant, or planning to be?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Planning: they should be switched first."
+        },
+        {
+          "row": 13,
+          "short": "Pregnant: it should be stopped as soon as possible."
+        },
+        {
+          "row": 15,
+          "short": "A baby's kidneys need angiotensin II to grow."
+        }
+      ]
+    },
+    {
+      "h": "What do you check?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 22,
+          "short": "Blood pressure and blood tests, to watch the kidneys."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Losartan",
+          "url": "https://www.nhs.uk/medicines/losartan/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 28,
+          "short": "Swollen lips, throat or tongue, a tight throat, or struggling to breathe: call 999."
+        },
+        {
+          "row": 27,
+          "short": "Another serious side effect: call NHS 111."
+        },
+        {
+          "row": 26,
+          "short": "Taken more than prescribed: call NHS 111. Extra doses can be dangerous."
+        },
+        {
+          "row": 25,
+          "short": "Missed a dose: skip it, take the next at the usual time, and never double up."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "ARB, NSAID and diuretic together can injure the kidneys.",
+    "Pregnant: it should be stopped as soon as possible.",
+    "Vomiting or diarrhoea? They should ask for advice."
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The potassium result that means stopping"
+    },
+    {
+      "t": "How much creatinine may rise before treatment is changed"
+    },
+    {
+      "t": "When to restart after an illness"
+    },
+    {
+      "t": "How often to check potassium"
+    }
+  ],
+  "predict": {
+    "q": "An ACE inhibitor gave someone a dry cough. Why try losartan?",
+    "opts": [
+      "It hardly touches bradykinin",
+      "It is a weaker drug",
+      "It treats coughs"
+    ],
+    "a": 0,
+    "step": 1,
+    "why": "ACE inhibitors affect bradykinin. ARBs such as losartan are thought to have very little effect on it, so people with the cough may be able to switch.",
+    "rows": [
+      5,
+      6
+    ]
+  },
+  "explain": {
+    "q": "How does losartan differ from an ACE inhibitor?",
+    "check": [
+      "It blocks the angiotensin II receptor",
+      "It has very little effect on bradykinin"
+    ],
+    "rows": [
+      3,
+      6
+    ]
+  },
+  "remember_rows": [
+    [
+      20
+    ],
+    [
+      13
+    ],
+    [
+      23
+    ]
+  ],
+  "trim": true
+}
