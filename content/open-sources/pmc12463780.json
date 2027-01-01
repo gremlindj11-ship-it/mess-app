@@ -1,0 +1,767 @@
+{
+ "id": "pmc12463780",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC12463780",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12463780/fullTextXML",
+ "doi": "10.1186/s13613-025-01569-2",
+ "title": "Use of CO 2 -derived variables in critically ill patients",
+ "authors": "Mallat J, Jozwiak M, Orozco N et al",
+ "journal": "Annals of Intensive Care",
+ "year": "2025",
+ "updated": "2025-09-25",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "https://creativecommons.org/licenses/by/4.0/ Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or o",
+ "credit": "Mallat J, Jozwiak M, Orozco N et al. Use of CO 2 -derived variables in critically ill patients. Annals of Intensive Care. 2025. https://doi.org/10.1186/s13613-025-01569-2. Licensed under CC BY 4.0. Reworded by Mess.",
+ "uk_guidance": 0,
+ "fetched": "2026-12-30",
+ "sha256": "89b781f79e569cde4060e0c129206574cd23a8dc759616de031f8824c3d44520",
+ "sentences": 282,
+ "set_aside": 0,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "",
+   "kind": "p",
+   "s": [
+    "A fundamental objective of hemodynamic resuscitation is to reverse tissue hypoperfusion and prevent progression to multiorgan failure and death.",
+    "Conventional tools such as clinical examination, lactate levels, and central or mixed venous oxygen saturation (ScvO₂ and SvO₂, respectively) have intrinsic limitations.",
+    "These drawbacks can be mitigated by incorporating additional markers of tissue hypoperfusion and altered tissue metabolism, such as carbon dioxide (CO₂)-derived variables, into other multimodal macro and micro hemodynamic monitoring.",
+    "Specifically, the mixed or central venous-to-arterial difference in partial pressure of CO₂ (Pv-aCO₂ or Pcv-aCO₂) reflects the adequacy of blood flow to transport CO₂ from peripheral tissues to the lungs for its elimination.",
+    "Consequently, Pv-aCO 2 serves as a reliable marker for assessing the adequacy of blood flow relative to CO₂ production.",
+    "Importantly, unlike SvO₂ and ScvO₂, Pv-aCO₂ remains informative even when oxygen extraction is impaired, as commonly occurs in septic conditions.",
+    "However, Pv-aCO₂ and Pcv-aCO₂ in isolation are not direct markers of anaerobic metabolism, as these can also be influenced by oxygen consumption rates.",
+    "Conversely, the ratio between Pv-aCO₂ (or Pcv-aCO₂) and the arteriovenous oxygen content difference may provide a more reliable indication of ongoing anaerobic metabolism.",
+    "This review discusses the physiological foundations, prognostic significance, clinical implications, and potential applications of CO₂-derived parameters in patient management."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "Background",
+   "kind": "p",
+   "s": [
+    "Early recognition of tissue hypoperfusion and its reversion are key aspects to limiting the progression of shock and multiorgan dysfunction .",
+    "For years, shock resuscitation has focused on increasing macro hemodynamics, aiming at reversing the imbalance between oxygen demand and supply to the tissues.",
+    "Early goal-directed hemodynamic optimization targeting central venous oxygen saturation (ScvO 2) was initially associated with a significant reduction of mortality in septic shock , but subsequent multicenter randomized trials failed to demonstrate some clinical benefit , since ScvO₂ is often normal or near normal in approximately two-thirds of septic patients on ICU admission , achieving normal macro hemodynamics and/or global oxygen-derived parameters does not necessarily exclude the presence or persistence of tissue hypoxia."
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "Background",
+   "kind": "p",
+   "s": [
+    "Other markers, such as blood lactate concentration, have been demonstrated to be useful in detecting more severe cases and in guiding resuscitation during shock states .",
+    "Indeed, lactate-guided therapy significantly reduced hospital mortality in critically ill patients when adjusting for predefined risk factors .",
+    "In survivors, lactate levels almost invariably return to normal, and lactate kinetics have consistently been associated with morbidity and mortality across diverse clinical contexts .",
+    "However, blood lactate concentration may increase for many reasons unrelated to anaerobic metabolism .",
+    "In addition, its dynamics is too slow for both an increase during shock progression and a decrease during the resuscitation phase .",
+    "Furthermore, blood lactate concentration relies on the balance between lactate generation and its reuptake by some tissues such as the liver and kidneys.",
+    "Altogether, these limitations make lactate an imperfect marker of tissue anaerobic metabolism, tissue hypoperfusion, and a standalone guide for resuscitation."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "Background",
+   "kind": "p",
+   "s": [
+    "In this context, using other resuscitation markers, such as carbon dioxide (CO 2)-derived parameters, could provide additional information about macro and micro hemodynamics even in the presence of apparently corrected oxygen-derived variables and lactate levels .",
+    "Remarkably, CO 2 -derived parameters evolve more rapidly than resuscitation markers, such as blood lactate and microcirculatory blood flow distribution (evaluated by portable video-microscopy) , making CO 2 -derived parameters a potential tool for guiding resuscitation."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "Background",
+   "kind": "p",
+   "s": [
+    "In this review, we will discuss the physiological principles, prognostic value, clinical significance, and potential clinical applications of CO 2 -derived parameters, including the mixed or central venous-to-arterial carbon dioxide difference (Pv-aCO 2 or Pcv-aCO 2) and the mixed or central venous-arterial carbon dioxide to arterial-venous oxygen difference ratios."
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "Physiology of carbon dioxide > Aerobic CO 2 production",
+   "kind": "p",
+   "s": [
+    "Under aerobic conditions, CO 2 is produced by cells as the terminal metabolic product from substrate oxidation.",
+    "Total CO 2 production (VCO 2) is directly related to global oxygen consumption (VO 2) by the relation: VCO 2 = RQ x VO 2, where RQ represents the respiratory quotient, which reflects the ratio of moles of CO 2 generated per mole of oxygen consumed.",
+    "RQ may vary from 0.7 to 1 depending on the predominant energetic substrate consumed.",
+    "Accordingly, VCO 2 should increase when aerobic metabolism accelerates (i.e., increased tissue oxygen demand) or when carbohydrates are used as the predominant energetic substrate at a given VO 2 (Fig. 1 A)."
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "Physiology of carbon dioxide > Aerobic CO 2 production",
+   "kind": "p",
+   "s": [
+    "Fig. 1 A Aerobic CO 2 generation.",
+    "Under aerobic conditions, carbon dioxide (CO 2) is produced by the cells as the terminal metabolic product from substrate oxidation.",
+    "ATP, adenosine triphosphate; ADP, adenosine diphosphate; H +, hydrogen ion; Complexes I, II, III, CytC, and IV, denote the components of the oxidative phosphorylation chain; MCT-1, monocarboxylate transporter-1; VCO 2, CO 2 production.",
+    "B Non-aerobic CO 2 generation (tissue hypoxia).",
+    "During tissue hypoxia (right, blue cell), CO 2 is generated by buffering the excess of H + not recycled by other energy-generating processes (i.e., Krebs’s cycle).",
+    "Such excess of non-reprocessed H + are buffered by cytosolic and plasmatic bicarbonate (HCO 3 −), becoming H 2 CO 3 to finally dissociate into CO 2 and H 2 O. Thus, non-aerobic CO 2 increase should theoretically contribute to the total VCO 2"
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "Physiology of carbon dioxide > Non-aerobic CO 2 production",
+   "kind": "p",
+   "s": [
+    "During tissue hypoxia, aerobic VCO 2 decreases in proportion to the decline in VO 2.",
+    "Interestingly, when tissue hypoxia occurs, a portion of CO 2 is non-aerobically generated through the buffering of protons (H +) by cytosolic and plasmatic bicarbonate (HCO 3 −).",
+    "Thus, the excess of H + is captured by HCO 3 − to form H 2 CO 3, which subsequently dissociates into CO 2 and H 2 O (Fig. 1 B).",
+    "Nevertheless, the clinical demonstration of non-aerobic CO 2 generation under tissue hypoxia is challenging as the total VCO 2 also decreases .",
+    "Additionally, the efferent venous blood flow may be sufficient to wash out the total CO 2."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "Physiology of carbon dioxide > Non-aerobic CO 2 production",
+   "kind": "p",
+   "s": [
+    "Remarkably, non-aerobic CO 2 generation has been demonstrated in experimental metformin intoxication in which lactic acidosis was accompanied by a non-proportional decrease in VCO 2 with respect to the concomitant VO 2 fall (due to mitochondrial blockage by metformin), resulting in an increase in RQ, even under preserved systemic oxygen delivery (DO 2) .",
+    "Of note, metformin intoxication induces mitochondrial dysfunction by inhibition of complex I, which is just another form of tissue hypoxia .",
+    "Additionally, non-aerobic VCO 2 can also result from anaerobic decarboxylation of substrates of intermediate metabolism such as α-ketoglutarate and oxaloacetate, although admittedly, its contribution to the total VCO 2 is relatively small ."
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "Physiology of carbon dioxide > Non-aerobic CO 2 production",
+   "kind": "p",
+   "s": [
+    "In summary, non-aerobic VCO 2 might occur during tissue hypoxia, related or not to impairment of tissue perfusion (Fig. 1)."
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "Physiology of carbon dioxide > Transport of CO 2 content in blood",
+   "kind": "p",
+   "s": [
+    "The transport of CO 2 in the blood is closely determined by PCO 2 variations, the intracellular and extracellular pH, and the surrounding partial pressure of oxygen (PO 2) .",
+    "In general, blood carries both CO 2 and its related compounds in five forms:"
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "Physiology of carbon dioxide > Transport of CO 2 content in blood",
+   "kind": "p",
+   "s": [
+    "Dissolved CO 2 (CO 2) DIS, which is in equilibrium with the partial pressure of CO 2 (PCO 2) (as stated by Henry’s law) and represents ≈ 5% of the total CO 2 content (CCO 2).",
+    "The actual concentration of (CO 2) DIS depends on the solubility coefficient of CO₂ in plasma, which in turn is influenced by temperature: higher temperatures reduce solubility, while lower temperatures increase it."
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "Physiology of carbon dioxide > Transport of CO 2 content in blood",
+   "kind": "p",
+   "s": [
+    "Carbonic acid (H 2 CO 3), due to the reaction between CO 2 and H 2 O (catalyzed almost instantaneously by carbonic anhydrase).",
+    "Nevertheless, at physiological pH, H 2 CO 3 instantly dissociates into H + and HCO 3 -, whereby H 2 CO 3 represents only 1/400th of the total CO 2."
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "Physiology of carbon dioxide > Transport of CO 2 content in blood",
+   "kind": "p",
+   "s": [
+    "Bicarbonate (HCO 3 −), which is generated by the dissociation of H 2 CO 3 into H + and HCO 3 − by a direct combination of CO 2 and OH − (also catalyzed by the carbonic anhydrase) and by a combination of carbonate (CO 3 2−) and H +.",
+    "While H + is buffered by hemoglobin, HCO 3 − leaves the red blood cells through the HCO 3 − /chloride anion (Cl −) exchanger.",
+    "Thus, HCO 3 − increases in venous blood while Cl − decreases.",
+    "In arterial blood, bicarbonate (HCO₃⁻) accounts for approximately 90% of the total CO₂ content (i.e., ≈ 435 ml/L in whole blood).",
+    "Although the absolute HCO₃⁻ concentration is slightly higher in venous blood due to increased CO₂ loading, the proportion of total CO₂ carried as HCO₃⁻ is slightly lower.",
+    "This is because a greater fraction of CO₂ is bound to hemoglobin as carbamino compounds in venous blood, a shift facilitated by the Haldane effect (see below)."
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "Physiology of carbon dioxide > Transport of CO 2 content in blood",
+   "kind": "p",
+   "s": [
+    "Carbonate (CO 3 2−), which is mainly generated from the dissociation of HCO 3 − into CO 3 2− + H +.",
+    "Nevertheless, [CO 3 2−] is not quantitatively important for CO 2 transport as it represents only ≈ 1/1000th of the total HCO 3 − at pH 7.40."
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "Physiology of carbon dioxide > Transport of CO 2 content in blood",
+   "kind": "p",
+   "s": [
+    "Carbamino compounds, which represent CO 2 linked to amino groups (R-NH 2) of proteins, being the carbamino hemoglobin (Hb-NH-COO -), the most important carbamino compound, accounting for ≈ 5% of the total CCO 2 in blood."
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "Physiology of carbon dioxide > The CO 2 dissociation curve",
+   "kind": "p",
+   "s": [
+    "Although the overall relationship between PCO₂ and total CCO₂ is curvilinear, it remains approximately linear within physiological ranges of PCO₂ and PO₂.",
+    "Nevertheless, due to the Haldane effect, as hemoglobin gets saturated with O 2, it will carry less CO 2 as a carbamino compound since CO 2 has a greater affinity for reduced than oxygenated hemoglobin .",
+    "Consequently, when blood enters the pulmonary capillaries and O 2 is transferred to hemoglobin, the CO 2 -carrying capacity of hemoglobin decreases, facilitating the pulmonary excretion of CO 2.",
+    "The inverse occurs when blood becomes deoxygenated by releasing O 2 to the tissues; then, hemoglobin gains the capacity to transport both extra aerobic and non-aerobic CO 2.",
+    "Simultaneously, the production of CO₂ and H⁺ by tissues promotes the release of O₂ from hemoglobin in the capillaries, a phenomenon known as the Bohr effect.",
+    "Aerobic mitochondrial metabolism generates CO₂, increasing CCO₂ by ≈ 4 mL/dL from arterial to mixed venous blood (from 48 to 52 mL/dL), with a small PCO₂ rise (from 40 mmHg in the arterial blood to 46 mmHg in the mixed venous blood) due to the steep CO₂ dissociation curve.",
+    "Without the Haldane effect, which enhances CO₂ carriage in deoxygenated hemoglobin, venous PCO 2 would rise significantly more for similar CCO 2 increases because less CO₂ could be stored as carbamino compounds and as bicarbonate."
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "Physiology of carbon dioxide > The CO 2 dissociation curve",
+   "kind": "p",
+   "s": [
+    "Remarkably, the relationship between PCO 2 and CCO 2 is also influenced by variations in H + concentration, temperature, and hematocrit.",
+    "Thus, blood CCO 2 decreases as pH and HCO 3 − also do, while an increase in temperature reduces the CO 2 solubility, deviating the CCO 2:PCO 2 relationship downwards (Fig. 2).",
+    "Similarly, an increase in hematocrit reduces the plasma space and increases pH, which ultimately reduces the CCO 2 in blood."
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "Physiology of carbon dioxide > The CO 2 dissociation curve",
+   "kind": "p",
+   "s": [
+    "Fig. 2 A: Effects of hemoglobin oxygen saturation on the relationship between CO 2 pressures (PCO 2) and contents (CCO 2), i.e., Haldane effect.",
+    "Curves depict the behavior of CCO 2 at different hemoglobin oxygen saturations (including completely non-oxygenated hemoglobin - SO 2:0% - under “ex vivo” conditions).",
+    "Hemoglobin-O 2 saturation affects the position of the CO 2 dissociation curve.",
+    "B: Effects of hydrogen ion accumulation on the PCO 2:CCO 2 relationship.",
+    "Isopleths of base excess (BE) are described as PCO 2 dramatically increasing for similar CCO 2, as long as acidosis (hydrogen ion accumulation) also impairs"
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "Physiology of carbon dioxide > The venous-to-arterial carbon dioxide difference (Pv-aCO 2)",
+   "kind": "p",
+   "s": [
+    "Total venous CCO 2 is determined by the mass of CO 2 aerobically and non-aerobically generated in the tissues, and it is influenced by the metabolic rate and the RQ.",
+    "Usually, CCO 2 is higher on the venous side, thus creating a difference between the venous and arterial CCO 2 (Cv-aCO 2), which, under normal conditions of flow and metabolism, should be equivalent to the venous-to-arterial carbon dioxide pressure difference (Pv-aCO 2) (the gradient of pressures exerted by the dissolved CO 2 between the mixed venous-to-arterial blood).",
+    "Nevertheless, arterial PCO 2 might exceed venous PCO 2 under hyperoxic apnea, a condition recreated during an apnea test to diagnose brain stem death or during programmed intubation in the anesthesia setting , as a consequence of the Haldane effect.",
+    "Interestingly, such “inversion” of the Pv-aCO 2 is followed by symmetrical venous and arterial pH changes."
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "Physiology of carbon dioxide > Pv-aCO 2 and its relationship with cardiac output",
+   "kind": "p",
+   "s": [
+    "Pv-aCO 2 depends on the total CO 2 production, cardiac output, and the complex relationship between PCO 2 and CCO 2.",
+    "The Fick equation states that CO 2 excretion, i.e., the equivalent to VCO 2 at a steady state, should equal the product of cardiac output and the venous-to-arterial CCO 2 difference: VCO 2 = cardiac output x (CvCO 2 – CaCO 2)."
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "Physiology of carbon dioxide > Pv-aCO 2 and its relationship with cardiac output",
+   "kind": "p",
+   "s": [
+    "As CCO 2 and PCO 2 depict a relatively linear relationship at usual physiological ranges (PCO 2 = k x CCO 2), PCO 2 could be used as a surrogate of CCO 2 , and the Fick equation might be rewritten as: Pv-aCO 2 = x VCO 2 /cardiac output."
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "Physiology of carbon dioxide > Pv-aCO 2 and its relationship with cardiac output",
+   "kind": "p",
+   "s": [
+    "where is a pseudo-linear coefficient assumed to be constant under physiological conditions.",
+    "Nevertheless, the factor may increase considerably under severe hypoxia and metabolic acidosis conditions, causing a significant shift in the curvilinear CCO 2:PCO 2 relationship (Fig. 2)."
+   ]
+  },
+  {
+   "at": "b24",
+   "path": "Physiology of carbon dioxide > Pv-aCO 2 and its relationship with cardiac output",
+   "kind": "p",
+   "s": [
+    "The modified Fick equation shows that Pv-aCO 2 and cardiac output keep an inverse curvilinear relationship.",
+    "Thus, under stable conditions of VO 2 and VCO 2, Pv-aCO 2 will increase progressively in response to reductions in cardiac output due to venous CO 2 stagnation, in which a delayed transit time of red blood cells in the tissues leads to a greater addition of CO 2 per unit of blood flowing through efferent microvessels."
+   ]
+  },
+  {
+   "at": "b25",
+   "path": "Physiology of carbon dioxide > Pv-aCO 2 and its relationship with cardiac output",
+   "kind": "p",
+   "s": [
+    "Early observations during cardiac arrest in both animal models and humans revealed a close relationship between no blood flow and venous CO 2 accumulation .",
+    "Similar results were shown in experimental models of hemorrhage, hypovolemia, and obstructive shock, thus highlighting the importance of blood flow stagnation on venous CO 2 accumulation, which in turn increases Pv-aCO 2 ."
+   ]
+  },
+  {
+   "at": "b26",
+   "path": "Physiology of carbon dioxide > Can the PCO 2 gaps be used as a marker of tissue hypoxia?",
+   "kind": "p",
+   "s": [
+    "The increase in Pv-aCO 2 was initially interpreted as a marker of tissue hypoxia, as critical DO₂ values seemed to coincide with the point at which venous PCO 2 began to rise in experimental studies .",
+    "However, these experiments could not distinguish between tissue hypoperfusion and tissue hypoxia.",
+    "To address this, Vallet et al. compared the effects of hypoxic hypoxia and ischemic hypoxia on the VO 2:DO 2 relationship and regional Pv-aCO 2 in a vascular-isolated canine hindlimb model perfused via a roller pump–membrane oxygenator circuit.",
+    "To examine the isolated effects of hypoxia or flow, decreases in DO 2 and VO 2 were induced by progressive reductions of the inspired O 2 fraction (FiO 2) but preserving flow (hypoxic hypoxia) and by gradual reductions of the roller pump velocity but maintaining FiO 2 (ischemic hypoxia).",
+    "Even though both groups experienced similar decreases in DO 2 and VO 2, regional hind limb Pv-aCO 2 remained constant during hypoxic hypoxia, while it increased more than two-fold during ischemic hypoxia, suggesting that blood flow is the major determinant of Pv-aCO 2.",
+    "Similarly, Nevière et al. showed significant increases in gut mucosal-to-arterial PCO 2 difference (Pmtis-aCO 2) during ischemic hypoxia, while it remained almost constant over a wide range of DO 2 values during hypoxic hypoxia.",
+    "Interestingly, Pmtis-aCO 2 increased slightly during extreme hypoxic hypoxia, which could indicate some local non-aerobic CO 2 generation.",
+    "Similar results were observed in experimental hemodilution, in which no increase in Pmtis-aCO 2 was detected under conditions of VO 2:DO 2 dependency due to reduced hemoglobin concentration unless there was a concomitant reduction in cardiac output ."
+   ]
+  },
+  {
+   "at": "b27",
+   "path": "Physiology of carbon dioxide > Can the PCO 2 gaps be used as a marker of tissue hypoxia?",
+   "kind": "p",
+   "s": [
+    "Both experimental and clinical data suggest that in tissue hypoxia, Pv-aCO 2 can be high or normal, depending on cardiac output.",
+    "Tissue hypoxia occurring during low flow states increases Pv-aCO 2 due to CO 2 venous stagnation.",
+    "However, in cases of tissue hypoxia with preserved or increased blood flow, Pv-aCO 2 may be normal or even reduced, as the flow in venous efferent vessels could be sufficient to wash out the CO 2 generated by the tissues, as occurred in hypotensive patients with fulminant hepatic failure and concomitant tissue hypoxia .",
+    "Consequently, a normal Pv-aCO 2 does not rule out tissue hypoxia or dysoxia."
+   ]
+  },
+  {
+   "at": "b28",
+   "path": "Physiology of carbon dioxide > Can the PCO 2 gaps be used as a marker of tissue hypoxia?",
+   "kind": "p",
+   "s": [
+    "In summary, Pv-aCO 2 is a useful surrogate of the adequacy of cardiac output and tissue perfusion for a given level of CO 2 production.",
+    "However, the correlation between variations in cardiac output and Pv-aCO 2 during septic shock is weak , suggesting that factors beyond cardiac output also influence Pv-aCO 2 ."
+   ]
+  },
+  {
+   "at": "b29",
+   "path": "Physiology of carbon dioxide > Tissue-to-arterial CO 2 gaps, Pv-aCO 2, and microcirculatory blood flow alterations",
+   "kind": "p",
+   "s": [
+    "Microcirculatory dysfunction in septic shock is a generalized phenomenon essentially characterized by decreased functional capillary density (FCD) and increased heterogeneity of blood flow, which implies the presence of areas with well-perfused vessels in close vicinity to non-perfused capillaries .",
+    "Créteur et al. showed a good correlation among sublingual microcirculatory blood flow distribution evaluated by video microscopy, the sublingual-to-arterial PCO 2 difference (Psl-aCO 2), and gastric mucosal-to-arterial CO 2 (Pgtis-aCO 2).",
+    "Similarly, Nevière et al. reported that variations in gastric microvascular blood flow were tracked by variations in gastric mucosal-to-arterial PCO 2 differences (Pgtis-aCO 2), suggesting that microvascular blood flow may play an important role in gastric-tissue CO 2 accumulation."
+   ]
+  },
+  {
+   "at": "b30",
+   "path": "Physiology of carbon dioxide > Tissue-to-arterial CO 2 gaps, Pv-aCO 2, and microcirculatory blood flow alterations",
+   "kind": "p",
+   "s": [
+    "Some investigators have suggested a close link between microcirculatory blood flow derangements and Pv-aCO 2 during the early stages of septic shock .",
+    "Increases in Pv-aCO 2 were paralleled by a gradual decrease in sublingual functional capillary density and increased microvascular flow heterogeneity, independently of cardiac output variations .",
+    "Likewise, Pv-aCO 2 was related to microcirculatory alterations and reduced tissue oxygenation, although this relationship was dependent on cardiac output .",
+    "However, in that study, microcirculation was evaluated using near-infrared spectroscopy, a technique that does not directly measure microcirculatory blood flow ."
+   ]
+  },
+  {
+   "at": "b31",
+   "path": "Physiology of carbon dioxide > Tissue-to-arterial CO 2 gaps, Pv-aCO 2, and microcirculatory blood flow alterations",
+   "kind": "p",
+   "s": [
+    "During severe tissue hypoxia, total VCO 2 decreases even when non-aerobic CO 2 generation is present .",
+    "Nevertheless, both low cardiac output and potentially increased heterogeneity of microvascular blood flow respond, to some extent, to the increases in venous CCO 2 ."
+   ]
+  },
+  {
+   "at": "b32",
+   "path": "Physiology of carbon dioxide > What is the difference between tissue PCO 2 and venous PCO 2 ?",
+   "kind": "p",
+   "s": [
+    "Most of the CO 2 is produced by the tissues, in aerobic as well as in hypoxic conditions.",
+    "CO 2 easily diffuses to capillaries and venules so that the gradient between tissue PCO 2 and PvCO 2 is usually very low (2–4 mmHg).",
+    "When tissue hypoxia occurs, at the point of critical DO 2, tissue PCO 2 sharply increases.",
+    "Interestingly, CO 2 can diffuse longer distances than O 2, so that it can still reach the venous side in very low flow conditions, even when some areas are almost not perfused.",
+    "Nevertheless, the gradient between arterial PCO 2 and tissue PCO 2 would be much higher than Pv-aCO 2.",
+    "In an experimental tamponade, Schlichtig et al. have shown that tissue PCO 2 in the gastric mucosa reached levels between 90 and 210 mmHg while portal vein PCO 2 reached “only” 80 mmHg .",
+    "However, a locally increased PCO 2 in the gastric mucosa might not reflect hypoperfusion in the entire regional circulation.",
+    "In an experimental model of sepsis, with preserved cardiac output but associated with splanchnic hypoperfusion, Ospina et al. reported that the ileal tissue-arterial PCO 2 gradient increased more than Pv-aCO 2 in the mesenteric vein ."
+   ]
+  },
+  {
+   "at": "b33",
+   "path": "Physiology of carbon dioxide > Other factors influencing the PCO 2 gap > Factors related to the PCO 2:CCO 2 relationship",
+   "kind": "p",
+   "s": [
+    "Pv-aCO 2 or central Pv-aCO 2 (Pcv-aCO 2), calculated as the difference between central venous PCO2 sampled from a central vein catheter and arterial PCO 2, may be influenced by factors beyond blood flow and anaerobic metabolism, as they affect the PCO 2:CCO 2 relationship.",
+    "While this relationship remains quasi-linear within the physiological PCO 2 range , it becomes curvilinear when altered by certain conditions .",
+    "Key influencing factors include oxygen saturation (Haldane effect) , the degree of metabolic acidosis , and hematocrit levels ."
+   ]
+  },
+  {
+   "at": "b34",
+   "path": "Physiology of carbon dioxide > Other factors influencing the PCO 2 gap > Factors related to the PCO 2:CCO 2 relationship > Haldane effect",
+   "kind": "p",
+   "s": [
+    "Low local hemoglobin oxygen saturation increases CCO 2 for a given PCO 2 as deoxygenated hemoglobin binds more CO₂ due to the Haldane effect (Fig. 2 A) .",
+    "In conditions of very low SvO 2 (< 30%), Jakob et al. found that changes in gastric mucosal Pv-aCO 2 may not always reflect changes in CCO 2 differences or blood flow, potentially due to the Haldane effect.",
+    "However, gastric mucosal oxygen saturation was not directly measured but rather estimated based on gastric mucosal oxygen extraction, which may have influenced these results.",
+    "In an experimental study using a vascularly isolated, innervated, and perfused dog hindlimb, Mallat and Vallet observed that the Haldane effect did not significantly influence the PCO 2:CCO 2 relationship, even when regional SvO 2 dropped well below 30%.",
+    "Similarly, in healthy individuals during intense exercise, Sun et al. reported that variations in SvO 2 had only a minor impact on the PCO 2:CCO 2 relationship.",
+    "Additionally, in septic shock patients, Mesquida et al. found that SvO 2 (Haldane effect) had a minimal impact on the PCO 2:CCO 2 relationship, further suggesting that its clinical significance may be limited."
+   ]
+  },
+  {
+   "at": "b35",
+   "path": "Physiology of carbon dioxide > Other factors influencing the PCO 2 gap > Factors related to the PCO 2:CCO 2 relationship > Metabolic acidosis effect",
+   "kind": "p",
+   "s": [
+    "Hydrogen ions accumulation can shift the PCO 2:CCO 2 relationship so that PCO 2 is higher for a given CCO 2 (Fig. 2 B).",
+    "In an experimental study using a perfused dog hindlimb model , metabolic acidosis significantly impacted the PCO 2:CCO 2 relationship.",
+    "When venous pH changes were ignored, the relationship remained nearly linear.",
+    "However, when pH variations were accounted for, CCO 2 was no longer linearly related to PCO 2.",
+    "As metabolic acid accumulated from hypoxic cells, PCO 2 and CCO 2 changed in opposite directions due to decreased plasma and red blood cell CCO 2 and bicarbonate levels.",
+    "Similarly, during heavy exercise in healthy individuals, Sun et al. found that once the lactic acidosis threshold was reached, pH changes disrupted the linearity of the PCO 2:CCO 2 relationship, with CCO 2 and PCO 2 sometimes moving in opposite directions.",
+    "In patients with septic shock, Mesquida et al. identified metabolic acidosis (pH) as the primary predictor of the discrepancy between mixed Pv-aCO 2 /Ca-vO 2 and Cv-aCO 2 /Ca-vO 2.",
+    "Thus, in situations with moderate/severe metabolic acidosis, an elevated Pv-aCO 2 might not reflect only low or inadequate cardiac output but could also be ascribed to modifications of the CO 2 –hemoglobin dissociation curve, suggesting the reliability of Pv-aCO 2 and its combination with O 2 -derived variables as markers of tissue perfusion and cell metabolic dysfunction during shock."
+   ]
+  },
+  {
+   "at": "b36",
+   "path": "Physiology of carbon dioxide > Other factors influencing the PCO 2 gap > Factors related to the PCO 2:CCO 2 relationship > Hemoglobin effect",
+   "kind": "p",
+   "s": [
+    "The impact of hemoglobin on the PCO 2:CCO 2 relationship has been less extensively studied.",
+    "In surgical patients with sepsis and varying degrees of illness, Chiarla et al. observed that a decrease in hemoglobin levels increased Pv-aCO 2 for a given CCO 2.",
+    "However, this effect was minimal under normal physiological conditions and became significant only in extreme scenarios.",
+    "In such cases, a combination of low hemoglobin concentration, low-flow states, acidosis, and hypercapnia may synergistically disrupt the physiological balance, amplifying the impact on the PCO 2:CCO 2 relationship, leading to a disproportionate rise in Pv-aCO₂ relative to CCO₂."
+   ]
+  },
+  {
+   "at": "b37",
+   "path": "Physiology of carbon dioxide > Other factors influencing the PCO 2 gap > Factors related to an acute change in PaCO 2",
+   "kind": "p",
+   "s": [
+    "Under spontaneous breathing conditions, hyperventilation triggered by reduced blood flow may decrease PaCO₂, thus preventing the rise in PvCO₂ that typically results from CO₂ stagnation .",
+    "This observation highlights the advantage of evaluating the PCO₂ gap instead of relying solely on PvCO₂ measurements, especially when patients are breathing spontaneously ."
+   ]
+  },
+  {
+   "at": "b38",
+   "path": "Physiology of carbon dioxide > Other factors influencing the PCO 2 gap > Factors related to an acute change in PaCO 2",
+   "kind": "p",
+   "s": [
+    "However, acute changes in PaCO 2 due to ventilator adjustments may influence the PCO₂ gap.",
+    "In a small study of 10 mechanically ventilated postoperative patients, Morel et al. found that acute hyperventilation significantly increased Pcv-aCO 2 without affecting cardiac output.",
+    "Similarly, in patients with septic shock, Mallat et al. demonstrated that acute hyperventilation increased Pcv-aCO 2 independently of cardiac output.",
+    "This rise was attributed to increased VO 2 triggered by acute respiratory alkalosis.",
+    "These findings regarding the effects of hyperventilation on the Pcv-aCO 2 were later confirmed by Guo et al. .",
+    "Clinicians should be mindful of the impact of alveolar hyperventilation on PCO₂ gap when interpreting its values at the bedside, as it may not always reflect the perfusion status alone."
+   ]
+  },
+  {
+   "at": "b39",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Physiological rationale",
+   "kind": "p",
+   "s": [
+    "According to the Fick equation, VO 2 and VCO 2 are directly proportional to cardiac output and their respective arterial-to-venous and venous-to-arterial content differences.",
+    "Under aerobic steady-state conditions, VCO 2 approaches VO 2, whereby the mixed venous-to-arterial CCO 2 (Cv-aCO 2) approximates to the arterial-to-mixed-venous O 2 content difference (Ca-vO 2).",
+    "VCO 2 should not exceed O 2 availability, and consequently, the VCO 2 /VO 2 ratio should not be > 1.0 under normal metabolic steady-state conditions.",
+    "In these terms, the Cv-aCO 2 /Ca-vO 2 ratio could represent some approximation of the VCO 2 /VO 2 ratio or RQ, and it should be independent of blood flow variations as the cardiac output is present in both the numerator and denominator components ."
+   ]
+  },
+  {
+   "at": "b40",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Physiological rationale",
+   "kind": "p",
+   "s": [
+    "Experimental blockade of mitochondrial O 2 utilization leads to non-symmetrical reductions in VCO 2 and VO 2, with the subsequent increase in the RQ .",
+    "Other experimental shock models induced by central hypovolemia also showed that VCO 2 decreased less than the VO 2 decrease, with the subsequent increase in the VCO 2 /VO 2 ratio .",
+    "An asymmetric fall in VCO 2 and VO 2 could be explained by increased non-aerobic VCO 2 as a result of buffering of excess H + due to severely limited tissue O 2 availability (tissue hypoxia), or alternatively, because of mitochondrial dysfunction.",
+    "Interestingly, the VCO 2 /VO 2 ratio returns to normal after shock resolution, such as seen in the splanchnic regional Cv-aCO 2 /Ca-vO 2 ratio after resuscitation in experimental peritonitis models and endotoxemic shock .",
+    "Other authors have also observed simultaneous increases in the Cv-aCO 2 /Ca-vO 2 ratio, RQ, and lactate levels during circulatory failure in mechanically ventilated patients , thus reinforcing the idea of a link between non-aerobic VCO 2 and increased Cv-aCO 2 /Ca-vO 2 ratio.",
+    "Contrastingly, a sub-analysis of an experimental model of progressive hemorrhage suggested that the Pv-aCO 2 /Ca-vO 2 ratio is a poor surrogate of anaerobic metabolism during marked hemodilution .",
+    "Nevertheless, at extremely low hemoglobin levels (~ 2 g/dL, rarely seen in clinical practice), inherent measurement errors may be amplified in the total Pv-aCO 2 /Ca-vO 2 ratio.",
+    "In such conditions, indirect calorimetry may also be inappropriate due to the highly variable time required for equilibration among different CO 2 stores (CO 2 dissolved in plasma, bicarbonate, and tissue CO 2) during the induction and resuscitation of shock.",
+    "Furthermore, PCO 2 can rise sharply at very low hematocrit levels, with minimal changes in total CCO 2, because reduced hemoglobin impairs CO 2 buffering and binding capacity ."
+   ]
+  },
+  {
+   "at": "b41",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Physiological rationale",
+   "kind": "p",
+   "s": [
+    "In conclusion, the Cv-aCO 2 /Ca-vO 2 ratio and its potential equivalent, the Pv-aCO 2 /Ca-vO 2 ratio, could identify the presence of non-aerobic VCO 2, whether mediated by tissue hypoxia (limited O 2 availability) or mitochondrial dysfunction (with preserved O 2 availability) (Fig. 1)."
+   ]
+  },
+  {
+   "at": "b42",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Clinical relevance of PCO 2 gaps > Septic shock",
+   "kind": "p",
+   "s": [
+    "High ScvO 2 does not exclude the presence of tissue hypoperfusion and hypoxia in cases of impaired oxygen extraction, which can occur in septic shock .",
+    "Due to its high solubility—approximately 20 times that of oxygen—CO 2 readily diffuses from ischemic tissues into efferent veins, making it a highly sensitive marker of hypoperfusion.",
+    "As a result, in conditions where oxygen diffusion is impaired due to shunted or obstructed capillaries, the PCO 2 gap can help to reveal underlying hypoperfusion."
+   ]
+  },
+  {
+   "at": "b43",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Clinical relevance of PCO 2 gaps > Septic shock",
+   "kind": "p",
+   "s": [
+    "In a prospective study that included 64 patients with septic shock, non-survivors had a significantly higher Pv-aCO 2 than survivors (5.9 ± 3.4 mm Hg vs. 4.4 ± 2.3 mm Hg, p < 0.05), related to a higher PvCO 2 level.",
+    "Furthermore, patients with an increased Pv-aCO 2 (≥ 6 mmHg) were more likely to die (73.3% vs. 32.6%, p < 0.01) .",
+    "Also, Ospina-Tascón et al. demonstrated that persistently elevated Pv-aCO 2 (≥ 6 mmHg) after the first six hours of resuscitation in patients with septic shock was associated with more severe multiple organ failure and higher mortality rates.",
+    "However, measuring mixed Pv-aCO 2 requires a pulmonary artery catheter, which is more rarely used in current clinical practice .",
+    "Since most patients with septic shock have a central venous catheter in place, central Pv-aCO 2 (Pcv-aCO 2) offers a more practical alternative with comparable clinical utility.",
+    "Interestingly, a strong agreement between Pv-aCO 2 and Pcv-aCO 2, was reported in critically ill patients and in patients with severe sepsis or septic shock .",
+    "However, in septic patients, the 95% limits of agreement were wide, suggesting that while both mixed and central venous PCO 2 can be used to calculate the PCO 2 gaps, they should not be used interchangeably during treatment."
+   ]
+  },
+  {
+   "at": "b44",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Clinical relevance of PCO 2 gaps > Septic shock",
+   "kind": "p",
+   "s": [
+    "While reduced oxygen extraction and increased tissue oxygen debt may mask hypoxia, CO 2 continues to diffuse into the efferent veins, exposing the hypoperfusion state to clinicians when Pcv-aCO 2 is assessed .",
+    "Vallée et al. tested the hypothesis that Pcv-aCO 2 could serve as a global indicator of tissue hypoperfusion in resuscitated septic shock patients with ScvO 2 > 70%.",
+    "They found that despite normalizing the DO 2 /VO 2 ratio, patients with persistent tissue hypoperfusion, indicated by blood lactate concentrations > 2 mmol/L, also exhibited elevated Pcv-aCO 2 (> 6 mmHg).",
+    "Moreover, patients with lower Pcv-aO 2 values showed larger reductions in blood lactate concentrations, higher cardiac output values, and significantly larger decreases in SOFA scores than those with persistently high Pcv-aCO 2.",
+    "In a prospective study of 80 patients, Mallat et al. assessed the clinical value of measuring Pcv-aCO 2 during the early resuscitation phase of septic shock .",
+    "The findings revealed that patients who achieved a normal Pcv-aCO 2 (≤ 6 mmHg) within six hours of resuscitation experienced greater decreases in blood lactate concentrations and SOFA scores than those who did not .",
+    "Notably, patients who met both Pcv-aCO 2 ≤ 6 mmHg and ScvO 2 > 70% targets within the first six hours had the most significant reductions in blood lactate concentrations, which emerged as an independent prognostic factor for ICU mortality ."
+   ]
+  },
+  {
+   "at": "b45",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Clinical relevance of PCO 2 gaps > Septic shock",
+   "kind": "p",
+   "s": [
+    "Supporting these findings, Du et al. conducted a retrospective study showing that the simultaneous achievement of ScvO 2 normalization and central Pcv-aCO 2 ≤ 6 mmHg was a stronger predictor of favorable outcomes after septic shock resuscitation than ScvO 2 alone, as blood lactate was cleared more effectively in patients meeting both targets.",
+    "Wang et al. reported in a prospective study of 152 septic shock patients that Pcv-aO 2 was independently associated with 28-day mortality in a multivariable regression analysis.",
+    "Other prospective studies found a significant association between Pcv-aCO 2 and mortality in patients with sepsis or septic shock ."
+   ]
+  },
+  {
+   "at": "b46",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Clinical relevance of PCO 2 gaps > Septic shock",
+   "kind": "p",
+   "s": [
+    "An important question is whether PCO 2 gap can serve as a target for resuscitation.",
+    "In a recent randomized controlled trial (RCT) that included 179 patients with acute circulatory failure who were assigned to receive either a CO 2 -O 2 -derived algorithm-based treatment or standard of care clinical practice for hemodynamic resuscitation, there was no significant difference between the two groups regarding the primary outcome, which was lactate clearance > 10% at two hours.",
+    "Additionally, the secondary outcomes (SOFA score, ICU and hospital length of stay, and 28-day mortality) did not show significant differences between the two groups .",
+    "Further trials are needed to assess the effectiveness of targeting Pcv-aCO 2 as the end-goal of hemodynamic resuscitation in septic shock patients.",
+    "Importantly, one should recall that PCO 2 gaps, as lactate, should not be looked at in isolation .",
+    "PCO 2 gaps, lactate, capillary refill time, and other indices of tissue hypoperfusion should be integrated, and attempts to continue resuscitation may be paused when the majority of indices are normalized."
+   ]
+  },
+  {
+   "at": "b47",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Clinical relevance of PCO 2 gaps > Major non-cardiac surgery",
+   "kind": "p",
+   "s": [
+    "Robin et al. conducted a prospective study including 115 high-risk non-cardiac surgery patients, primarily undergoing abdominal surgery.",
+    "They reported that Pcv-aCO 2 measured upon ICU admission was significantly higher in patients who developed postoperative complications than those who did not (8.7 ± 2.8 mmHg vs. 5.1 ± 2.6 mmHg, p = 0.001).",
+    "Additionally, Pcv-aCO 2 on ICU admission predicted postoperative complications with an AUROC of 0.86, with an optimal cutoff value of 5.8 mmHg.",
+    "Notably, Pcv-aO 2 was a superior predictor of postoperative complications compared to arterial lactate concentrations.",
+    "A higher than normal Pcv-aCO 2 (≥ 6 mmHg) was associated with increased organ failure, prolonged mechanical ventilation, and extended hospital stay.",
+    "Several observational studies have identified an association between Pcv-aCO 2 and outcomes in high-risk non-cardiac surgical patients .",
+    "However, an RCT of 100 patients undergoing major surgery found that goal-directed therapy to maintain Pcv-aCO 2 < 6 mmHg did not improve organ function compared to a standard approach .",
+    "Nevertheless, it led to increased dobutamine use, improved tissue oxygenation parameters, and a reduced ICU length of stay .",
+    "Additionally, a prospective cohort study found no association between Pcv-aCO 2 and survival or postoperative adverse outcomes in critically ill patients following liver transplantation .",
+    "While the overall findings are promising, further evidence is needed to support the routine use of Pcv-aCO 2 as a hemodynamic resuscitation target in major non-cardiac surgery patients."
+   ]
+  },
+  {
+   "at": "b48",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Clinical relevance of PCO 2 gaps > Cardiac surgery",
+   "kind": "p",
+   "s": [
+    "Clinical studies have reported conflicting findings regarding Pcv-aCO 2 in cardiac surgery patients .",
+    "Indeed, in a prospective study of 110 cardiac surgery patients with cardiopulmonary bypass (CPB), Mukai et al. reported that postoperative Pv-aCO 2 was independently associated with major organ morbidity and mortality (MOMM) and was the strongest predictor of MOMM, with an AUROC of 0.80 and a cut-off value of 5.2 mmHg .",
+    "Similarly, other observational studies have found that Pv-aCO 2 predicted postoperative complications and was independently associated with ICU mortality ."
+   ]
+  },
+  {
+   "at": "b49",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Clinical relevance of PCO 2 gaps > Cardiac surgery",
+   "kind": "p",
+   "s": [
+    "In contrast, some studies have reported a limited ability of Pcv-aCO 2 to predict outcomes in cardiac surgery patients .",
+    "Indeed, a retrospective study of 220 patients undergoing cardiac surgery with CPB found that Pcv-aO 2 had poor predictive value for postoperative outcomes .",
+    "A recent retrospective study of 1,933 patients further confirmed the poor diagnostic performance of Pcv-aCO 2 in predicting postoperative complications (AUROC = 0.55), despite its independent association with adverse outcomes .",
+    "Similarly, other observational studies have reported that Pcv-aCO 2 did not predict major postoperative complications and was not a reliable indicator of organ dysfunction in cardiac surgery patients undergoing CPB .",
+    "These negative findings may be attributed to the effects of CPB on Pcv-aCO 2.",
+    "Indeed, CPB influences CO 2 production, hemoglobin dilution, and pH changes, potentially altering the PCO 2:CCO 2 relationship.",
+    "Additionally, hypothermia during surgery and subsequent rewarming can impact VCO 2 and further affect the relationship between PCO 2 gaps and major postoperative complications .",
+    "After myocardial revascularization, Pv-aCO 2 was found to be a nonspecific parameter influenced primarily by VO 2, body temperature, and PaCO 2 rather than tissue perfusion ."
+   ]
+  },
+  {
+   "at": "b50",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Clinical relevance of PCO 2 gaps > Cardiac surgery",
+   "kind": "p",
+   "s": [
+    "A meta-analysis of 21 studies (n = 2,155 patients) across medical (n = 925), cardiovascular (n = 685), surgical (n = 483), and mixed (n = 62) ICUs found that elevated Pcv-aCO 2 was associated with higher blood lactate concentrations, lower cardiac output, and reduced ScvO 2.",
+    "Additionally, in patients with shock, a high Pcv-aCO 2 was linked to increased mortality (OR = 2.22, p = 0.004), but only in medical and major non-cardiac surgical patients .",
+    "No significant association was found between Pcv-aCO 2 and outcomes in cardiac surgery patients.",
+    "However, the meta-analysis included only two studies on cardiac surgery, making these negative findings inconclusive.",
+    "As a result, the relationship between Pcv-aCO 2 or Pv-aCO 2 and outcomes in cardiac surgery patients remains unclear.",
+    "Further studies are needed to refine its prognostic value and establish its role in clinical practice."
+   ]
+  },
+  {
+   "at": "b51",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Clinical relevance of PCO 2 gaps > Assessment of oxygen supply to demand adequacy: effects of Dobutamine",
+   "kind": "p",
+   "s": [
+    "Dobutamine, a synthetic catecholamine with strong inotropic effects due to its predominant β1-adrenergic properties , is commonly used to increase cardiac output and ensure adequate DO 2 to meet tissue demands.",
+    "However, beyond its systemic hemodynamic effects, dobutamine can also increase VO 2 and VCO 2 through its direct cellular metabolic stimulation ."
+   ]
+  },
+  {
+   "at": "b52",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Clinical relevance of PCO 2 gaps > Assessment of oxygen supply to demand adequacy: effects of Dobutamine",
+   "kind": "p",
+   "s": [
+    "Two studies examined the effects of dobutamine titration (0 to 15 µg/kg/min) in patients with septic shock and in patients with stable congestive heart failure .",
+    "Both studies reported a dose-dependent increase in cardiac output and DO 2, with distinct responses at different dosage ranges ."
+   ]
+  },
+  {
+   "at": "b53",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Clinical relevance of PCO 2 gaps > Assessment of oxygen supply to demand adequacy: effects of Dobutamine",
+   "kind": "p",
+   "s": [
+    "Between 0 and 10 µg/kg/min, dobutamine increased cardiac output and DO 2 dose-dependently.",
+    "The VCO 2 increased, but much less than the cardiac output.",
+    "This explains the commensurate decrease in Pcv-aCO 2 attributed to increased blood flow and improved CO 2 washout.",
+    "As anticipated, SvO 2 and ScvO 2 improved as DO 2 increased to organs that were still in need of oxygen.",
+    "At these doses, dobutamine primarily enhances hemodynamics, improves organ perfusion, and facilitates CO 2 clearance .",
+    "At higher doses (10–15 µg/kg/min), while cardiac output continued to increase, VCO 2 rose proportionally, leading to a stable Pcv-aCO 2.",
+    "This plateau effect is attributed to dobutamine’s β-adrenergic stimulation, which directly increases cellular metabolism, oxygen consumption, and CO 2 production—a thermogenic effect observed only at these higher doses ."
+   ]
+  },
+  {
+   "at": "b54",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Clinical relevance of PCO 2 gaps > Assessment of oxygen supply to demand adequacy: effects of Dobutamine",
+   "kind": "p",
+   "s": [
+    "Thus, Pcv-aCO₂ (or Pv-aCO₂) may reflect dobutamine-induced changes in VCO₂ and help distinguish between its hemodynamic and metabolic effects in critically ill patients .",
+    "Given its ease of bedside measurement and its complementary value alongside other tissue perfusion markers, Pcv-aCO₂ could serve as a useful tool for guiding hemodynamic management in the ICU."
+   ]
+  },
+  {
+   "at": "b55",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Clinical relevance of PCO 2 gaps > Response to fluids",
+   "kind": "p",
+   "s": [
+    "In a recent post-hoc analysis of a multicenter prospective study, Mallat et al. examined 205 mechanically ventilated patients with acute circulatory failure .",
+    "Fluid responsiveness was defined as an increase in cardiac index of > 15% following fluid administration.",
+    "A post-fluid challenge decrease in Pcv-aCO 2 ≤ 2.1 mmHg and an increase in ScvO 2 ≥ 3.4% effectively differentiated fluid responders from fluid non-responders, with positive predictive values of 90% and 86% and negative predictive values of 58% and 64%, respectively.",
+    "Additionally, both ΔPcv-aCO 2 and ΔScvO 2 were independently associated with fluid responsiveness in multivariable analysis.",
+    "Notably, no significant relationships were found between pre-infusion ScvO 2 or Pcv-aO 2 levels and fluid responsiveness, which is in agreement with previous findings .",
+    "These findings suggest that if Pcv-aCO 2 decreases by > 2 mmHg after a fluid challenge, clinicians can be fairly confident that the patient has responded to the fluid administration.",
+    "However, if ΔPcv-aCO 2 remains unchanged, fluid responsiveness cannot be ruled out, particularly in patients with tissue hypoxia due to the VO 2 /DO 2 dependency phenomenon ."
+   ]
+  },
+  {
+   "at": "b56",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Clinical relevance of PCO 2 gaps > Response to fluids",
+   "kind": "p",
+   "s": [
+    "Moreover, the negative predictive value of ΔScvO 2 was poor, meaning it cannot reliably rule out the presence of fluid responsiveness .",
+    "Several factors may explain this limitation.",
+    "Fluid administration can cause hemodilution, leading to a decrease in hemoglobin concentrations and arterial oxygen content, potentially blunting increases in ScvO 2 .",
+    "Additionally, in states of VO₂/DO₂ dependency, an increase in cardiac output following fluid administration may also lead to a rise in VO₂, as the body repays its oxygen debt—thereby limiting the increase in ScvO₂ .",
+    "However, despite its limitations in ruling out fluid responsiveness, ΔScvO 2 demonstrated a strong positive predictive value for confirming the presence of fluid responsiveness .",
+    "These findings align with a recent meta-analysis of five observational studies involving 240 critically ill patients, further supporting its clinical utility ."
+   ]
+  },
+  {
+   "at": "b57",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Clinical relevance of PCO 2 gaps > Response to fluids",
+   "kind": "p",
+   "s": [
+    "In summary, while variations in Pcv-aCO₂ and ScvO₂ may serve as markers of fluid responsiveness in selected cases, their interpretation is limited in the presence of tissue hypoxia."
+   ]
+  },
+  {
+   "at": "b58",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Clinical relevance of PCO 2 gaps > Weaning from mechanical ventilation",
+   "kind": "p",
+   "s": [
+    "Weaning is typically associated with an increase in VO 2 due to the higher work of breathing .",
+    "An appropriate increase in cardiac output and DO 2 is required to meet this increased metabolic demand, which may justify the use of markers of the adequacy of cardiac output to oxygen demand.",
+    "Indeed, several studies have shown that a decrease in SvO 2 during a spontaneous breathing trial (SBT) was associated with weaning and extubation failure .",
+    "In one study, SvO 2 progressively declined in patients who failed SBT but remained stable in those who succeeded .",
+    "This drop was attributed to increased oxygen extraction, likely due to the increased activity of the respiratory muscles.",
+    "Similarly, Teixeira et al. found that changes in ScvO 2 from mechanical ventilation to the end of SBT were independently associated with extubation failure in patients with weaning difficulty.",
+    "A decline in ScvO 2 > 4.5% predicted extubation failure with a high positive predictive value of 93% and a negative predictive value of 90%."
+   ]
+  },
+  {
+   "at": "b59",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Clinical relevance of PCO 2 gaps > Weaning from mechanical ventilation",
+   "kind": "p",
+   "s": [
+    "Mallat et al. conducted a prospective multicenter study to assess the usefulness of this metabolic approach in predicting weaning outcomes from mechanical ventilation .",
+    "The study enrolled 75 patients, with extubation failure occurring in 24%.",
+    "Changes in Pcv-aCO 2 (ΔPcv-aCO 2) and ScvO 2 (ΔScvO 2) during an SBT demonstrated a strong predictive value for extubation outcomes, with AUROCs of 0.865 and 0.856, respectively.",
+    "However, combining ΔScvO 2 and ΔPcv-aCO 2 significantly improved the detection of extubation failure, yielding an AUROC of 0.940, which was superior to ΔScvO 2 alone (p = 0.04) and ΔPcv-aCO 2 alone (p = 0.03).",
+    "Additionally, both ΔPcv-aCO 2 and ΔScvO 2 were independently associated with extubation failure (OR = 1.02; p = 0.006, and OR = 0.84; p = 0.02, respectively)."
+   ]
+  },
+  {
+   "at": "b60",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > The Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios and their clinical implications",
+   "kind": "p",
+   "s": [
+    "Hyperlactatemia has traditionally been recognized as a marker of anaerobic metabolism secondary to inadequate cell oxygen supply .",
+    "In this regard, Mekontso-Dessap et al. showed a significant association between the Pv-aCO 2 /Ca-vO 2 ratio and blood lactate concentrations ≥ 2.0 mmol/L, but not between blood lactate concentrations and isolated Pv-aCO 2 or Cv-aCO 2 values.",
+    "Nevertheless, blood lactate concentrations may increase due to many other causes than tissue hypoxia .",
+    "Remarkably, the Cv-aCO 2 /Ca-vO 2 ratio (or its potential equivalent, the Pv-aCO 2 /Ca-vO 2 ratio) could provide additional information to blood lactate concentrations, as non-aerobic VCO 2 reflects abnormal cellular metabolism.",
+    "Indeed, the combination of high Cv-aCO 2 /Ca-vO 2 ratio and high blood lactate concentrations during the very early stages of resuscitation in septic shock was associated with more severe organ dysfunction and worse clinical outcomes when compared with patients attaining normal blood lactate concentrations and Cv-aCO 2 /Ca-vO 2 ≤ 1.0 .",
+    "Remarkably, persistently high Cv-aCO 2 /Ca-vO 2 ratios were related to more severe organ dysfunction and worse clinical outcomes even in patients who simultaneously attained normal blood lactate concentrations .",
+    "Cv-aCO 2 /Ca-vO 2 ratio should react faster than blood lactate concentrations to short-term hemodynamic changes .",
+    "This makes this ratio an attractive variable to monitor, and although it is a little difficult to calculate, its interpretation is easier, with values > 1.0, suggesting ongoing anaerobic CO 2 generation as a consequence of tissue acidosis.",
+    "Thus, a high Cv-aCO 2 /Ca-vO 2 ratio should reflect non-aerobic CO 2 generated as a consequence of buffering of the excess of H + (most of them coming from ATP hydrolysis) not recycled in the normal cell energy-generating processes (Fig. 1)."
+   ]
+  },
+  {
+   "at": "b61",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > The Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios and their clinical implications",
+   "kind": "p",
+   "s": [
+    "Subsequent studies corroborated the Pv-aCO 2 /Ca-vO 2 ratio as a prognostic factor in humans with septic shock and its relationship with regional lactate/pyruvate ratio and acute kidney injury in experimental models .",
+    "In addition, increases in VO 2 following fluid loading were better predicted by both Ccv-aCO 2 /Ca-cvO 2 and Pcv-aCO 2 /Ca-cvO 2 ratios than by blood lactate concentrations or by baseline ScvO 2 , which suggests the superiority of Ccv-aCO 2 /Ca-cvO 2 and Pcv-aCO 2 /Ca-cvO 2 ratios over O 2 -derived variables and lactate kinetics to detect tissue hypoxia or to some extent, to detect non-aerobic VCO 2.",
+    "Furthermore, experimental data suggest that restoration of microcirculatory blood flow distribution parallels proportional normalization in the Cv-aCO 2 /Ca-vO 2 ratio in septic shock ."
+   ]
+  },
+  {
+   "at": "b62",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > The Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios and their clinical implications",
+   "kind": "p",
+   "s": [
+    "Despite the apparent equivalence between Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios, conflicting results have been reported, as some authors showed that Cv-aCO 2 /Ca-vO 2 but not Pv-aCO 2 /Ca-vO 2 was related to adverse clinical outcomes in septic shock .",
+    "In contrast, others demonstrated that only Pv-aCO 2 /Ca-vO 2 did .",
+    "This may be attributed to the complex nature of the PCO₂:CCO₂ relationship, which is influenced by multiple physiological factors (see limitations of Pv-aCO 2 section)."
+   ]
+  },
+  {
+   "at": "b63",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > The Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios and their clinical implications",
+   "kind": "p",
+   "s": [
+    "In conclusion, high Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios might reflect increased non-aerobic VCO 2 generation during tissue hypoxia or even under normoxic conditions, but with concomitant cell acidosis."
+   ]
+  },
+  {
+   "at": "b64",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Errors in PCO 2 gap calculation",
+   "kind": "p",
+   "s": [
+    "Several pre-analytical sources of error in PCO 2 measurement must be minimized to ensure accurate interpretation of Pv-aCO 2.",
+    "These include using inappropriate sample containers, insufficient sample volume relative to the anticoagulant, and contamination from resident fluid in the line, air bubbles, or venous blood.",
+    "Even with strict precautions to reduce pre-analytical and analytical errors, a prospective study by Mallat et al. found that the least significant change (the minimal change required to confirm a true measurement variation) for Pcv-aCO 2 was ± 2 mmHg.",
+    "This implies that changes in Pcv-aCO 2 must exceed ± 2 mmHg to be considered clinically significant rather than a result of natural measurement variability ."
+   ]
+  },
+  {
+   "at": "b65",
+   "path": "Physiology of carbon dioxide > The venous-arterial PCO 2 and CO 2 content to arterial-venous O 2 content ratio (Cv-aCO 2 /Ca-vO 2 and Pv-aCO 2 /Ca-vO 2 ratios) > Errors in PCO 2 gap calculation",
+   "kind": "p",
+   "s": [
+    "Overall, clinicians should remain aware of these limitations, but these factors should not discourage the clinical use of Pv-aCO₂."
+   ]
+  },
+  {
+   "at": "b66",
+   "path": "Conclusions",
+   "kind": "p",
+   "s": [
+    "Tissue hypoxia occurs when cells exhibit abnormal oxygen utilization, triggering anaerobic metabolism.",
+    "Early identification of tissue hypoperfusion and hypoxia is critical to preventing clinical deterioration.",
+    "Various tools are available for detecting and monitoring these conditions, but many require specialized equipment that is either unavailable in most ICUs or primarily used for research purposes.",
+    "Based on CO 2 - and O 2 -derived variables, the metabolic approach offers an attractive alternative, as it only requires a central venous catheter and an arterial line—devices already in place for most critically ill patients.",
+    "Numerous experimental and clinical observational studies have demonstrated the reliability of Pcv-aCO 2 and the Pcv-aCO 2 /Ca-cvO 2 ratio in detecting tissue hypoperfusion and the presence of anaerobic metabolism (tissue hypoxia), respectively, particularly in septic shock and in postoperative non-cardiac surgery patients.",
+    "Furthermore, these markers have been associated with clinical outcomes.",
+    "Several diagnostic algorithms incorporating Pv-aCO 2 have been proposed, as shown in Fig. 3.",
+    "However, multicenter RCTs are needed to validate the efficacy of the metabolic approach compared to standard hemodynamic management strategies in patients with acute circulatory failure.",
+    "Fig. 3 CO 2 and O 2 -derived variables guided protocol.",
+    "Proposed guided algorithm integrating lactate, central venous oxygen saturation (ScvO 2), the central venous-to-arterial CO 2 pressure difference (Pcv-aCO 2), and the ratio between Pcv-aCO 2 and the difference between arterial and central venous oxygen content (Pcv-aCO 2 /Ca-cvO 2).",
+    "SaO 2, arterial oxygen saturation; CI, cardiac index; Hb, hemoglobin; RBC, red blood cell * SaO₂ ≤ 90% and Hb ≤ 8 g/dL are provided as general references and should be interpreted in the context of the clinical situation # We advise performing echocardiography before considering inotropic support"
+   ]
+  }
+ ]
+}
