@@ -1,0 +1,328 @@
+{
+ "topic": "Meningitis",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "mening-sba-norash",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How do you spot it?",
+   "stem": "A 19-year-old university student has a severe headache, fever, vomiting, photophobia and neck stiffness. She is alert, has no rash and has no focal neurological signs. She has not had any antibiotics yet.",
+   "task": "Which test is most likely to confirm meningitis and identify the cause?",
+   "options": [
+    {
+     "t": "Cerebrospinal fluid Gram stain and culture",
+     "role": "key",
+     "rows": [
+      22
+     ]
+    },
+    {
+     "t": "CT scan of the head with contrast",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "The gold standard is Gram stain and culture of cerebrospinal fluid."
+    },
+    {
+     "t": "C-reactive protein and white cell count",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "It is culture of cerebrospinal fluid that identifies the bacterium."
+    },
+    {
+     "t": "Throat swab for bacterial culture",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      9
+     ],
+     "why": "Many healthy people carry these bacteria, so a growth does not confirm meningitis."
+    },
+    {
+     "t": "Electroencephalogram",
+     "role": "elsewhere",
+     "rows": [
+      22
+     ],
+     "why": "The test that confirms it and finds the cause is on cerebrospinal fluid."
+    }
+   ],
+   "idea": "The traditional gold standard for confirming meningitis and identifying the bacterium is Gram staining and culture of cerebrospinal fluid."
+  },
+  {
+   "id": "mening-sba-antibiotic",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How is it treated?",
+   "stem": "A 6-year-old boy in the emergency department has fever, a stiff neck, photophobia and increasing drowsiness. The team strongly suspects bacterial meningitis. Blood cultures have been taken. A lumbar puncture cannot be done for at least three hours. He has no allergies.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Give ceftriaxone now",
+     "role": "key",
+     "rows": [
+      24,
+      25
+     ]
+    },
+    {
+     "t": "Give ceftriaxone after the lumbar puncture",
+     "role": "do not",
+     "rows": [
+      23,
+      24
+     ],
+     "why": "A fair guess, as antibiotics given first can make the culture falsely negative. But suspicion is high, so treatment should not wait hours for the test."
+    },
+    {
+     "t": "Give ceftriaxone once an organism is grown",
+     "role": "do not",
+     "rows": [
+      24,
+      25
+     ],
+     "why": "The drug is right, but the usual antibiotic is started on suspicion, without delay."
+    },
+    {
+     "t": "Give dexamethasone now and antibiotics later",
+     "role": "do not",
+     "rows": [
+      27,
+      24
+     ],
+     "why": "Dexamethasone goes before or with the first antibiotic dose in some cases. It is not a reason to delay treatment."
+    },
+    {
+     "t": "Give ceftriaxone if a rash appears",
+     "role": "do not",
+     "rows": [
+      5,
+      24
+     ],
+     "why": "A rash can be absent in meningitis. Suspicion is already high, so treatment should start without delay."
+    }
+   ],
+   "idea": "He has fever, a stiff neck and increasing drowsiness, and suspicion of bacterial meningitis is high. Treatment should then start without delay, and his lumbar puncture is hours away. A cephalosporin such as ceftriaxone is the usual first choice in children."
+  },
+  {
+   "id": "mening-sba-newborn",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Which germ, and in whom?",
+   "stem": "A 5-day-old baby born at term is floppy, feeding poorly and has a high-pitched cry. Her temperature is low and her fontanelle is bulging. Lumbar puncture findings suggest bacterial meningitis; culture is awaited.",
+   "task": "Which organism is the most likely cause?",
+   "options": [
+    {
+     "t": "Group B streptococcus",
+     "role": "key",
+     "rows": [
+      15,
+      14
+     ]
+    },
+    {
+     "t": "Streptococcus pneumoniae",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "A fair guess, as it is one of the most common causes, but not in infants. At 5 days old, group B streptococcus is a leading cause."
+    },
+    {
+     "t": "Neisseria meningitidis",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "One of the most common causes, but not in infants. At 5 days old, group B streptococcus is a leading cause."
+    },
+    {
+     "t": "Haemophilus influenzae type b",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      15
+     ],
+     "why": "One of the most common causes, but not in infants. At 5 days old, group B streptococcus is a leading cause."
+    },
+    {
+     "t": "Listeria monocytogenes",
+     "role": "elsewhere",
+     "rows": [
+      38,
+      15
+     ],
+     "why": "A fair guess, as newborns are at higher risk from listeria. The leading causes at this age are group B streptococcus and Escherichia coli."
+    }
+   ],
+   "idea": "She is 5 days old. In newborns, group B streptococcus and Escherichia coli are still the leading causes of bacterial meningitis, and only one of them is listed. The common causes in older patients are different."
+  },
+  {
+   "id": "mening-sba-falseneg",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "How do you prove it?",
+   "stem": "A 4-year-old girl with fever and a stiff neck was given ceftriaxone before transfer to hospital. Lumbar puncture several hours later shows raised protein, low glucose and mostly neutrophils, but Gram stain and culture grow nothing.",
+   "task": "What best explains the negative culture?",
+   "options": [
+    {
+     "t": "Antibiotics given before the test",
+     "role": "key",
+     "rows": [
+      23
+     ]
+    },
+    {
+     "t": "A virus infecting the meninges",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      23
+     ],
+     "why": "Viruses do cause meningitis, so this is a fair guess. But she had ceftriaxone before the lumbar puncture, which can make the culture falsely negative."
+    },
+    {
+     "t": "Bacteria still only in the bloodstream",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      23
+     ],
+     "why": "Bacteria often reach the bloodstream first. Her cerebrospinal fluid is already abnormal, and she had ceftriaxone before the test."
+    },
+    {
+     "t": "Harmless carriage of the bacteria",
+     "role": "elsewhere",
+     "rows": [
+      9,
+      23
+     ],
+     "why": "Many people carry these bacteria without illness, but she is ill and her cerebrospinal fluid is abnormal. The earlier ceftriaxone can explain the negative culture."
+    },
+    {
+     "t": "Early influenza that mimics meningitis",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      23
+     ],
+     "why": "Early meningitis can look like flu, but her cerebrospinal fluid is abnormal. The earlier ceftriaxone can explain the negative culture."
+    }
+   ],
+   "idea": "She was given ceftriaxone before the lumbar puncture. In children, antibiotics given first can make the Gram stain and culture of cerebrospinal fluid falsely negative. So a negative culture does not rule out bacterial meningitis in her."
+  },
+  {
+   "id": "mening-sba-dex",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How is it treated?",
+   "stem": "A 2-year-old boy who has had no vaccines has suspected bacterial meningitis. Gram stain strongly suggests Haemophilus influenzae type b. Antibiotics are drawn up and ready to give.",
+   "task": "What is the most appropriate plan for dexamethasone?",
+   "options": [
+    {
+     "t": "Give it with the first antibiotic dose",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Give it once the culture confirms the organism",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "A fair guess, but strong suspicion is enough, and by then the first antibiotic dose would be long past."
+    },
+    {
+     "t": "Give it after a day of antibiotics",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "It is recommended before or with the first dose, not after it."
+    },
+    {
+     "t": "Give it only if he has a seizure",
+     "role": "do not",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "Seizures are a complication of bacterial meningitis, not the reason to give dexamethasone. It goes before or with the first antibiotic dose."
+    },
+    {
+     "t": "Leave it out, as it is for meningococcus",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "It is the other way round. It is recommended for Haemophilus influenzae, and has not been proven to prevent neurological after-effects in meningococcal meningitis."
+    }
+   ],
+   "idea": "His Gram stain strongly suggests Haemophilus influenzae. For this organism dexamethasone is generally recommended before or with the first antibiotic dose, and strong suspicion is enough. His antibiotics are drawn up, so now is the time to give it."
+  },
+  {
+   "id": "mening-sba-hearing",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What can it leave behind?",
+   "stem": "A 3-year-old girl is ready to go home after hospital treatment for pneumococcal meningitis. She is playing, walking and talking as before, and her parents have no worries about her.",
+   "task": "Which assessment should she have before discharge or soon after?",
+   "options": [
+    {
+     "t": "Hearing assessment",
+     "role": "key",
+     "rows": [
+      31,
+      29
+     ]
+    },
+    {
+     "t": "Vision assessment",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      31
+     ],
+     "why": "Sight loss can follow bacterial meningitis; the check advised for every child, even without concerns, is hearing."
+    },
+    {
+     "t": "Coordination assessment",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      31
+     ],
+     "why": "Problems with movement and coordination can follow, but the check advised for every child is hearing."
+    },
+    {
+     "t": "Memory assessment",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      31
+     ],
+     "why": "Memory problems can follow, but the check advised for every child is hearing."
+    },
+    {
+     "t": "Seizure assessment",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      31
+     ],
+     "why": "Epilepsy can follow, but the check advised for every child is hearing."
+    }
+   ],
+   "idea": "Every child diagnosed with meningitis should have a hearing assessment, even if hearing loss is not suspected."
+  }
+ ]
+}

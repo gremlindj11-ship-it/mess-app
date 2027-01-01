@@ -1,0 +1,9 @@
+row,figure,where,verdict,why
+34,24 hours,nhs-stroke-diagnosis b9.s1,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.115, below 0.15; not sent to the judge"
+54,48 hours,pmc7825668 b40.s2,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.097, below 0.15; not sent to the judge"
+72,12,pmc10079392 b31.s1,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.099, below 0.15; not sent to the judge"
+18,24 hours,pmc10196933 b70.s1,rejected,"gemini: The source refers to the duration for maintaining blood pressure levels, not the timeframe for performing specific stroke treatments."
+26,10%,wikipedia-stroke b131.s1,rejected,"gemini: The statement refers to the percentage of the total dose given as a bolus, while the source refers to the percentage of patients experiencing a benefit."
+34,24 hours,pmc7825668 b15.s2,rejected,"gemini: The source defines a TIA as lasting less than 24 hours, whereas the statement refers to a referral timeframe for specialist assessment."
+49,24 hours,pmc7825668 b42.s1,rejected,"gemini: The source sentence discusses blood pressure monitoring intervals, not the timing of aspirin administration."
+54,48 hours,pmc10889184 b46.s3,rejected,"gemini: The source discusses the timing of antiplatelet therapy in a specific trial, not the indication for decompressive hemicraniectomy."

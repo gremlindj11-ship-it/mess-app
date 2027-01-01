@@ -1,0 +1,222 @@
+{
+  "topic": "Acute limb ischaemia",
+  "shape": "emergency",
+  "writer": "claude",
+  "from": "open-access articles (CC BY)",
+  "covers": "It covers what counts as acute, the six Ps, embolism against thrombosis, first treatment, and prevention afterwards.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Blood flow to a limb falls suddenly and the limb may not survive. Getting the blood back quickly is the whole job.",
+  "idea_rows": [
+    2,
+    13
+  ],
+  "predict": {
+    "q": "Why does a leg that suddenly loses its blood supply do worse than one that narrows over years?",
+    "opts": [
+      "A sudden clot is always bigger",
+      "The nerves have already died",
+      "There is no time for new vessels to grow round the blockage"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "When flow falls slowly, new blood vessels can grow and make up for some of the loss. A sudden block leaves no time for that.",
+    "rows": [
+      21
+    ]
+  },
+  "explain": {
+    "q": "Why is a sudden block so dangerous for a limb?",
+    "check": [
+      "It cuts the flow suddenly",
+      "There is no time for new vessels to grow",
+      "So the limb is threatened quickly"
+    ],
+    "rows": [
+      2,
+      21
+    ]
+  },
+  "steps": [
+    {
+      "h": "Sudden, not slow",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 21,
+          "short": "In long-standing ischaemia, new vessels have time to grow. In a sudden block they don't, so the limb is threatened quickly."
+        },
+        {
+          "row": 3,
+          "short": "The block can be an embolus, thrombosis on a plaque, a clotted popliteal aneurysm, trauma or a clotted graft."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "It counts as acute within 14 days of symptoms starting."
+        },
+        {
+          "row": 19,
+          "short": "In chronic ischaemia, symptoms have lasted more than 2 weeks and usually much longer."
+        }
+      ]
+    },
+    {
+      "h": "The six Ps",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 4,
+          "short": "Pain, pallor, paralysis, pulse deficit, paraesthesia and poikilothermia (a cold limb)."
+        },
+        {
+          "row": 5,
+          "short": "The limb first looks marble white. Over the next hours it becomes mottled and blanches when pressed."
+        },
+        {
+          "row": 9,
+          "short": "Not sure about a pulse? Use a Doppler probe."
+        },
+        {
+          "row": 20,
+          "short": "Aortic dissection, a DVT with severe leg swelling and compartment syndrome can mimic it or cause it."
+        }
+      ]
+    },
+    {
+      "h": "Embolus or thrombosis?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Suspect an embolus if it came on suddenly and severely, with a previous embolus, signs of atrial fibrillation or a known source."
+        },
+        {
+          "row": 6,
+          "short": "Pulses missing on one side but normal on the other suggest an embolus. Missing on both sides points to atherosclerosis."
+        },
+        {
+          "row": 8,
+          "short": "In one review, duplex ultrasound is the first imaging choice."
+        },
+        {
+          "row": 22,
+          "short": "In the same field, CT or MR angiography is kept for limbs that are not immediately threatened."
+        }
+      ]
+    },
+    {
+      "h": "Can the limb be saved?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 10,
+          "short": "The Rutherford classification grades severity from skin colour, venous filling, movement and sensation. It guides the decision."
+        },
+        {
+          "row": 24,
+          "short": "Cyanosis, paralysis and stiffness together mean irreversible ischaemia, which needs urgent amputation."
+        }
+      ]
+    },
+    {
+      "h": "Get the blood back",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Urgent unfractionated heparin stops the clot spreading and protects the small vessels."
+        },
+        {
+          "row": 12,
+          "short": "Pain relief is often needed."
+        },
+        {
+          "row": 13,
+          "short": "Restore flow urgently, by surgery or endovascularly, to avoid a disabling amputation or limit its level."
+        },
+        {
+          "row": 14,
+          "short": "Operations include pulling the clot out with a balloon (Fogarty) catheter, and bypass."
+        }
+      ],
+      "more": [
+        {
+          "row": 18,
+          "short": "Even when flow is restored early, 10% to 15% die or lose the limb within 30 days."
+        }
+      ]
+    },
+    {
+      "h": "Trouble when flow returns",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 23,
+          "short": "Damaged muscle releases potassium and myoglobin into the circulation."
+        },
+        {
+          "row": 17,
+          "short": "Compartment syndrome needs a surgical fasciotomy, to prevent irreversible nerve and soft tissue damage."
+        }
+      ]
+    },
+    {
+      "h": "Stop the next one",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 15,
+          "short": "Embolus from the heart in non-valvular atrial fibrillation: consider a direct oral anticoagulant."
+        },
+        {
+          "row": 16,
+          "short": "Thrombosis on a plaque: long-term statin and antiplatelet treatment improves survival and keeps vessels open."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Pain, pallor, paralysis, pulse deficit, paraesthesia and a cold limb.",
+    "Heparin and urgent restoration of blood flow.",
+    "Afterwards, find where the clot came from and prevent the next one."
+  ],
+  "remember_rows": [
+    [
+      4
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      15,
+      16
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    },
+    {
+      "move": "sequence",
+      "step": 5
+    }
+  ],
+  "gaps": [
+    {
+      "t": "UK heparin dose"
+    },
+    {
+      "t": "How many hours there are to save the limb"
+    },
+    {
+      "t": "How fast to call a vascular surgeon"
+    },
+    {
+      "t": "When heparin is not safe"
+    }
+  ]
+}
