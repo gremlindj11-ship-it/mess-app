@@ -1,0 +1,230 @@
+{
+  "topic": "Bedside scores",
+  "shape": "comparison",
+  "writer": "claude",
+  "from": "open-access articles",
+  "covers": "It covers the 4AT, PHQ-9, GAD-7, AUDIT, CURB-65, the Glasgow Coma Scale and HAS-BLED.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "A score turns a few quick findings into one number. It only helps if you know which question the tool was built to ask.",
+  "idea_rows": [
+    2,
+    14
+  ],
+  "predict": {
+    "q": "A patient scores high on GAD-7. Is that enough to diagnose an anxiety disorder?",
+    "opts": [
+      "Yes, the score makes the diagnosis",
+      "Yes, if the score is very high",
+      "No, it needs a clinical interview or diagnostic tool too"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "GAD-7 should be used with a clinical interview or other tools designed for diagnosis, to prevent misdiagnosis.",
+    "rows": [
+      16
+    ]
+  },
+  "explain": {
+    "q": "Why should a GAD-7 score be used with a clinical interview?",
+    "check": [
+      "It is used to screen for anxiety disorders",
+      "Used with an interview or a tool designed for diagnosis, it helps prevent misdiagnosis"
+    ],
+    "rows": [
+      16
+    ]
+  },
+  "steps": [
+    {
+      "h": "Confused? 4AT",
+      "pts": [
+        {
+          "row": 8,
+          "short": "In acute hospitals, 50% to 75% of delirium is undetected or misdiagnosed."
+        },
+        {
+          "row": 9,
+          "short": "Recognising delirium can improve outcomes."
+        },
+        {
+          "row": 2,
+          "short": "The 4AT tests alertness, the AMT4, the months of the year backwards, and recent acute change or fluctuation in mental state."
+        },
+        {
+          "row": 3,
+          "short": "A 4AT score of 4 or above suggests possible delirium."
+        }
+      ],
+      "more": [
+        {
+          "row": 4,
+          "short": "A 4AT score of 1 to 3 is meant to suggest possible moderate to severe general cognitive impairment."
+        },
+        {
+          "row": 5,
+          "short": "A 4AT score of 0 is meant to suggest that delirium, moderate to severe cognitive impairment, or both are unlikely."
+        },
+        {
+          "row": 6,
+          "short": "In the 4AT, altered alertness and acute change each score 4 points, and the two cognitive items score 0 to 2 each, giving a maximum of 12."
+        },
+        {
+          "row": 7,
+          "short": "In a meta-analysis of 3702 patients, the 4AT had a sensitivity and specificity of 88% for delirium screening."
+        }
+      ]
+    },
+    {
+      "h": "Low or anxious? PHQ-9 and GAD-7",
+      "bridge": "Delirium is watched for by staff. Mood is asked about, so these tools are questionnaires.",
+      "pts": [
+        {
+          "row": 14,
+          "short": "The PHQ-9 is a short questionnaire that the patient fills in, widely used to screen for depression in primary care."
+        },
+        {
+          "row": 11,
+          "short": "Its score is the sum of the answers to nine questions, from 0 to 27."
+        },
+        {
+          "row": 16,
+          "short": "GAD-7 for anxiety should be used with a clinical interview or a tool designed for diagnosis, to prevent misdiagnosis."
+        },
+        {
+          "row": 13,
+          "short": "The best PHQ-9 cut-off points for severity may vary between settings."
+        }
+      ],
+      "more": [
+        {
+          "row": 10,
+          "short": "The Patient Health Questionnaire-9 (PHQ-9), used for depression, has nine items; the PHQ-2 and PHQ-8 are shorter versions."
+        }
+      ],
+      "table": {
+        "cap": "What the scores are taken to mean",
+        "head": [
+          "Severity",
+          "PHQ-9",
+          "GAD-7 cut-off"
+        ],
+        "rows": [
+          [
+            "Mild",
+            "5 to 9",
+            "5"
+          ],
+          [
+            "Moderate",
+            "10 to 14",
+            "10"
+          ],
+          [
+            "Moderately severe",
+            "15 to 19",
+            "(no such band)"
+          ],
+          [
+            "Severe",
+            "20 to 27",
+            "15"
+          ]
+        ],
+        "claims": [
+          12,
+          15
+        ]
+      }
+    },
+    {
+      "h": "Drinking? AUDIT",
+      "bridge": "Another questionnaire goes one step further, and matches the score to the help needed.",
+      "pts": [
+        {
+          "row": 17,
+          "short": "AUDIT-C is the first three questions of the AUDIT, about how much alcohol a person drinks."
+        },
+        {
+          "row": 18,
+          "short": "AUDIT 8 to 15: simple advice. 16 to 19: add brief counselling and monitoring. 20 to 40: refer to a specialist."
+        }
+      ]
+    },
+    {
+      "h": "Pneumonia? CURB-65",
+      "bridge": "The next score uses findings and a blood test, and it predicts risk.",
+      "pts": [
+        {
+          "row": 19,
+          "short": "CURB-65 gives 1 point each for confusion, urea above 7, respiratory rate of 30 or more, low blood pressure and age 65 or over."
+        },
+        {
+          "row": 20,
+          "short": "0 or 1 is low mortality risk, 2 is moderate, 3 is high, and 4 or 5 is very high."
+        }
+      ]
+    },
+    {
+      "h": "Conscious? Bleeding risk?",
+      "bridge": "Two more scores that you will hear on the ward.",
+      "pts": [
+        {
+          "row": 21,
+          "short": "The Glasgow Coma Scale (GCS) assesses eye opening, movement (motor) and speech (verbal) responses."
+        },
+        {
+          "row": 22,
+          "short": "Glasgow Coma Scale (GCS) scores range from 3 to 15."
+        },
+        {
+          "row": 23,
+          "short": "HAS-BLED estimates the risk of major bleeding in people with atrial fibrillation taking a vitamin K antagonist."
+        }
+      ],
+      "more": [
+        {
+          "row": 24,
+          "short": "In a study of people treated with a vitamin K antagonist for an acute venous clot, major bleeding was more common in those with a HAS-BLED score of 3 or more."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "A screening score is not a diagnosis.",
+    "A 4AT of 4 or above suggests possible delirium.",
+    "CURB-65: confusion, urea, respiratory rate, blood pressure, age 65."
+  ],
+  "remember_rows": [
+    [
+      16
+    ],
+    [
+      3
+    ],
+    [
+      19
+    ]
+  ],
+  "moves": [
+    {
+      "move": "threshold ladder",
+      "step": 2
+    },
+    {
+      "move": "spaced cards",
+      "step": 4
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The points for each GCS response"
+    },
+    {
+      "t": "What HAS-BLED scores, and what to do with a high score"
+    },
+    {
+      "t": "Wells, CHA2DS2-VASc and other scores: see their own topics"
+    }
+  ]
+}
