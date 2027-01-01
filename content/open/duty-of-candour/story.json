@@ -1,0 +1,164 @@
+{
+  "topic": "Duty of candour",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "GOV.UK and UK legislation",
+  "covers": "It covers what sets off the legal duty in England, what must be said and written, and what an apology means.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "When care goes wrong and causes harm, the law in England says that the patient must be told. It sets out when, how, and what has to be said.",
+  "idea_rows": [
+    2,
+    3,
+    8
+  ],
+  "predict": {
+    "q": "Something went wrong and a patient was harmed. The investigation has not started. Do you wait for it before you apologise?",
+    "opts": [
+      "Yes, wait until the cause is known",
+      "No, the apology comes in the first conversation",
+      "No, but only if the patient complains"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "The first notification must include an apology and all the facts known so far. The results of further enquiries follow in writing.",
+    "rows": [
+      9,
+      11
+    ]
+  },
+  "explain": {
+    "q": "Why can you apologise before you know what caused the harm?",
+    "check": [
+      "In this law, an apology is an expression of sorrow or regret about the incident",
+      "The first notification gives the facts known at the time and says what further enquiries are appropriate"
+    ],
+    "rows": [
+      9,
+      10
+    ]
+  },
+  "steps": [
+    {
+      "h": "What sets it off?",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Notifiable incident (NHS body, England): unintended or unexpected, and could cause, or appears to have caused, death, severe or moderate harm, or prolonged psychological harm."
+        },
+        {
+          "row": 5,
+          "short": "Moderate harm is significant but not permanent, and needs a moderate increase in treatment, such as an unplanned return to surgery."
+        },
+        {
+          "row": 6,
+          "short": "Severe harm is a permanent lessening of bodily, sensory, motor, physiologic or intellectual functions that is directly related to the incident."
+        },
+        {
+          "row": 4,
+          "short": "A death counts when it relates directly to the incident, rather than to the natural course of the patient's illness."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "Under the statutory duty of candour in England, prolonged psychological harm is psychological harm that has lasted, or is likely to last, for a continuous period of at least 28 days."
+        },
+        {
+          "row": 2,
+          "short": "In England, registered healthcare providers must act in an open and transparent way about the care and treatment they give."
+        }
+      ]
+    },
+    {
+      "h": "What do you say?",
+      "bridge": "Once an incident counts, the clock starts.",
+      "pts": [
+        {
+          "row": 8,
+          "short": "As soon as reasonably practicable, the provider must tell the patient, or the person acting for them, and give reasonable support."
+        },
+        {
+          "row": 9,
+          "short": "It must be in person, with a true account of all the known facts, what further enquiries are appropriate, and an apology. Keep a written record."
+        },
+        {
+          "row": 10,
+          "short": "In this law, an apology means an expression of sorrow or regret about the incident."
+        }
+      ]
+    },
+    {
+      "h": "What follows in writing?",
+      "bridge": "The law asks for more than a conversation.",
+      "pts": [
+        {
+          "row": 11,
+          "short": "The conversation must be followed by a written notification: the account given, the details and results of further enquiries, and an apology."
+        },
+        {
+          "row": 12,
+          "short": "If the person cannot be contacted or declines to speak, keep a written record of the attempts."
+        }
+      ]
+    },
+    {
+      "h": "Who do you tell if not the patient?",
+      "bridge": "Sometimes the patient is not able to have this conversation.",
+      "pts": [
+        {
+          "row": 13,
+          "short": "Tell a person lawfully acting for the patient if the patient has died, lacks capacity (16 or over), or is under 16 and not competent to decide."
+        }
+      ]
+    },
+    {
+      "h": "Why it matters",
+      "bridge": "The law asks for what patients had been asking for all along.",
+      "pts": [
+        {
+          "row": 14,
+          "short": "In a 2013 review of NHS hospital complaints, people usually wanted responsibility admitted, an apology, and reassurance that lessons will be learned."
+        },
+        {
+          "row": 15,
+          "short": "In the same 2013 review, many people said that an early acknowledgement of fault and a genuine apology would have satisfied them."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Tell them in person, as soon as you reasonably can.",
+    "The apology comes in the first conversation.",
+    "Then put it in writing."
+  ],
+  "remember_rows": [
+    [
+      8,
+      9
+    ],
+    [
+      9
+    ],
+    [
+      11
+    ]
+  ],
+  "moves": [
+    {
+      "move": "sequence",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "The professional duty of candour (GMC)"
+    },
+    {
+      "t": "Whether an apology admits legal liability"
+    },
+    {
+      "t": "Scotland, Wales and Northern Ireland"
+    }
+  ]
+}

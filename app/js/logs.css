@@ -1,0 +1,36 @@
+/* Quick logging on Placement (js/logs.js). Loaded with it. */
+#logsay{flex:1;line-height:1.3}
+.lmic{flex:none;width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:50%;background:none;color:var(--text);cursor:pointer}
+.lmic:hover{background:var(--tint)}.lmic.on{background:var(--acc);color:var(--on)}
+.lsave{min-height:42px;padding:0 22px;flex:none}.lsave[hidden]{display:none}
+.lopts{display:grid}
+.lopt{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;font-size:15px}
+.lopts .lopt{border-top:1px solid var(--line)}
+.lopt .f{width:auto;max-width:62%;min-height:40px;border-color:transparent;background-color:transparent;text-align:right;text-align-last:right;font-weight:600}
+.lopt input[type=checkbox]{width:22px;height:22px;accent-color:var(--acc);margin-right:10px}
+.lopt.ltick{justify-content:flex-start;gap:4px}
+.lsaved{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:38px}.lsaved .tlink{max-width:none;margin:0}
+.ldone .lsaved{color:var(--text)}
+.lnext{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:46px;padding:0;border:0;border-top:1px solid var(--line);background:none;color:var(--text);font:inherit;text-align:left;cursor:pointer}.lnext span{color:var(--muted);font-size:20px}
+.lprog{margin:0;list-style:none;padding:10px 12px 12px;display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;border-bottom:1px solid var(--line)}
+.lprog li{display:grid;grid-template-columns:1fr auto;gap:5px 8px;font-size:14px}.lprog span{color:var(--muted)}.lprog b{font-weight:600}
+.lprog i{grid-column:1/-1;height:4px;border-radius:2px;background:linear-gradient(var(--acc),var(--acc)) 0/calc(var(--p)*100%) 100% no-repeat var(--tint)}
+.lgoals{padding:10px 12px;border-bottom:1px solid var(--line)}.lgoals p{margin:0 0 8px}
+.lgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.lgrid label{display:grid;gap:3px;font-size:13px}.lgrid input{min-height:40px;width:100%}
+.leave{margin:10px 12px}.leave:focus{outline:0}.leave p{margin:0}.leave ul{list-style:none;margin:8px 0 12px;padding:0}.leave li{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:40px;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent)}.leave li span{min-width:0;overflow-wrap:anywhere}.leave li .tlink{flex:none;min-height:40px;padding:0 8px;color:inherit}.leave .qrow{display:flex;flex-wrap:wrap;gap:6px}
+.whobox{display:flex;justify-content:space-between;align-items:center;gap:4px 12px;flex-wrap:wrap;margin-bottom:8px}.whobox p{margin:0;overflow-wrap:anywhere}.whobox .tlink{color:inherit;min-height:36px}
+.lmic:focus-visible,.lnext:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+#logsug{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);height:44px;margin:4px 8px 0;border-top:1px solid var(--line)}#logsug[hidden]{display:none}
+#logsug button{border:0;background:none;color:var(--text);font:inherit;font-size:15px;padding:0 8px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}#logsug button+button{box-shadow:inset 1px 0 0 var(--line)}#logsug button:hover{background:var(--tint)}
+#logsug .lhead{color:var(--muted)}#logsug kbd{margin-left:6px;font:500 11px/1 inherit;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:1px 4px}
+
+.lkinds{border:0;border-top:1px solid var(--line);margin:0;padding:8px 0 10px;display:grid;grid-template-columns:repeat(auto-fill,minmax(106px,1fr));gap:0 8px}.lkinds legend{float:left;grid-column:1/-1;padding:0;font-size:15px}.lkinds label{display:flex;align-items:center;gap:8px;min-height:40px;font-size:15px}.lkinds input{width:20px;height:20px;accent-color:var(--acc);margin:0;flex:none}
+#logsug button:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
+/* The 23 practical skills (js/skills.js): one row, and the list under it when tapped. */
+.skills{border-bottom:1px solid var(--line)}
+.sklist{padding:0 12px 14px}.sklist p{margin:0 0 4px}.sklist h3{margin:16px 0 2px;font-size:14px;font-weight:600;color:var(--muted)}.sklist ul{list-style:none;margin:0 0 10px;padding:0}.sklist li{display:flex;align-items:center;border-top:1px solid var(--line)}
+.sktick{flex:1;min-width:0;display:flex;align-items:center;gap:12px;min-height:50px;padding:4px 0;border:0;background:none;color:var(--text);font:inherit;text-align:left;cursor:pointer}.sktick i{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--line);color:var(--on)}.sktick[aria-checked=true] i{background:var(--acc);box-shadow:none}.sktick small{display:block;font-size:13px;color:var(--muted)}
+.sklog{flex:none;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:none;color:var(--muted);cursor:pointer}.sklog:hover{background:var(--tint);color:var(--text)}
+.sktick:focus-visible,.sklog:focus-visible{outline:2px solid var(--acc);outline-offset:-2px;border-radius:8px}
+#logsay{min-width:0}
+.skask{display:flex;align-items:center;gap:4px;margin:4px 0 12px}.skask p{flex:1;min-width:0;margin:0;line-height:1.45}.skask .ib{flex:none;display:grid;place-items:center;width:44px;height:44px;color:var(--text)}

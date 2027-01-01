@@ -1,0 +1,336 @@
+{
+ "writer": "claude",
+ "id": "breath1",
+ "title": "Breathlessness",
+ "n": 0,
+ "who": {
+  "name": "Sana Khan",
+  "dob": "3 December 1997",
+  "age": 29,
+  "job": "primary school teacher"
+ },
+ "door": "You are a foundation doctor in A&E. Sana Khan, 29, has come in feeling breathless.",
+ "first": "I can't catch my breath, and it hurts when I breathe in.",
+ "hold": "Don't mention the sore calf, the flight or the pill unless they ask about your legs, travel or medicines.",
+ "hx": [
+  [
+   "The breathing",
+   [
+    [
+     "when",
+     "When did it start?",
+     "Yesterday afternoon, while I was marking."
+    ],
+    [
+     "onset",
+     "Did it come on suddenly?",
+     "Yes, within a few minutes. I was fine at lunch.",
+     "Difficulty breathing that comes on suddenly is a symptom of a clot in the lung.",
+     "pulmonary-embolism 6"
+    ],
+    [
+     "et",
+     "What can you manage now? What is normal for you?",
+     "I get breathless walking to the toilet. I normally run twice a week."
+    ],
+    [
+     "rest",
+     "Are you breathless sitting still or lying down?",
+     "A little when I sit still. It's no worse lying flat."
+    ],
+    [
+     "wheeze",
+     "Any wheeze, or asthma?",
+     "No wheeze. I have never had asthma."
+    ]
+   ]
+  ],
+  [
+   "The chest",
+   [
+    [
+     "cp",
+     "Where is the pain?",
+     "On the right side, low down. It started at the same time."
+    ],
+    [
+     "char",
+     "What is it like?",
+     "Sharp, and only when I breathe in or cough. About 6 out of 10.",
+     "Chest pain that is worse on breathing in is a symptom of a clot in the lung.",
+     "pulmonary-embolism 6"
+    ],
+    [
+     "rad",
+     "Does it go anywhere?",
+     "No."
+    ],
+    [
+     "haem",
+     "Coughing up blood? Any cough or phlegm?",
+     "No blood. A slight dry cough, no phlegm.",
+     "Coughing up blood is a symptom of a clot in the lung.",
+     "pulmonary-embolism 6"
+    ],
+    [
+     "palp",
+     "Heart racing?",
+     "Yes, my watch says 110 and I'm only sitting here.",
+     "A very fast heartbeat with these symptoms needs 999 or A&E.",
+     "pulmonary-embolism 8"
+    ],
+    [
+     "syn",
+     "Dizzy, or passed out?",
+     "A bit lightheaded on the stairs. I have not passed out.",
+     "Passing out needs 999 or A&E, because it can be a sign of a clot in the lung.",
+     "pulmonary-embolism 8"
+    ],
+    [
+     "fever",
+     "Any fever or shivering?",
+     "No, neither.",
+     "Breathlessness and chest pain with a fever could be pneumonia.",
+     "pneumonia 7"
+    ]
+   ]
+  ],
+  [
+   "Clot risks",
+   [
+    [
+     "leg",
+     "Any pain or swelling in your legs?",
+     "My left calf has been sore since the weekend, and it looks a bit bigger. I thought I'd pulled it running.",
+     "Pain and swelling in one calf are symptoms of a clot in the leg.",
+     "pulmonary-embolism 7; deep-vein-thrombosis 5"
+    ],
+    [
+     "trav",
+     "Any long journeys?",
+     "I flew back from Australia five days ago. I slept most of the way.",
+     "Sitting still for a long time on a journey can raise the risk of a clot.",
+     "pulmonary-embolism 62"
+    ],
+    [
+     "surg",
+     "Any operations, illness or time in bed?",
+     "No, nothing like that."
+    ],
+    [
+     "prev",
+     "Ever had a clot?",
+     "No.",
+     "A previous clot in the leg makes another one more likely.",
+     "deep-vein-thrombosis 12"
+    ],
+    [
+     "ca",
+     "Any cancer, or unexpected weight loss?",
+     "No.",
+     "Cancer makes a clot more likely.",
+     "deep-vein-thrombosis 12"
+    ],
+    [
+     "preg",
+     "Could you be pregnant?",
+     "I don't think so. My last period was two weeks ago and it was normal. I haven't missed any pills.",
+     "Clots are a risk in pregnancy, and some anticoagulants should not be used in it.",
+     "venous-thromboembolism-in-pregnancy 3; venous-thromboembolism-in-pregnancy 22"
+    ]
+   ]
+  ],
+  [
+   "Past medical history",
+   [
+    [
+     "pmh",
+     "Any medical conditions?",
+     "None. I have never been in hospital."
+    ],
+    [
+     "mig",
+     "Do you get migraines?",
+     "No.",
+     "The combined pill should not be used by women who have migraine with aura, because it adds to the risk of stroke.",
+     "migraine 45"
+    ],
+    [
+     "bleed",
+     "Ulcers, bleeding problems or heavy periods?",
+     "No.",
+     "She may need an anticoagulant. Bleeding is the main side effect of warfarin, for example, so ask about it first.",
+     "pulmonary-embolism 44; warfarin 7"
+    ]
+   ]
+  ],
+  [
+   "Medicines and allergies",
+   [
+    [
+     "pill",
+     "Regular medicines? Any contraception?",
+     "Just the combined pill. I have taken it for six years.",
+     "The combined pill makes a clot more likely.",
+     "deep-vein-thrombosis 12; pulmonary-embolism 19"
+    ],
+    [
+     "otc",
+     "Anything over the counter?",
+     "Ibuprofen once last night. It took the edge off."
+    ],
+    [
+     "all",
+     "Allergies?",
+     "None."
+    ]
+   ]
+  ],
+  [
+   "Family history",
+   [
+    [
+     "fh",
+     "Any clots in the family?",
+     "My mum had a clot in her leg when she was 40, after a knee operation.",
+     "Some conditions that make blood clot too easily can be inherited. Knee surgery can also raise the risk by itself.",
+     "pulmonary-embolism 20; pulmonary-embolism 16"
+    ]
+   ]
+  ],
+  [
+   "Social history",
+   [
+    [
+     "smoke",
+     "Smoking or vaping?",
+     "About five cigarettes a day."
+    ],
+    [
+     "etoh",
+     "Alcohol and drugs?",
+     "A glass of wine now and then. No drugs."
+    ],
+    [
+     "home",
+     "Home and work?",
+     "I live with my boyfriend in a second-floor flat. I teach Year 3."
+    ]
+   ]
+  ],
+  [
+   "Ideas, concerns, expectations",
+   [
+    [
+     "idea",
+     "What do you think it is?",
+     "I hoped it was a pulled muscle."
+    ],
+    [
+     "conc",
+     "What worries you most?",
+     "That it's a clot, like my mum's. I read about clots and the pill last night."
+    ],
+    [
+     "exp",
+     "What were you hoping for?",
+     "To know what is wrong, and whether to keep taking the pill."
+    ]
+   ]
+  ]
+ ],
+ "asks": "Is this because of my pill?",
+ "dx": "A clot in the lung (PE), probably from a clot in the left leg (DVT)",
+ "present": "Sana is a 29-year-old teacher with sudden breathlessness and sharp right-sided chest pain on breathing in since yesterday. She is now breathless walking to the toilet, and has a fast heartbeat and some lightheadedness. She has not passed out, coughed up blood or had a fever. Her left calf has been sore and swollen since the weekend. She flew back from Australia five days ago and has taken the combined pill for six years. Her mother had a DVT at 40 after knee surgery. She smokes five a day, has no allergies and has no history of bleeding. She is worried about a clot. I am most concerned about a pulmonary embolism.",
+ "ddx": [
+  [
+   "Pulmonary embolism",
+   "Sudden breathlessness, pain on breathing in, a swollen calf, a long flight, the combined pill",
+   "Nothing here rules it out",
+   "pulmonary-embolism 6; pulmonary-embolism 7; pulmonary-embolism 62; deep-vein-thrombosis 12"
+  ],
+  [
+   "Pneumonia",
+   "Breathlessness, a cough and chest pain",
+   "No fever or phlegm, it came on in minutes, and it would not explain the calf",
+   "pneumonia 7"
+  ],
+  [
+   "Pericarditis",
+   "Sharp chest pain that is worse on breathing in",
+   "The pain is on the right and no worse lying flat, and there was no recent viral illness",
+   "pericarditis 4; pericarditis 6"
+  ]
+ ],
+ "qs": [
+  [
+   "What would you do now?",
+   [
+    [
+     "Treat it as an emergency. Do a full set of observations, including oxygen level, breathing rate, pulse and blood pressure, and get senior help early.",
+     "pulmonary-embolism 3; pulmonary-embolism 63"
+    ],
+    [
+     "Examine her chest and both legs, looking for swelling, heat and a change in skin colour.",
+     "pulmonary-embolism 7"
+    ],
+    [
+     "Do an ECG, because chest pain can also come from the heart. Send blood tests including kidney function, because contrast for a CT scan can cause acute kidney injury.",
+     "acute-coronary-syndrome 3; acute-coronary-syndrome 14; acute-kidney-injury 3; acute-kidney-injury 8"
+    ],
+    [
+     "Do a pregnancy test, even though she thinks it is unlikely. Direct oral anticoagulants should not be used in pregnancy.",
+     "venous-thromboembolism-in-pregnancy 22"
+    ]
+   ]
+  ],
+  [
+   "How would you confirm it?",
+   [
+    [
+     "Work out how likely a PE is before testing (the pre-test probability).",
+     "pulmonary-embolism 11"
+    ],
+    [
+     "She is likely to have one, so she needs a CT scan of the lung arteries (CTPA). A normal D-dimer would not be enough. For a leg clot, it rules one out only when the chance is low or moderate.",
+     "pulmonary-embolism 11; pulmonary-embolism 36; pulmonary-embolism 37; deep-vein-thrombosis 24"
+    ]
+   ]
+  ],
+  [
+   "How is it treated?",
+   [
+    [
+     "An anticoagulant. In hospital, the first dose may be given before the test results are back.",
+     "pulmonary-embolism 44"
+    ],
+    [
+     "It stops the clot getting bigger and stops new clots forming.",
+     "pulmonary-embolism 44"
+    ],
+    [
+     "If her circulation is unstable she is high-risk. She needs organ support and urgent treatment to reopen the artery, such as thrombolysis.",
+     "pulmonary-embolism 42; pulmonary-embolism 65"
+    ]
+   ]
+  ],
+  [
+   "What would you tell her about the pill?",
+   [
+    [
+     "Tell her honestly that the combined pill makes clots more likely, and that the flight may have added to it. It is not her fault.",
+     "deep-vein-thrombosis 12; pulmonary-embolism 62"
+    ],
+    [
+     "Go over her contraception with her before she goes home. Options without oestrogen include a progestogen-only pill, the implant and the hormonal coil.",
+     "contraception 20"
+    ]
+   ]
+  ]
+ ],
+ "act": [
+  "Short sentences. Stop for a breath halfway through the long ones.",
+  "She answers in her teacher voice, even now.",
+  "She has 28 books to mark, and mentions it twice."
+ ]
+}
