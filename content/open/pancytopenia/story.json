@@ -1,0 +1,240 @@
+{
+  "topic": "Pancytopenia",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers the ways all three blood cell lines can fall, medicines and other causes, the smear and marrow tests, fever with a low neutrophil count, and first treatment of aplastic anaemia.",
+  "not_covered": "The gaps list UK count cut-offs, platelet transfusion thresholds, inherited marrow failure and survival.",
+  "idea": "All three cell lines are low. Either the marrow has stopped making them, or something destroys or traps them afterwards, and looking at the marrow helps tell which.",
+  "idea_rows": [
+    3,
+    4
+  ],
+  "predict": {
+    "q": "Red cells, white cells and platelets are all low. Is it bound to be cancer?",
+    "opts": [
+      "Yes, it means leukaemia",
+      "No, some causes can be reversed",
+      "Yes, unless they are on chemotherapy"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "Pancytopenia can be the first sign of a reversible condition such as infection or megaloblastic anaemia.",
+    "rows": [
+      6
+    ]
+  },
+  "explain": {
+    "q": "Someone has a low count in all three cell lines. What do you ask, what do you send, and what can't wait?",
+    "check": [
+      "Fever with low neutrophils needs rapid antibiotics",
+      "Ask about drugs such as methotrexate",
+      "Send a blood film, and check vitamin B12 before giving folic acid"
+    ],
+    "rows": [
+      22,
+      10,
+      13,
+      29
+    ]
+  },
+  "steps": [
+    {
+      "h": "What can't wait?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 30,
+          "short": "Fever with low neutrophils: take cultures, then give broad-spectrum antibiotics without delay."
+        },
+        {
+          "row": 11,
+          "short": "On methotrexate with mouth ulcers or gut bleeding? Too much of it does this."
+        },
+        {
+          "row": 12,
+          "short": "Never miss methotrexate given with co-trimoxazole, which contains trimethoprim. It is one of the most dangerous interactions."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "Patients with febrile neutropenia need rapid empirical antibiotics."
+        },
+        {
+          "row": 23,
+          "short": "Broad-spectrum antibiotics should be given within 60 minutes of identifying febrile neutropenia, with cultures taken first."
+        }
+      ]
+    },
+    {
+      "h": "How do you find the cause?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 13,
+          "short": "A full work-up includes blood tests and a blood film."
+        },
+        {
+          "row": 10,
+          "short": "Go through the drugs: cyclophosphamide, azathioprine, valproate and methotrexate have all caused it."
+        },
+        {
+          "row": 18,
+          "short": "If you suspect the marrow is failing, take both an aspirate and a biopsy."
+        },
+        {
+          "row": 4,
+          "short": "An empty marrow means the cells aren't being made. A full or normal one suggests they are lost after leaving it."
+        },
+        {
+          "row": 17,
+          "short": "Acute myeloid leukaemia: infection, anaemia, bruising or bleeding. The film may show blasts."
+        },
+        {
+          "row": 20,
+          "short": "A full marrow can also be cancer, or a macrocytic anaemia such as low vitamin B12."
+        }
+      ],
+      "more": [
+        {
+          "row": 19,
+          "short": "Megakaryocytes are often reduced or absent in aplastic anaemia, but small or aberrant in myelodysplastic syndrome."
+        },
+        {
+          "row": 21,
+          "short": "The work-up of aplastic anaemia should include a search for PNH (paroxysmal nocturnal haemoglobinuria) clones."
+        }
+      ]
+    },
+    {
+      "h": "How do all three fall at once?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 3,
+          "short": "The marrow is suppressed, makes faulty cells, or the cells are destroyed or trapped."
+        },
+        {
+          "row": 6,
+          "short": "It can be reversible, as in infection or megaloblastic anaemia."
+        },
+        {
+          "row": 32,
+          "short": "Low vitamin B12 can do it, and can be hard to tell from other causes of marrow failure."
+        },
+        {
+          "row": 14,
+          "short": "Aplastic anaemia: an empty marrow, without extra blasts or scarring."
+        },
+        {
+          "row": 15,
+          "short": "In aplastic anaemia, T cells destroy the marrow's stem cells."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Pancytopenia means fewer red cells, white cells and platelets than normal in the blood."
+        },
+        {
+          "row": 5,
+          "short": "Malignant causes are predominant in the West."
+        },
+        {
+          "row": 9,
+          "short": "In a study of pancytopenia, decompensated chronic liver disease was the most common cause of hypersplenism."
+        },
+        {
+          "row": 16,
+          "short": "The clinical picture of aplastic anaemia is dominated by symptoms and signs of the low blood counts, and many medicines have been linked to it."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Low vitamin B12 or folate: replace it. Vitamin B12 is usually injected at first."
+        },
+        {
+          "row": 29,
+          "short": "Always check vitamin B12 before giving folic acid, which can hide the deficiency while nerves are harmed."
+        },
+        {
+          "row": 25,
+          "short": "In aplastic anaemia, transfuse red cells for symptoms, not to reach a set number."
+        },
+        {
+          "row": 24,
+          "short": "Steroids are not recommended while aplastic anaemia is being worked out."
+        },
+        {
+          "row": 26,
+          "short": "Severe aplastic anaemia in the young: a transplant from a matched relative."
+        },
+        {
+          "row": 28,
+          "short": "After immunosuppression for it, they need lifelong monitoring."
+        }
+      ],
+      "more": [
+        {
+          "row": 27,
+          "short": "First line in all subjects > 60 years, and in paediatric patients and young adults with no identical HLA donor or not eligible for transplant."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Low white blood cell count",
+          "url": "https://www.nhs.uk/conditions/low-white-blood-cell-count/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Fever with low neutrophils needs rapid antibiotics.",
+    "Check vitamin B12 before giving folic acid.",
+    "Not all pancytopenia is cancer: some causes are reversible."
+  ],
+  "remember_rows": [
+    [
+      22
+    ],
+    [
+      29
+    ],
+    [
+      6
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Exact count cut-offs used in the UK"
+    },
+    {
+      "t": "When platelets should be transfused"
+    },
+    {
+      "t": "Inherited marrow failure, such as Fanconi anaemia"
+    },
+    {
+      "t": "How long recovery takes after a medicine is stopped"
+    },
+    {
+      "t": "Methotrexate toxicity: when to stop the drug and who to call, see methotrexate"
+    },
+    {
+      "t": "Blasts on the film: calling haematology the same day"
+    }
+  ],
+  "trim": true
+}

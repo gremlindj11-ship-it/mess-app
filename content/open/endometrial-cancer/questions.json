@@ -1,0 +1,331 @@
+{
+ "topic": "Endometrial cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "endoca-sba-unclear",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Getting an answer",
+   "stem": "A 63-year-old woman has had vaginal bleeding on and off for four months, 11 years after her last period. She has an outpatient endometrial biopsy. The report says the result is inconclusive, so womb cancer has been neither found nor ruled out. Her cervix and vagina look normal.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Hysteroscopy with directed biopsy",
+     "role": "key",
+     "rows": [
+      27,
+      26
+     ]
+    },
+    {
+     "t": "The same blind biopsy again",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "A fair guess, but a biopsy can miss a small or focal cancer, and a second blind one could miss it again. Hysteroscopy lets the biopsy be aimed at the abnormal area."
+    },
+    {
+     "t": "Transvaginal scan, then review",
+     "role": "elsewhere",
+     "rows": [
+      24,
+      27
+     ],
+     "why": "Ultrasound is the most common follow-up test, but it is not specific for womb cancer, so she would still need a biopsy. Hysteroscopy can aim it."
+    },
+    {
+     "t": "MRI scan of the pelvis",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "MRI helps to plan surgery once cancer is found. She has no diagnosis yet."
+    },
+    {
+     "t": "Reassurance, as no cancer was found",
+     "role": "do not",
+     "rows": [
+      26,
+      27
+     ],
+     "why": "An inconclusive biopsy does not rule cancer out, and a biopsy can miss small areas of it."
+    }
+   ],
+   "idea": "Her biopsy could not say either way. A biopsy can also miss a small or focal cancer. When the result is inconclusive, hysteroscopy with directed biopsy can make things clearer by targeting the abnormal areas."
+  },
+  {
+   "id": "endoca-sba-single",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Bleeding is the clue",
+   "stem": "A 59-year-old woman mentions one episode of light vaginal spotting last week. Her last period was eight years ago. She takes no hormones and feels well. She thinks it was a one-off and would rather leave it. Abdominal and speculum examination are normal.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "She needs investigation for cancer now",
+     "role": "key",
+     "rows": [
+      17,
+      21
+     ]
+    },
+    {
+     "t": "Investigate only if it happens again",
+     "role": "do not",
+     "rows": [
+      17
+     ],
+     "why": "Even a single episode of bleeding after the menopause should prompt diagnostic evaluation."
+    },
+    {
+     "t": "No action, as a normal examination excludes cancer",
+     "role": "do not",
+     "rows": [
+      17,
+      23
+     ],
+     "why": "Tests for womb cancer include a scan, hysteroscopy and biopsy; the bleeding still needs evaluation."
+    },
+    {
+     "t": "Treat as vaginal atrophy without any tests",
+     "role": "do not",
+     "rows": [
+      19,
+      17
+     ],
+     "why": "Atrophy is the most common cause, but the bleeding needs evaluation first."
+    },
+    {
+     "t": "Wait three months, since most causes are benign",
+     "role": "do not",
+     "rows": [
+      18,
+      21
+     ],
+     "why": "Most causes are benign, but the bleeding is a red flag and should be checked without waiting."
+    }
+   ],
+   "idea": "Any bleeding after the menopause may be a sign of endometrial cancer, and even a single episode should prompt diagnostic evaluation."
+  },
+  {
+   "id": "endoca-sba-atypia",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Before it is cancer",
+   "stem": "A 57-year-old woman has a biopsy for postmenopausal bleeding. It shows endometrial hyperplasia with cellular atypia and no invasive cancer. Her last period was five years ago. She has two adult children, takes no regular medicines and is fit for an operation.",
+   "task": "Which management should be recommended?",
+   "options": [
+    {
+     "t": "Hysterectomy",
+     "role": "key",
+     "rows": [
+      40
+     ]
+    },
+    {
+     "t": "Progestogen with close follow-up",
+     "role": "elsewhere",
+     "rows": [
+      41,
+      40
+     ],
+     "why": "The closest one. It can be considered if surgery is not an option or a woman wants to keep her fertility. She is fit and has completed her family."
+    },
+    {
+     "t": "Repeat biopsy in six months",
+     "role": "do not",
+     "rows": [
+      40,
+      26
+     ],
+     "why": "Cancer may already be present alongside atypia, and a biopsy can miss it."
+    },
+    {
+     "t": "Pelvic radiotherapy",
+     "role": "elsewhere",
+     "rows": [
+      34,
+      40
+     ],
+     "why": "This is a treatment for womb cancer. Her biopsy shows atypical hyperplasia."
+    },
+    {
+     "t": "Hysteroscopic removal of the area",
+     "role": "elsewhere",
+     "rows": [
+      40
+     ],
+     "why": "The risk of progression, or of cancer already being there, is high, so hysterectomy is recommended for most patients."
+    }
+   ],
+   "idea": "Her biopsy shows atypia, she is past the menopause, has completed her family and is fit for surgery. With atypia there is a high risk that it progresses, or that cancer is already there. So hysterectomy is recommended for most patients, especially after the menopause."
+  },
+  {
+   "id": "endoca-sba-hrt",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Not only oestrogen",
+   "stem": "A 52-year-old woman wants hormone replacement therapy for hot flushes. She has a uterus and no unexplained bleeding. A friend, who has had a hysterectomy, takes oestrogen alone and has recommended it. She asks whether she could safely use the same treatment.",
+   "task": "What is the most appropriate explanation?",
+   "options": [
+    {
+     "t": "She should also take a progestogen",
+     "role": "key",
+     "rows": [
+      13
+     ]
+    },
+    {
+     "t": "Oestrogen alone is suitable for both of them",
+     "role": "do not",
+     "rows": [
+      13
+     ],
+     "why": "Unopposed oestrogen raises the risk of hyperplasia and endometrial cancer in women with a uterus."
+    },
+    {
+     "t": "All hormone replacement therapy is ruled out for her",
+     "role": "do not",
+     "rows": [
+      13,
+      9
+     ],
+     "why": "Some types raise the risk of womb cancer; combining oestrogen with a progestogen is what matters here."
+    },
+    {
+     "t": "Tamoxifen should be added to protect her womb",
+     "role": "do not",
+     "rows": [
+      12,
+      13
+     ],
+     "why": "Tamoxifen has oestrogenic effects on the endometrium and raises the risk of cancer."
+    },
+    {
+     "t": "Regular ultrasound makes oestrogen alone safe",
+     "role": "do not",
+     "rows": [
+      24,
+      13
+     ],
+     "why": "Ultrasound has a low specificity for endometrial cancer and does not balance the oestrogen."
+    }
+   ],
+   "idea": "Oestrogen therapy in women with a uterus should always be combined with a progestogen, because unopposed oestrogen raises the risk of endometrial cancer."
+  },
+  {
+   "id": "endoca-sba-obesity",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "Oestrogen without a brake",
+   "stem": "A 66-year-old woman is diagnosed with low-grade endometrioid endometrial cancer. Her body mass index is 41 kg/m². She has never used hormone replacement therapy, and her last period was 14 years ago. She asks how her weight could have contributed.",
+   "task": "Which mechanism best explains the link?",
+   "options": [
+    {
+     "t": "Fat tissue converts androgens to oestrogens",
+     "role": "key",
+     "rows": [
+      7,
+      5
+     ]
+    },
+    {
+     "t": "The ovaries begin releasing eggs again",
+     "role": "do not",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "It is lack of ovulation, not extra ovulation, that leaves oestrogen unopposed."
+    },
+    {
+     "t": "The corpus luteum makes excess progesterone",
+     "role": "do not",
+     "rows": [
+      6,
+      7
+     ],
+     "why": "Progesterone balances oestrogen; the problem is its absence."
+    },
+    {
+     "t": "The endometrium becomes atrophic and thin",
+     "role": "elsewhere",
+     "rows": [
+      4,
+      7
+     ],
+     "why": "Atrophic endometrium is the setting for type II cancer, which is high grade."
+    },
+    {
+     "t": "Weight brings on an earlier menopause",
+     "role": "do not",
+     "rows": [
+      7
+     ],
+     "why": "The link is aromatase in fat tissue converting more androgens to oestrogens, which progesterone does not balance after the menopause."
+    }
+   ],
+   "idea": "In obesity, aromatase in fat tissue converts more androgens to oestrogens, and this unopposed oestrogen promotes endometrial cancer."
+  },
+  {
+   "id": "endoca-sba-type2",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Not only oestrogen",
+   "stem": "A 78-year-old slim woman has bleeding 26 years after her last period. Biopsy shows a high-grade serous cancer of the womb lining, and the surrounding endometrium is atrophic. Imaging suggests spread beyond the uterus. She has never taken hormones.",
+   "task": "Which feature is her tumour most likely to have?",
+   "options": [
+    {
+     "t": "Abnormal p53",
+     "role": "key",
+     "rows": [
+      45,
+      4
+     ]
+    },
+    {
+     "t": "A POLE mutation",
+     "role": "elsewhere",
+     "rows": [
+      44,
+      45
+     ],
+     "why": "A fair guess, as these tumours can look high grade too, but they have excellent outcomes. Serous tumours are associated with abnormal p53."
+    },
+    {
+     "t": "Dependence on oestrogen",
+     "role": "elsewhere",
+     "rows": [
+      3,
+      4
+     ],
+     "why": "This is type I: low grade, on a background of hyperplasia. Hers is high grade on an atrophic lining."
+    },
+    {
+     "t": "An origin in hyperplasia",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      4
+     ],
+     "why": "Hyperplasia comes before endometrioid cancer. Hers is serous, and the lining around it is atrophic."
+    },
+    {
+     "t": "A link to Lynch syndrome",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      45
+     ],
+     "why": "In Lynch syndrome, endometrial cancer is diagnosed at a younger age. She is 78."
+    }
+   ],
+   "idea": "Her cancer is high grade and serous, on an atrophic lining, and may have spread. In the traditional model that is a type II tumour, which does not depend on oestrogen. The p53-abnormal subtype is the one associated with serous tumours and a poor prognosis."
+  }
+ ]
+}
