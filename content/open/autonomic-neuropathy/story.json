@@ -1,0 +1,172 @@
+{
+  "topic": "Autonomic neuropathy",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "open-access articles (CC BY)",
+  "covers": "It covers what autonomic neuropathy affects, the fall in blood pressure on standing, the heart, bedside tests and what helps.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Autonomic nerves serve the heart, gut, bladder, sexual function and sweating, so damage to them can show in any of these. Diabetes is the cause this story follows most.",
+  "idea_rows": [
+    2,
+    3
+  ],
+  "predict": {
+    "q": "What can be the first and only sign of cardiac autonomic neuropathy?",
+    "opts": [
+      "Fainting on standing",
+      "Crushing chest pain",
+      "Less change in heart rate with deep breathing"
+    ],
+    "a": 2,
+    "step": 1,
+    "why": "It may start without symptoms, the only sign being less change in heart rate with deep breathing.",
+    "rows": [
+      8
+    ]
+  },
+  "explain": {
+    "q": "Why can cardiac autonomic neuropathy go unnoticed?",
+    "check": [
+      "It may start without symptoms",
+      "The only sign can be less change in heart rate with deep breathing",
+      "Heart ischaemia can be silent"
+    ],
+    "rows": [
+      8,
+      14
+    ]
+  },
+  "steps": [
+    {
+      "h": "What stops working?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Diabetic autonomic neuropathy typically appears late in diabetes."
+        },
+        {
+          "row": 3,
+          "short": "It can affect the heart and circulation, gut, bladder, sexual function and sweating, causing low blood pressure on standing, abnormal bowel movement, a weakly emptying bladder, erectile dysfunction and abnormal sweating."
+        },
+        {
+          "row": 4,
+          "short": "In multiple system atrophy, with widespread autonomic failure, a key feature is a blood pressure drop on standing."
+        }
+      ]
+    },
+    {
+      "h": "The silent heart",
+      "section": "Presentation",
+      "bridge": "The heart is one of the organs affected, and it may start without symptoms.",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Cardiac autonomic neuropathy may start without symptoms, the only sign being less change in heart rate with deep breathing."
+        },
+        {
+          "row": 14,
+          "short": "Silent heart ischaemia was found in 20% of people with it, against 10% without, in a pooled analysis of 12 studies."
+        },
+        {
+          "row": 6,
+          "short": "Established risk factors in diabetes: poor glucose control and having had diabetes for longer."
+        }
+      ],
+      "more": [
+        {
+          "row": 7,
+          "short": "High blood pressure, obesity, high lipids and smoking are also implicated."
+        }
+      ]
+    },
+    {
+      "h": "Why do they feel faint standing up?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 9,
+          "short": "In advanced cardiac autonomic neuropathy, blood pressure falls on standing and, when it causes symptoms, leads to dizziness, light-headedness or even fainting."
+        },
+        {
+          "row": 10,
+          "short": "Orthostatic hypotension is a fall of at least 20 mmHg systolic or at least 10 mmHg diastolic within 3 minutes of standing."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "In multiple system atrophy, vessels do not tighten enough on standing, so blood collects in the legs."
+        }
+      ]
+    },
+    {
+      "h": "Test it at the bedside",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Bedside tests measure the heart rate response to deep breathing, to standing and to the Valsalva manoeuvre."
+        },
+        {
+          "row": 12,
+          "short": "First it is important to rule out idiopathic orthostatic hypotension, syncope and postural orthostatic tachycardia syndrome."
+        }
+      ]
+    },
+    {
+      "h": "What helps?",
+      "section": "Management",
+      "bridge": "Poor glucose control is a risk factor for cardiac autonomic neuropathy.",
+      "pts": [
+        {
+          "row": 13,
+          "short": "In a trial in type 1 diabetes, tight glucose control lowered the development of cardiac autonomic neuropathy by 45%."
+        },
+        {
+          "row": 16,
+          "short": "In neurogenic orthostatic hypotension, waist-high compression stockings and abdominal binders increase the blood returning to the circulation."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Cardiac autonomic neuropathy may start with no symptoms.",
+    "Dizziness on standing in long-standing diabetes: think of the autonomic nerves.",
+    "Heart ischaemia can be silent in cardiac autonomic neuropathy."
+  ],
+  "remember_rows": [
+    [
+      8
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      14
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    },
+    {
+      "move": "illness script",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Medicines for low blood pressure on standing, and which are licensed in the UK"
+    },
+    {
+      "t": "Everyday advice for low blood pressure on standing: the one source is a US review, and one part of its advice needs a UK check"
+    },
+    {
+      "t": "Slow stomach emptying (gastroparesis)"
+    }
+  ]
+}

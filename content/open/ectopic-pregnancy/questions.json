@@ -1,0 +1,330 @@
+{
+ "topic": "Ectopic pregnancy",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "ectopic-sba-rupture",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Surgery",
+   "stem": "A 29-year-old woman collapses after an hour of sudden, severe lower abdominal pain. She also has pain in her shoulder tip. She is pale, with a pulse of 132 beats per minute and a blood pressure of 78/46 mmHg. A pregnancy test is positive. Bedside ultrasound shows an empty uterus and fluid in Morison's pouch. Fluid resuscitation is under way.",
+   "task": "What is the most appropriate definitive treatment?",
+   "options": [
+    {
+     "t": "Emergency laparotomy",
+     "role": "key",
+     "rows": [
+      14,
+      31,
+      8
+     ]
+    },
+    {
+     "t": "Laparoscopy once her pressure is normal",
+     "role": "do not",
+     "rows": [
+      14,
+      31
+     ],
+     "why": "A fair guess, as keyhole surgery sounds gentler. But she is bleeding from a ruptured tube, and surgery to stop it is an emergency."
+    },
+    {
+     "t": "Formal transvaginal ultrasound first",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      31
+     ],
+     "why": "This is the usual test for ectopic pregnancy, but the fluid in Morison's pouch already suggests rupture."
+    },
+    {
+     "t": "CT of the abdomen and pelvis first",
+     "role": "do not",
+     "rows": [
+      31,
+      14
+     ],
+     "why": "The bedside scan already suggests rupture. Another scan would delay the surgery that stops the bleeding."
+    },
+    {
+     "t": "Transfusion, then close observation",
+     "role": "do not",
+     "rows": [
+      14
+     ],
+     "why": "Replacing blood does not stop the bleeding. A ruptured tube needs emergency surgery."
+    }
+   ],
+   "idea": "She has a positive test, an empty uterus, fluid in Morison's pouch and a blood pressure of 78/46. Fluid there suggests a ruptured ectopic, and collapse with severe pain and pallor fits that. A ruptured tube needs emergency surgery through a larger cut, a laparotomy, to stop the bleeding."
+  },
+  {
+   "id": "ectopic-sba-expectant",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Watch it, or methotrexate",
+   "stem": "A 32-year-old woman had light vaginal spotting last week and now has no symptoms. She is about 6 weeks pregnant. Pulse and blood pressure are normal. Transvaginal ultrasound shows a very small ectopic pregnancy in the left tube with no heartbeat and no free fluid. Her serum hCG is low and has fallen on two repeat tests. She can attend for follow-up.",
+   "task": "What is the most appropriate plan?",
+   "options": [
+    {
+     "t": "Expectant management",
+     "role": "key",
+     "rows": [
+      12
+     ]
+    },
+    {
+     "t": "Intramuscular methotrexate",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      12
+     ],
+     "why": "The closest one. It is for an ectopic found early when monitoring is not suitable, and she is suitable: no symptoms, a very small ectopic and able to attend."
+    },
+    {
+     "t": "Laparoscopic salpingectomy",
+     "role": "elsewhere",
+     "rows": [
+      12
+     ],
+     "why": "An operation can be avoided here. With no symptoms and a very small ectopic, close monitoring may be all she needs."
+    },
+    {
+     "t": "Laparoscopy to confirm the diagnosis",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      12
+     ],
+     "why": "Ectopic pregnancy is usually diagnosed on transvaginal ultrasound, and hers has already been seen."
+    },
+    {
+     "t": "Discharge, as the hCG is falling",
+     "role": "do not",
+     "rows": [
+      12
+     ],
+     "why": "She may need no treatment, but she does need close monitoring."
+    }
+   ],
+   "idea": "She has no symptoms now, the ectopic is very small and her hCG is falling by itself. With no or mild symptoms and a very small ectopic, close monitoring may be all that is needed, because there is a good chance it will resolve. She can attend for that follow-up."
+  },
+  {
+   "id": "ectopic-sba-pul",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Finding the pregnancy",
+   "stem": "A 25-year-old woman has had light vaginal bleeding for a day. Her last period was 5 weeks ago. She has no pain and her observations are normal. Serum hCG is positive. Transvaginal ultrasound shows no pregnancy in the uterus, no adnexal mass and no free fluid.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Repeat blood hCG tests",
+     "role": "key",
+     "rows": [
+      43,
+      28
+     ]
+    },
+    {
+     "t": "Methotrexate injection",
+     "role": "do not",
+     "rows": [
+      13,
+      28
+     ],
+     "why": "This treats a diagnosed ectopic. Hers could still be an early normal pregnancy."
+    },
+    {
+     "t": "Diagnostic laparoscopy",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      43
+     ],
+     "why": "She is well and nothing abnormal can be seen. The trend in her hCG comes first."
+    },
+    {
+     "t": "Reassurance about a miscarriage",
+     "role": "do not",
+     "rows": [
+      28,
+      43
+     ],
+     "why": "Miscarriage is one possibility, but so is an ectopic pregnancy. The scan alone cannot tell them apart."
+    },
+    {
+     "t": "Another scan in four weeks",
+     "role": "do not",
+     "rows": [
+      29,
+      43
+     ],
+     "why": "Some ectopic pregnancies rupture while the hCG is still low, so four weeks without tests is too long."
+    }
+   ],
+   "idea": "Her hCG is positive, but no pregnancy can be seen anywhere, so its location is unknown. It could be an early pregnancy, a miscarriage, an ectopic or a molar pregnancy. She is well, so repeated hCG tests can help, because hCG tends to be lower and rise more slowly in an ectopic."
+  },
+  {
+   "id": "ectopic-sba-gastro",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Finding the pregnancy",
+   "stem": "A 23-year-old woman has had diarrhoea, vomiting and dizziness since this morning, and fainted in the waiting room. She has mild lower abdominal discomfort. Her pulse is 118 beats per minute and her blood pressure is 98/60 mmHg. She has an intrauterine device and says she cannot be pregnant.",
+   "task": "Which test should be done immediately?",
+   "options": [
+    {
+     "t": "Pregnancy test",
+     "role": "key",
+     "rows": [
+      45,
+      3,
+      24
+     ]
+    },
+    {
+     "t": "Stool culture",
+     "role": "do not",
+     "rows": [
+      24,
+      45
+     ],
+     "why": "The trap. Diarrhoea, vomiting and dizziness from an ectopic may not be recognised, so a pregnancy test may never be done."
+    },
+    {
+     "t": "CT scan of the abdomen",
+     "role": "elsewhere",
+     "rows": [
+      45
+     ],
+     "why": "Women of reproductive age who are this unwell should have a pregnancy test immediately, before anything else is assumed."
+    },
+    {
+     "t": "Transvaginal ultrasound",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      45
+     ],
+     "why": "This usually diagnoses an ectopic, but nobody knows yet that she is pregnant. The test comes first."
+    },
+    {
+     "t": "Lying and standing blood pressure",
+     "role": "elsewhere",
+     "rows": [
+      45,
+      24
+     ],
+     "why": "Dizziness makes this tempting, but she has already fainted and has a fast pulse. She needs a pregnancy test immediately."
+    }
+   ],
+   "idea": "She is 23, has fainted and has a fast pulse, so she needs a pregnancy test straight away, whatever she thinks. Pregnancy with a coil is rare, but when it happens it is more likely to be ectopic. Diarrhoea, vomiting and dizziness can hide one."
+  },
+  {
+   "id": "ectopic-sba-salpingostomy",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "Afterwards",
+   "stem": "A 34-year-old woman had surgery for an ectopic pregnancy in her left tube. The surgeon opened the tube, removed the pregnancy and left the tube in place. Her blood hCG halved in the first few days. Two weeks later it has stopped falling and is still clearly raised. She feels well and has not had sex since the operation.",
+   "task": "What is the most likely explanation?",
+   "options": [
+    {
+     "t": "Trophoblast left behind in the tube",
+     "role": "key",
+     "rows": [
+      40
+     ]
+    },
+    {
+     "t": "A second embryo in the uterus",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      40
+     ],
+     "why": "An embryo in the uterus and another outside it can happen, but after this operation persistent trophoblast is the known problem."
+    },
+    {
+     "t": "A new pregnancy in either tube",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      40
+     ],
+     "why": "A past tubal ectopic is the biggest risk factor for another, but she has not had sex since the operation."
+    },
+    {
+     "t": "A normal pattern after this surgery",
+     "role": "do not",
+     "rows": [
+      40
+     ],
+     "why": "hCG should go on falling. If it does not, methotrexate may be needed."
+    },
+    {
+     "t": "A molar pregnancy that was missed",
+     "role": "elsewhere",
+     "rows": [
+      28,
+      40
+     ],
+     "why": "This can cause a raised hCG when no pregnancy is found, but hers was found and removed from the tube."
+    }
+   ],
+   "idea": "Her tube was opened and left in place, which is a salpingostomy. Afterwards trophoblast can persist, which is why hCG is measured again and again. Hers has stopped falling, so she may need methotrexate."
+  },
+  {
+   "id": "ectopic-sba-salpingectomy",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "Surgery",
+   "stem": "A 30-year-old woman has increasing left-sided pelvic pain at 7 weeks of pregnancy. Her pulse and blood pressure are normal. Transvaginal ultrasound shows a left tubal ectopic pregnancy with a heartbeat. At laparoscopy the left tube is swollen but intact and the right tube looks healthy.",
+   "task": "What is the recommended operation?",
+   "options": [
+    {
+     "t": "Left salpingectomy",
+     "role": "key",
+     "rows": [
+      39,
+      37
+     ]
+    },
+    {
+     "t": "Left salpingostomy",
+     "role": "elsewhere",
+     "rows": [
+      40,
+      39
+     ],
+     "why": "The closest one. It keeps the tube, but trophoblast can persist, and removal is recommended when the other tube is healthy."
+    },
+    {
+     "t": "Removal of both tubes",
+     "role": "do not",
+     "rows": [
+      39
+     ],
+     "why": "The right tube is healthy, and only the affected tube is removed."
+    },
+    {
+     "t": "Conversion to laparotomy",
+     "role": "elsewhere",
+     "rows": [
+      38
+     ],
+     "why": "This may be necessary with rupture and hypovolaemic shock; she is stable and the tube is intact."
+    },
+    {
+     "t": "Methotrexate, leaving both tubes",
+     "role": "elsewhere",
+     "rows": [
+      37,
+      13
+     ],
+     "why": "This can treat an ectopic found early, but significant pain and a live ectopic are reasons for surgery."
+    }
+   ],
+   "idea": "Her ectopic is live and painful, so she needs surgery. Her right tube looks healthy, and removing the affected tube is recommended when the other one is healthy. She is stable and the tube is intact, so it can be done by laparoscopy."
+  }
+ ]
+}
