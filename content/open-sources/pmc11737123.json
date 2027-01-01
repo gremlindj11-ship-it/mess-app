@@ -1,0 +1,851 @@
+{
+ "id": "pmc11737123",
+ "register": "open-access-article",
+ "kind": "article",
+ "url": "https://europepmc.org/article/PMC/PMC11737123",
+ "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11737123/fullTextXML",
+ "doi": "10.1002/jcla.25135",
+ "title": "Digital Imaging of Peripheral Blood Smear With MC‐80 as a Screening Tool for Thalassemia",
+ "authors": "Chokchaipermpoonphol P, Lamtanthong S, Nokkaew S",
+ "journal": "Journal of Clinical Laboratory Analysis",
+ "year": "2024",
+ "updated": "2024-12-15",
+ "licence": "CC-BY-4.0",
+ "licence_evidence": "https://creativecommons.org/licenses/by/4.0/ This is an open access article under the terms of the http://creativecommons.org/licenses/by/4.0/ License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.",
+ "credit": "Chokchaipermpoonphol P, Lamtanthong S, Nokkaew S. Digital Imaging of Peripheral Blood Smear With MC‐80 as a Screening Tool for Thalassemia. Journal of Clinical Laboratory Analysis. 2024. https://doi.org/10.1002/jcla.25135. Licensed under CC BY 4.0. Reworded by Mess.",
+ "fetched": "2026-12-24",
+ "sha256": "898ad96a9a6fd576ec81e5cbf50211dd0b9041bb97da6b11f2bb04e414f70249",
+ "sentences": 206,
+ "set_aside": 0,
+ "blocks": [
+  {
+   "at": "b1",
+   "path": "Background",
+   "kind": "p",
+   "s": [
+    "Thalassemia, a genetic blood disorder, poses significant global health challenges, emphasizing the importance of accurate screening methods.",
+    "Traditional diagnostic tools, such as osmotic fragility and dichlorophenolindophenol tests, along with blood indices, such as mean corpuscular volume and mean corpuscular hemoglobin, have limitations.",
+    "Digital microscopy of peripheral blood smears is a promising alternative for objective quantification and standardization."
+   ]
+  },
+  {
+   "at": "b2",
+   "path": "Methods",
+   "kind": "p",
+   "s": [
+    "Blood samples from 81 thalassemia screening‐negative and 41 screening‐positive individuals were analyzed using Mindray MC‐80 Digital Morphology."
+   ]
+  },
+  {
+   "at": "b3",
+   "path": "Results",
+   "kind": "p",
+   "s": [
+    "Pre‐classification of red blood cell (RBC) morphology using Mindray MC‐80 revealed significant differences between the screening‐positive and screening‐negative groups.",
+    "Various RBC morphologies demonstrated statistically significant variance, including hypochromic cells, schistocytes, elliptocytes, target cells, teardrop cells (p < 0.001), and ovalocytes (p = 0.002).",
+    "However, the area under the receiver operating characteristic curve of these parameters was < 0.8, indicating a limited discriminatory power."
+   ]
+  },
+  {
+   "at": "b4",
+   "path": "Conclusion",
+   "kind": "p",
+   "s": [
+    "RBC morphology showed promise in detecting subtle changes associated with thalassemia.",
+    "However, it may not be sufficient for accurate screening alone, highlighting the need for complementary diagnostic approaches."
+   ]
+  },
+  {
+   "at": "b5",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Thalassemia is a genetic blood disorder affecting millions globally and is characterized by its autosomal recessive inheritance .",
+    "Thalassemia is classified into alpha‐thalassemia and beta‐thalassemia based on which globin chain is affected.",
+    "Alpha‐thalassemia results from deletions or mutations in the alpha‐globin genes, leading to a deficiency in alpha‐globin chain production, resulting in microcytic, hypochromic red blood cells (RBCs), target cells, and occasionally Heinz bodies, with clinical severity varying from mild anemia to more severe forms depending on the number of gene deletions.",
+    "Beta‐thalassemia arises from mutations in the beta‐globin gene, causing reduced or absent beta‐globin chain production, leading to microcytosis, hypochromia, anisopoikilocytosis, and the presence of target cells and nucleated RBCs, and can present as thalassemia minor, intermedia, or major with varying degrees of clinical severity ."
+   ]
+  },
+  {
+   "at": "b6",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Carriers of thalassemia may not show symptoms but can significantly affect their offspring, highlighting the importance of screening for pregnancy planning and reducing the associated morbidity and mortality .",
+    "In Thailand, it is mandatory for all pregnant women and their partners to undergo thalassemia screening due to the risk of passing this genetic disorder to their offspring, potentially causing severe thalassemia.",
+    "This regulation ensures early detection and management, making it an essential part of routine prenatal care .",
+    "Among the common diagnostic tools are blood indices, including mean corpuscular volume (MCV) and mean corpuscular hemoglobin (MCH), which are typically lower in thalassemic RBCs than in normal RBCs.",
+    "The osmotic fragility (OF) test based on the heightened fragility of thalassemic RBCs and a dichlorophenolindophenol (DCIP) test, which detects abnormal hemoglobins like hemoglobin E (Hb E), were also utilized .",
+    "However, these methods have several limitations, including subjective interpretation and time‐consuming procedures ."
+   ]
+  },
+  {
+   "at": "b7",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "Digital microscopy (DM) of peripheral blood smears (PBS) offers a promising alternative that provides objective quantification, standardization, and easier storage and sharing.",
+    "Initially verified for leukocyte differentiation, DM has shown strong correlations between automated and manual evaluations across various cell types in the peripheral blood smears .",
+    "Mindray MC‐80 (Mindray Bio‐Medical Electronics, Shenzhen, China) is an automated digital cell morphology analyzer that provides a percentage breakdown of each abnormal morphology with high throughput.",
+    "Pre‐classification refers to the DM's initial classification and post‐classification for any manual adjustments made after that pre‐classification.",
+    "Abnormal RBCs are commonly present in thalassemia or hemoglobin E carriers, including microcytes, hypochromia, or target cells .",
+    "While the MC‐80 can classify RBCs into microcyte, hypochromia, target cells, or other cells into the percentage of RBCs."
+   ]
+  },
+  {
+   "at": "b8",
+   "path": "Introduction",
+   "kind": "p",
+   "s": [
+    "This study aimed to assess the diagnostic accuracy of digital imaging of PBS compared to traditional thalassemia screening tests, potentially offering valuable insights into the feasibility and efficacy of digital imaging and other diagnostic methods in thalassemia screening programs."
+   ]
+  },
+  {
+   "at": "b9",
+   "path": "Materials and Method",
+   "kind": "p",
+   "s": [
+    "Participants included in the study were individuals who had undergone routine thalassemia screening as part of antenatal care at the Hematology Laboratory of Songklanagarind Hospital, Prince of Songkla University, from June to December 2023.",
+    "Our study included healthy pregnant women and their partners, who underwent thalassemia screening as part of routine prenatal care to identify carriers and assess the risk to their offspring.",
+    "Blood samples were conveniently collected with ethylenediaminetetraacetic acid (EDTA) as an anticoagulant from routine samples sent for thalassemia screening."
+   ]
+  },
+  {
+   "at": "b10",
+   "path": "Materials and Method",
+   "kind": "p",
+   "s": [
+    "All samples were tested for complete blood count (CBC) using a Mindray BC‐6200 (Mindray Bio‐Medical Electronics, Shenzhen, China).",
+    "Samples with an MCV < 80 fL were considered positive.",
+    "The OF test involved incubating the sample with 0.36% NaCl at room temperature for 5 min, followed by centrifugation and interpretation using an optical density (OD) reader.",
+    "Samples with OD > 85 were considered positive.",
+    "The DCIP test required incubating a sample of packed red cells with DCIP reagent at 37°C for 45 min before evaluation by manual visualization.",
+    "Samples that presented precipitation were considered positive.",
+    "A case was considered positive if it tested positive in any one of these tests (OF, DCIP, or MCV).",
+    "PBS was automatically prepared and stained with May–Grünwald Giemsa using a Mindray SC‐120 Slidemaker/Stainer (Mindray Bio‐Medical Electronics, Shenzhen, China).",
+    "Peripheral blood smears were automatically prepared and prefixed with methanol for 3 s, followed by air drying for 3 s.",
+    "The smears were then stained with Wright‐Giemsa A solution (Baso Biotech, New Taipei City, Taiwan) for 1 min.",
+    "Following this, the stain was diluted 1:10 with Wright‐Giemsa B buffer (Baso Biotech, New Taipei City, Taiwan) and allowed to stain for an additional 2 min.",
+    "The digital morphology analysis of red blood cells (RBCs) was performed using the Mindray MC‐80 analyzer.",
+    "The Mindray MC‐80 incorporates advanced microscopy features including high‐quality objectives, magnification up to 100×, automatic application of microscope oil, and an advanced sensor image camera.",
+    "According to the manufacturer, the system captures images of the blood film and processes them at 20 different focal depths.",
+    "It uses multi‐layer fusion technology to combine images obtained at different depths, reproducing cellular details as if visually focused under a microscope.",
+    "RBC morphology was automatically determined by DM using a Mindray MC‐80, which is programmed to characterize and classify individual RBCs into the following cell classes: macrocytes, microcytes, hypochromic cells, polychromasia, schistocytes, echinocytes, elliptocytes, ovalocytes, stomatocytes, target cells, teardrop cells, and normal morphology RBCs."
+   ]
+  },
+  {
+   "at": "b11",
+   "path": "Materials and Method",
+   "kind": "p",
+   "s": [
+    "Due to the absence of previous studies on digital morphology in thalassemia trait, we adhered to the Clinical and Laboratory Standards Institute EP‐09 guidelines for method comparison , which recommend a minimum of 40 samples per group to ensure reliable comparison.",
+    "Our study included 85 screening‐negative and 41 screening‐positive participants, meeting these guidelines."
+   ]
+  },
+  {
+   "at": "b12",
+   "path": "Materials and Method",
+   "kind": "p",
+   "s": [
+    "Positive screening in routine testing (OF, DCIP, or MCV) samples was performed for Hb typing using a Sebia CAPILLARYS 2 Flex Piercing analyzer (Sebia Cap 2FP; Sebia, Lisses, France).",
+    "Samples with Hb A2 > 3.5% were considered to have beta‐thalassemia trait, while samples that contained Hb A and Hb E were considered to have beta E ‐thalassemia trait."
+   ]
+  },
+  {
+   "at": "b13",
+   "path": "Materials and Method",
+   "kind": "p",
+   "s": [
+    "For the statistical analysis, data were analyzed using descriptive statistics, including means and standard deviations or frequencies and percentages as appropriate.",
+    "The results of the screening groups were compared using the Wilcoxon rank sum test or Fisher's exact test, depending on the data type."
+   ]
+  },
+  {
+   "at": "b14",
+   "path": "Materials and Method",
+   "kind": "p",
+   "s": [
+    "Receiver operating characteristic (ROC) analysis was used to evaluate the discriminatory power between the positive and negative groups, with optimal cut‐off values determined by the point closest to (0,1) on the ROC Curve.",
+    "All statistical analyses were performed using the epiDisplay (version 3.5.0.2) , tidyverse (version 1.3.1) , gtsummary (version 1.7.2) , and pROC (version 1.18.5) packages in R language and environment version 4.2.1, as outlined by the R Core Team (2022).",
+    "Results were deemed statistically significant at p ‐values < 0.05."
+   ]
+  },
+  {
+   "at": "b15",
+   "path": "Materials and Method",
+   "kind": "p",
+   "s": [
+    "This study was approved by the Human Research Ethics Committee of the Faculty of Medicine of Prince Songkla University, Thailand (REC: 66‐2305‐1).",
+    "All samples were anonymized prior to analysis to protect participants' confidentiality and privacy.",
+    "The study posed no additional risk to participants, as all analyses were performed on de‐identified samples, and the results did not affect patient care."
+   ]
+  },
+  {
+   "at": "b16",
+   "path": "Result",
+   "kind": "p",
+   "s": [
+    "Over the 6‐month period, 126 samples were eligible for our study.",
+    "Baseline characteristics and hematological parameters are shown in Table 1 for 85 screening‐negative and 41 screening‐positive participants.",
+    "Hb and hematocrit levels were significantly lower in the screening‐positive group than in the screening‐negative group.",
+    "RBC counts were slightly higher in the screening‐positive group than in the screening‐negative group; however, this difference was not statistically significant.",
+    "Significant differences were also observed in MCV and MCH, with screening‐positive participants showing lower values than screening‐negative participants, reflecting their use as discriminators.",
+    "WBC and platelet counts did not differ significantly between the groups.",
+    "Additionally, there were no significant differences in sex, age, and pregnancy status between the two groups."
+   ]
+  },
+  {
+   "at": "b17",
+   "path": "Result",
+   "kind": "caption",
+   "s": [
+    "TABLE 1 Baseline characteristics."
+   ]
+  },
+  {
+   "at": "b18",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "Negative for thalassemia‐screening participants a | Positive for thalassemia‐ screening participants a | p b"
+   ]
+  },
+  {
+   "at": "b19",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "N | 85 | 41"
+   ]
+  },
+  {
+   "at": "b20",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "Sex: Female | 65 (76%) | 33 (80%) | 0.6"
+   ]
+  },
+  {
+   "at": "b21",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "Age | 34 (6) | 32 (4) | 0.4"
+   ]
+  },
+  {
+   "at": "b22",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "Pregnancy status: Yes | 48 (56%) | 28 (68%) | 0.2"
+   ]
+  },
+  {
+   "at": "b23",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "Hb (g/dL) | 13.35 (1.34) | 12.21 (1.72) | < 0.001"
+   ]
+  },
+  {
+   "at": "b24",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "RBC (*10 12 /L) | 4.53 (0.46) | 4.73 (0.66) | 0.11"
+   ]
+  },
+  {
+   "at": "b25",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "Hct (%) | 40.0 (4.2) | 36.8 (4.9) | < 0.001"
+   ]
+  },
+  {
+   "at": "b26",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "MCV (pg/cell) | 88.4 (4.6) | 78.2 (6.7) | < 0.001"
+   ]
+  },
+  {
+   "at": "b27",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "MCH (g/L) | 29.51 (1.40) | 25.95 (2.62) | < 0.001"
+   ]
+  },
+  {
+   "at": "b28",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "WBC (*10 9 /L) | 7.92 (2.24) | 8.30 (1.75) | 0.4"
+   ]
+  },
+  {
+   "at": "b29",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "Platelet count (*10 9 /L) | 287 (73) | 290 (93) | 0.8"
+   ]
+  },
+  {
+   "at": "b30",
+   "path": "Result",
+   "kind": "p",
+   "s": [
+    "A detailed analysis of the 41 screening‐positive participants revealed varied outcomes: low MCV in five individuals, positive DCIP test results in two, positive OF test results in eight, both low MCV and positive DCIP in five, low MCV and positive OF in six, and positivity across all screening assays in 11 cases."
+   ]
+  },
+  {
+   "at": "b31",
+   "path": "Result",
+   "kind": "p",
+   "s": [
+    "In RBC pre‐classification using the MC‐80, significant morphological differences were noted between the screening‐positive and screening‐negative groups.",
+    "Distinct cell types, including hypochromic cells, schistocytes, elliptocytes, ovalocytes, target cells, tear drop cells, and RBCs with normal morphology, demonstrated statistically significant variances, with p ‐values < 0.001 for all except for ovalocytes, which had a p‐value of 0.002.",
+    "An overview of the morphological differences between the positive and negative groups is presented in Figure 1 and Table 2."
+   ]
+  },
+  {
+   "at": "b32",
+   "path": "Result",
+   "kind": "caption",
+   "s": [
+    "FIGURE 1 Percentage of pre‐classification red blood cell morphology by MC‐80 comparing negative‐thalassemia‐screening and positive thalassemia‐screening, Positive for thalassemia‐screening participants defined by positive either osmotic fragility, dichlorophenolindophenol test, or MCV lower than 80 fL. * p = 0.002, ** p < 0.001."
+   ]
+  },
+  {
+   "at": "b33",
+   "path": "Result",
+   "kind": "caption",
+   "s": [
+    "TABLE 2 Percentage (SD) of different pre‐classification RBCs by MC80 for the negative and positive thalassemia screening test."
+   ]
+  },
+  {
+   "at": "b34",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "Variable | Negative for thalassemia‐ screening participants a (N = 85) | Positive for thalassemia‐ screening participants a (N = 41) | p b"
+   ]
+  },
+  {
+   "at": "b35",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Macrocytes | 1.01 (0.93) | 1.51 (1.88) | 0.4"
+   ]
+  },
+  {
+   "at": "b36",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Microcytes | 4.6 (7.9) | 3.7 (3.4) | 0.2"
+   ]
+  },
+  {
+   "at": "b37",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Hypochromic cells | 0.70 (1.43) | 3.14 (4.47) | < 0.001"
+   ]
+  },
+  {
+   "at": "b38",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Polychromasia | 0.11 (0.10) | 0.12 (0.12) | 0.7"
+   ]
+  },
+  {
+   "at": "b39",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Schistocytes | 0.30 (0.24) | 0.52 (0.41) | < 0.001"
+   ]
+  },
+  {
+   "at": "b40",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Echinocytes | 7 (17) | 2 (3) | 0.2"
+   ]
+  },
+  {
+   "at": "b41",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Elliptocytes | 0.60 (0.65) | 0.99 (0.72) | < 0.001"
+   ]
+  },
+  {
+   "at": "b42",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Ovalocytes | 7.0 (5.2) | 8.6 (3.1) | 0.002"
+   ]
+  },
+  {
+   "at": "b43",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Stomatocytes | 0.02 (0.06) | 0.02 (0.05) | 0.6"
+   ]
+  },
+  {
+   "at": "b44",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Target cells | 0.15 (0.27) | 1.02 (1.90) | < 0.001"
+   ]
+  },
+  {
+   "at": "b45",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Teardrop cells | 0.23 (0.28) | 0.64 (0.98) | < 0.001"
+   ]
+  },
+  {
+   "at": "b46",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Normal Morphology RBC | 99.19 (1.43) | 96.73 (4.48) | < 0.001"
+   ]
+  },
+  {
+   "at": "b47",
+   "path": "Result",
+   "kind": "p",
+   "s": [
+    "In the ROC analysis, none of the examined cell types demonstrated an area under the ROC curve (AUCROC) < 0.8, indicating a lack of strong discriminatory power between the positive and negative groups based on ROC analysis.",
+    "Among the variables, the highest AUC was observed for %teardrop cells, with an AUC of 0.77, suggesting it had the best performance in distinguishing between screening‐positive and screening‐negative groups, although still below the threshold for high diagnostic accuracy.",
+    "The results and graphs of the ROC are shown in Figure 2 and Table 3."
+   ]
+  },
+  {
+   "at": "b48",
+   "path": "Result",
+   "kind": "caption",
+   "s": [
+    "FIGURE 2 ROC curves each cell type from red blood cells pre‐classification using the MC‐80 to separate between negative‐thalassemia‐screening and positive thalassemia‐screening, Positive for thalassemia‐screening participants defined by positive either osmotic fragility, dichlorophenolindophenol test, or MCV lower than 80 fL."
+   ]
+  },
+  {
+   "at": "b49",
+   "path": "Result",
+   "kind": "caption",
+   "s": [
+    "TABLE 3 Area under the curve (AUC) from ROC curves (AUCROC) with optimal cut‐off values (%)."
+   ]
+  },
+  {
+   "at": "b50",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "Variable | AUC | Optimal cut‐off value (%) a | Sensitivity | Specificity"
+   ]
+  },
+  {
+   "at": "b51",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Macrocytes | 0.55 | 0.85 | 0.46 | 0.59"
+   ]
+  },
+  {
+   "at": "b52",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Microcytes | 0.57 | 2.65 | 0.63 | 0.59"
+   ]
+  },
+  {
+   "at": "b53",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Hypochromic cells | 0.76 | 0.75 | 0.66 | 0.76"
+   ]
+  },
+  {
+   "at": "b54",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Polychromasia | 0.52 | 0.15 | 0.34 | 0.78"
+   ]
+  },
+  {
+   "at": "b55",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Schistocytes | 0.70 | 0.25 | 0.78 | 0.55"
+   ]
+  },
+  {
+   "at": "b56",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Echinocytes | 0.58 | 0.90 | 0.66 | 0.47"
+   ]
+  },
+  {
+   "at": "b57",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Elliptocytes | 0.70 | 0.65 | 0.66 | 0.69"
+   ]
+  },
+  {
+   "at": "b58",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Ovalocytes | 0.67 | 7.60 | 0.61 | 0.64"
+   ]
+  },
+  {
+   "at": "b59",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Stomatocytes | 0.52 | 0.05 | 0.17 | 0.87"
+   ]
+  },
+  {
+   "at": "b60",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Targetcells | 0.73 | 0.15 | 0.68 | 0.73"
+   ]
+  },
+  {
+   "at": "b61",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Teardropcells | 0.77 | 0.25 | 0.71 | 0.69"
+   ]
+  },
+  {
+   "at": "b62",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Normal Morphology RBC | 0.76 | 99.15 | 0.66 | 0.75"
+   ]
+  },
+  {
+   "at": "b63",
+   "path": "Result",
+   "kind": "p",
+   "s": [
+    "All 41 patients who tested positive at the initial screening underwent Hb typing.",
+    "One case was identified as beta‐thalassemia trait, 16 were classified as beta E‐thalassemia trait, and the remaining cases exhibited normal hemoglobin typing, although the alpha‐thalassemia trait could not be ruled out.",
+    "Details of the screening test and RBC pre‐classification are listed in Table 4."
+   ]
+  },
+  {
+   "at": "b64",
+   "path": "Result",
+   "kind": "caption",
+   "s": [
+    "TABLE 4 Thalassemia screening test and RBC pre‐classification by MC80 of screening‐positive cases."
+   ]
+  },
+  {
+   "at": "b65",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "Variable | N | Normal hemoglobin typing cannot rule out alpha‐thalassemia trait | Beta‐thalassemia trait | Beta E ‐thalassemia trait | p"
+   ]
+  },
+  {
+   "at": "b66",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "Positive OF testing (n (%)) | 41 | 13 (54%) | 1 (100%) | 11 (69%) | 0.7"
+   ]
+  },
+  {
+   "at": "b67",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "Positive DCIP testing (n (%)) | 41 | 2 (8.3%) | 0 (0%) | 16 (100%) | < 0.001"
+   ]
+  },
+  {
+   "at": "b68",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "MCV | 41 | 81 (6) | 62 (NA) | 75 (5) | 0.003"
+   ]
+  },
+  {
+   "at": "b69",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Macrocytes | 41 | 1.87 (2.25) | 0.40 (NA) | 1.04 (1.07) | 0.4"
+   ]
+  },
+  {
+   "at": "b70",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Microcytes | 41 | 3.06 (2.34) | 20.20 (NA) | 3.64 (1.74) | 0.13"
+   ]
+  },
+  {
+   "at": "b71",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Hypochromic cells | 41 | 3.4 (4.4) | 1.2 (NA) | 2.9 (4.7) | 0.8"
+   ]
+  },
+  {
+   "at": "b72",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Polychromasia | 41 | 0.12 (0.13) | 0.40 (NA) | 0.11 (0.10) | 0.2"
+   ]
+  },
+  {
+   "at": "b73",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Schistocytes | 41 | 0.52 (0.30) | 2.10 (NA) | 0.43 (0.36) | 0.089"
+   ]
+  },
+  {
+   "at": "b74",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Echinocytes | 41 | 2.48 (4.11) | 0.20 (NA) | 0.69 (1.05) | 0.2"
+   ]
+  },
+  {
+   "at": "b75",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Elliptocytes | 41 | 1.14 (0.68) | 3.10 (NA) | 0.64 (0.46) | 0.008"
+   ]
+  },
+  {
+   "at": "b76",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Ovalocytes | 41 | 9.7 (2.9) | 10.1 (NA) | 6.8 (2.7) | 0.007"
+   ]
+  },
+  {
+   "at": "b77",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Stomatocytes | 41 | 0.01 (0.03) | 0.00 (NA) | 0.03 (0.06) | 0.5"
+   ]
+  },
+  {
+   "at": "b78",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Targetcells | 41 | 0.84 (1.91) | 1.20 (NA) | 1.28 (1.99) | 0.4"
+   ]
+  },
+  {
+   "at": "b79",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Teardropcells | 41 | 0.44 (0.40) | 6.20 (NA) | 0.61 (0.41) | 0.059"
+   ]
+  },
+  {
+   "at": "b80",
+   "path": "Result",
+   "kind": "row",
+   "s": [
+    "%Normal Morphology RBC | 41 | 96.5 (4.4) | 98.4 (NA) | 97.0 (4.8) | 0.8"
+   ]
+  },
+  {
+   "at": "b81",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Our study evaluated baseline hematologic parameters in 85 thalassemia screening‐negative and 41 screening‐positive individuals.",
+    "Morphological analysis through MC‐80 pre‐classification highlighted pronounced differences in specific RBC types, such as hypochromic cells, schistocytes, elliptocytes, ovalocytes, target cells, and teardrop cells, all exhibiting significant disparities except for ovalocytes.",
+    "Despite these morphological variances, ROC analysis indicated that none of the cell types achieved an AUCROC > 0.8, suggesting limited efficacy in distinguishing between positive and negative screening groups based solely on these parameters.",
+    "This highlights the nuanced nature of employing individual hematological parameters for screening objectives within our study context."
+   ]
+  },
+  {
+   "at": "b82",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "In this study, we explored the incorporation of digital morphology analysis of RBCs with traditional screening methods for identifying thalassemia carriers.",
+    "Although traditional evaluation of RBC morphology is diagnostically valuable for numerous conditions, its subjectivity is a limiting factor .",
+    "The emergence of digital morphology analysis reflects trends toward objectivity and precision in the field.",
+    "The OF, MCV, MCH, and DCIP tests have been used to screen for thalassemia carriers .",
+    "The OF test assesses the ability of RBCs to swell and lyse when exposed to solutions of decreasing osmolarity.",
+    "Thalassemia carriers often have RBCs that are smaller and more resilient than normal, thus reducing their susceptibility to hemolysis .",
+    "In this study, we used a single tube estimation at 0.36% NaCl for the OF, However, to avoid human error associated with visual interpretation, we employed spectrophotometric reading to assess the results.",
+    "MCV and MCH were measured electronically using automated hematology analyzers, reflecting the size and Hb content of RBCs.",
+    "As previously described, carriers may have smaller RBCs with lower Hb content than normal individuals .",
+    "Our study found that using DM showed a significantly lower percentage of hypochromic cells in the screening‐positive group, while the percentage of microcytic cells was slightly lower but not statistically significant.",
+    "These findings confirm the lower Hb content of RBC in carriers is a characteristic that is reliably detectable using DM.",
+    "Moreover, our study observed that RBC counts were slightly higher in the thalassemia screening‐positive, although this difference was not statistically significant.",
+    "This can be attributed to the pathophysiology of thalassemia.",
+    "Ineffective erythropoiesis and increased hemolysis in thalassemia lead to a compensatory increase in erythropoiesis, resulting in hypochromic microcytic red blood cells ."
+   ]
+  },
+  {
+   "at": "b83",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "The DCIP test has been used to screen an unstable Hb such as Hb E (β variant that can cause severe thalassemia) .",
+    "Regarding morphology, the number of target cells may be increased in individuals with Hb E in the RBCs .",
+    "In our study, DCIP testing demonstrates a correlation between the target cell percentage and the screening‐positive population.",
+    "However, using the DCIP test to screen for Hb E can yield false positives, as observed in two cases.",
+    "This could be due to the subjective nature of the test or the presence of other unstable Hb variants, such as the Hb Constant Spring.",
+    "This variant is unstable, often present at low percentages, and is potentially degraded before testing ."
+   ]
+  },
+  {
+   "at": "b84",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "No study has specifically targeted the minor morphological changes in thalassemia carriers.",
+    "Common abnormalities in the RBCs of patients with thalassemia include target cells, ovalocytes, teardrop cells, stomatocytes, elliptocytes, and basophilic stippling .",
+    "Our study observed a significant increase in the percentages of target cells, ovalocytes, teardrop cells, schistocytes, and elliptocytes, indicating that carriers might exhibit abnormalities similar to those with the disease."
+   ]
+  },
+  {
+   "at": "b85",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Huisjes et al. investigated the application of the CellaVision DM96 as a diagnostic aid for hereditary hemolytic anemia .",
+    "Their findings demonstrated that DM could effectively distinguish between various RBC disorders.",
+    "In contrast, our study used DM to differentiate between screening‐positive for thalassemia trait and screening‐negative groups.",
+    "Our results indicate that subtle changes in RBC morphology were insufficient to discriminate between these groups, as evidenced by the fact that the AUCROC for all cell types was < 0.8.",
+    "This suggests that although RBC morphology can provide valuable insights into cellular abnormalities, detailed RBC morphology analysis alone does not provide adequate diagnostic, or screening accuracy for thalassemia."
+   ]
+  },
+  {
+   "at": "b86",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Our study observed a higher variation in the percentage of echinocytes in thalassemia screening‐negative individuals, although this difference was not statistically significant.",
+    "One possible explanation is the artificial formation of echinocytes due to the use of EDTA as an anticoagulant which can change RBC morphology to echinocyte during sample storage and preparation.",
+    "This artifact formation could be more happened in the screening‐negative group, contributing to the higher variation observed."
+   ]
+  },
+  {
+   "at": "b87",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "One significant diagnostic challenge is the differentiation between thalassemia trait and iron deficiency anemia (IDA) due to overlapping laboratory findings such as microcytosis and hypochromia, which result in similar RBC indices.",
+    "Thalassemia trait involves a genetic defect leading to abnormal hemoglobin production, whereas IDA results from a deficiency of iron necessary for hemoglobin synthesis.",
+    "Although MCV and MCH are commonly used for screening, these indices can be reduced in both conditions, complicating the diagnosis.",
+    "To address this, an iron profile—including serum ferritin, serum iron, total iron‐binding capacity (TIBC), and transferrin saturation—is crucial for a comprehensive assessment of iron status.",
+    "Low serum ferritin and transferrin saturation indicate IDA, while normal or elevated ferritin levels with microcytosis suggest thalassemia trait .",
+    "Our study did not include an iron profile in the screening process, which is a limitation.",
+    "Future studies should incorporate iron profile testing to improve diagnostic accuracy and better differentiate between thalassemia trait and IDA, ensuring appropriate management and treatment."
+   ]
+  },
+  {
+   "at": "b88",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "Our study has several limitations.",
+    "Firstly, the sample size of 126 individuals is relatively small for comprehensive thalassemia screening studies.",
+    "Due to limitations in case availability and resource constraints, we were unable to increase the sample size.",
+    "This small sample size may affect the generalizability of our findings.",
+    "Despite this limitation, our study provides preliminary data on the feasibility and potential of using digital microscopy for thalassemia screening.",
+    "Future studies with larger and more diverse populations are needed to confirm our findings and further evaluate the diagnostic accuracy of this approach.",
+    "Secondly, our study relied on traditional screening tests, including MCV, OF test, and DCIP test, to identify thalassemia carriers.",
+    "While these methods are useful for initial screening, they lack the specificity and sensitivity of high‐performance liquid chromatography, capillary electrophoresis, or molecular confirmation, which are the standard diagnostic methods for thalassemia .",
+    "Additionally, the DCIP test's reliance on manual visualization to detect hemoglobin precipitation introduces a level of subjectivity that can result in inconsistencies and potential inaccuracies.",
+    "False positives may occur due to subjective interpretation, leading to the misclassification of individuals as carriers of unstable hemoglobin.",
+    "The absence of molecular testing may result in false positives or false negatives, impacting the accuracy of our findings.",
+    "For example, some individuals with borderline MCV values may be misclassified without genetic confirmation.",
+    "Additionally, hematological indices, such as the Mentzer index, RDW index, and Shine & Lal index, have historically served as valuable tools in distinguishing thalassemia traits from iron deficiency anemia with a considerable degree of diagnostic accuracy.",
+    "Considering the existing tools, introducing an additional screening method, particularly one with limited performance, appears redundant .",
+    "Consequently, further research on DM for thalassemia screening appears unnecessary.",
+    "Future studies should aim to integrate digital morphology with molecular testing for carrier status confirmation and explore the potential of artificial intelligence to improve diagnostic precision.",
+    "Incorporating molecular confirmation will enhance the reliability of thalassemia screening and ensure that individuals are correctly identified as carriers or non‐carriers.",
+    "Thirdly, while DM has advantages in analyzing RBC morphology, there may be technical limitations or performance variations across different platforms.",
+    "The specific strengths and weaknesses of the Mindray MC‐80 system require further clarification.",
+    "Additionally, there is no direct evidence regarding the efficacy of the Mindray MC‐80 in analyzing RBC morphology.",
+    "While MC‐80's advanced imaging and software algorithms are anticipated to bring standardization and increased precision to RBC morphology evaluations, thereby aiding the diagnosis and management of hematologic conditions, the existing literature mainly addresses the overall performance of analogous technologies or different metrics, such as white blood cell differentials and platelet counts , indicating a need for further research or detailed manufacturer documentation to fully understand the MC‐80's specific capabilities in RBC morphology analysis.",
+    "Finally, the staining process can influence the morphology of RBCs , potentially affecting the accuracy of digital microscopic analysis.",
+    "Variations in staining protocols could introduce inconsistencies in RBC morphology assessment.",
+    "Standardizing staining procedures and ensuring consistent application across all samples is crucial.",
+    "Future studies with larger samples should consider the influence of staining on RBC morphology and incorporate standardized staining protocols to minimize variability and improve the reliability of digital microscopy results."
+   ]
+  },
+  {
+   "at": "b89",
+   "path": "Discussion",
+   "kind": "p",
+   "s": [
+    "In conclusion, our study used DM as a screening tool for analyzing RBC morphology during thalassemia screening.",
+    "Various percentage differences in RBC morphology were observed between screening‐negative and screening‐positive patients.",
+    "However, despite these findings, there are significant limitations to this study, including a small sample size, which would compromise the validity of our results and their extrapolation to the general population.",
+    "Future studies should focus on combining digital morphology with molecular testing to confirm carrier status and consider exploring artificial intelligence to enhance diagnostic accuracy.",
+    "While RBC morphology analysis alone cannot provide a definitive diagnosis, these integrated approaches can support and potentially enhance existing diagnostic tools in identifying thalassemia carriers accurately."
+   ]
+  }
+ ]
+}
