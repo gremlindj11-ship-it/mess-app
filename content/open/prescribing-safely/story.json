@@ -1,0 +1,180 @@
+{
+  "topic": "Prescribing safely",
+  "shape": "drug",
+  "writer": "claude",
+  "from": "open-access articles and GOV.UK",
+  "covers": "It covers weekly methotrexate, opioids, two risky combinations, and polypharmacy.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Many prescribing harms come from an ordinary drug used the wrong way: too often, for too long, or together with something else. Knowing which way each drug goes wrong tells you what to write and say.",
+  "idea_rows": [
+    4,
+    6,
+    9,
+    13
+  ],
+  "predict": {
+    "q": "You prescribe weekly methotrexate for an autoimmune condition. What should be written in full on the prescription?",
+    "opts": [
+      "The day of the week",
+      "The name of the condition",
+      "The date of the next review"
+    ],
+    "a": 0,
+    "step": 0,
+    "why": "Decide the day with the patient, and write it in full on the prescription.",
+    "rows": [
+      3
+    ]
+  },
+  "explain": {
+    "q": "Why is the day of the week written in full on a methotrexate prescription?",
+    "check": [
+      "For autoimmune conditions it should be taken once a week",
+      "Taking it more often can be a fatal overdose",
+      "Overdose can cause blood disorders and damage to the gut"
+    ],
+    "rows": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "steps": [
+    {
+      "h": "Too often: methotrexate",
+      "pts": [
+        {
+          "row": 2,
+          "short": "Methotrexate for autoimmune conditions should be taken once a week."
+        },
+        {
+          "row": 3,
+          "short": "For once-weekly methotrexate, decide with the patient which day they will take it, and write that day in full on the prescription."
+        },
+        {
+          "row": 4,
+          "short": "Patients and caregivers should be told that taking methotrexate more often than once a week can be a fatal overdose, and not to take it daily."
+        },
+        {
+          "row": 5,
+          "short": "Methotrexate overdose can cause blood disorders such as leukopenia and pancytopenia, and gut reactions such as mucositis, ulceration and bleeding."
+        }
+      ]
+    },
+    {
+      "h": "Too long: opioids",
+      "bridge": "Some drugs turn dangerous when they are taken too often. Others do it when they go on too long.",
+      "pts": [
+        {
+          "row": 6,
+          "short": "Opioids relieve serious short-term pain. Longer than 3 months in non-cancer pain carries an increased risk of dependence and addiction."
+        },
+        {
+          "row": 7,
+          "short": "Before starting an opioid, agree with the patient a treatment strategy and a plan for ending treatment."
+        },
+        {
+          "row": 8,
+          "short": "At the end of opioid treatment, the dose should be tapered slowly to reduce withdrawal effects. From a high dose this may take weeks or months."
+        }
+      ]
+    },
+    {
+      "h": "Together: two combinations",
+      "bridge": "A drug that is safe alone may not be safe beside another one.",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Taking a benzodiazepine and an opioid together increases the risks of sedation, respiratory depression, coma and death."
+        },
+        {
+          "row": 10,
+          "short": "A benzodiazepine and an opioid should only be prescribed together if there is no alternative: lowest doses, shortest time, careful monitoring for respiratory depression."
+        },
+        {
+          "row": 11,
+          "short": "Using clopidogrel with omeprazole or esomeprazole should be discouraged, as a precaution."
+        }
+      ]
+    },
+    {
+      "h": "Too many: polypharmacy",
+      "bridge": "Each extra medicine is one more chance for two of them to clash.",
+      "pts": [
+        {
+          "row": 12,
+          "short": "Polypharmacy most commonly means taking five or more medicines at the same time, including over-the-counter and traditional ones."
+        },
+        {
+          "row": 13,
+          "short": "Polypharmacy can often be appropriate, but may bring adverse events, interactions, hospital admission, poor adherence and death."
+        },
+        {
+          "row": 14,
+          "short": "Polypharmacy is inappropriate when the potential harms of a medicine outweigh its benefits."
+        },
+        {
+          "row": 18,
+          "short": "People over 65 are particularly vulnerable: they are more likely to take many medicines, and drugs act differently in them."
+        }
+      ]
+    },
+    {
+      "h": "Take stock",
+      "bridge": "If too many medicines can harm, someone has to look at the whole list.",
+      "pts": [
+        {
+          "row": 15,
+          "short": "A medication review is a structured look at one person's medicines, to make the best use of them in a person-centred way."
+        },
+        {
+          "row": 16,
+          "short": "Deprescribing is tapering, stopping or withdrawing drugs, to manage polypharmacy and improve outcomes."
+        },
+        {
+          "row": 17,
+          "short": "The Beers Criteria list medicines to avoid in older patients if possible. STOPP/START covers both over-treatment and under-treatment."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Methotrexate for autoimmune conditions: once a week, with the day written in full.",
+    "Plan how an opioid will end before you start it.",
+    "A benzodiazepine with an opioid only if there is no alternative."
+  ],
+  "remember_rows": [
+    [
+      2,
+      3
+    ],
+    [
+      7
+    ],
+    [
+      10
+    ]
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "What every safe prescription must contain"
+    },
+    {
+      "t": "Checking allergies"
+    },
+    {
+      "t": "Insulin, and warfarin and other anticoagulants"
+    },
+    {
+      "t": "Yellow Card reporting"
+    }
+  ]
+}
