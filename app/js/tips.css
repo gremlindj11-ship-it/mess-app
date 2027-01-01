@@ -1,0 +1,11 @@
+/* Mess · tips.css · the boxes a new student's Home opens with (tips.js). Loaded with it. */
+.tph{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}.tph h2,.tpin h2,.tpsec h2{margin:0;font-size:20px;line-height:1.2}.tph .tlink,.tpbar .tlink{flex:none;min-height:44px;padding:0 4px;font-size:15px}
+.tpin{display:flex;flex-direction:column;height:100%;padding:8px 20px 18px;overflow:hidden}.tpin .m,.tpsec .m{margin:0 0 12px;font-size:15px}.tpin .btn,.tpsec .btn{align-self:flex-start}
+.tpsec{margin:0 0 14px;padding:8px 16px 16px;border-radius:var(--r-card);background:var(--bg)}
+.tpin .f,.tpsec .f{width:100%;min-height:48px;background:var(--surface);border-color:color-mix(in srgb,var(--muted) 55%,transparent)}.tpr{display:flex;gap:8px}.tpr .f{flex:1;min-width:0}.tpr .btn{flex:none}
+.tpch{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.tpch button{min-height:44px;padding:6px 16px;border:0;border-radius:var(--r-ctl);background:var(--surface);color:var(--text);font:inherit;font-weight:600;text-align:left;cursor:pointer}.tpch button:hover{background:var(--tint)}.tpch small{display:block;color:var(--muted);font-weight:400}.tpch .m{margin:0}
+.tpin .tpns,.tpsec .tpns{align-self:stretch;width:100%;min-height:48px;border:0;background:var(--soft);color:var(--onsoft,var(--text));font-weight:600}
+.tpbig{margin:4px 0 2px;font-size:28px;font-weight:700;line-height:1.15}
+.tpbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 14px}.tpbar p{margin:0}.tpbar b{font-weight:600}.tpbar small{display:block;color:var(--muted);font-size:14px;margin-top:2px}.tpsafe{margin:4px 0 18px}
+@media(min-width:760px){.tpbar{padding:8px 20px;border-radius:var(--r-card);background:var(--bg)}}
+@media(max-width:759px){.tpbar{margin:0 0 6px}.tpsec .phtype{margin:0}}
