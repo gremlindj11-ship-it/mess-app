@@ -1,0 +1,245 @@
+{
+  "topic": "Phobias",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers specific phobias, social anxiety and agoraphobia, fainting with blood and needles, telling phobias from panic disorder, exposure therapy and medicines.",
+  "not_covered": "The gaps list session numbers, drug doses and the length of symptoms needed for a diagnosis.",
+  "idea": "A phobia makes people avoid the thing they fear. That can cost them their health care, or even going outside.",
+  "idea_rows": [
+    3,
+    14,
+    18
+  ],
+  "predict": {
+    "q": "Someone has a specific phobia of spiders and asks for a tablet. What is the treatment of choice?",
+    "opts": [
+      "An SSRI",
+      "Exposure-based therapy",
+      "A beta blocker before each spider"
+    ],
+    "a": 1,
+    "step": 2,
+    "why": "For specific phobias, psychological treatment is the treatment of choice, particularly exposure. Medicines are generally thought to be of limited benefit.",
+    "rows": [
+      20,
+      28
+    ]
+  },
+  "explain": {
+    "q": "How do you treat a specific phobia, and how is social anxiety different?",
+    "check": [
+      "Specific phobia: exposure, usually step by step",
+      "Medicines do little for a specific phobia",
+      "Social anxiety: CBT first, with an SSRI as an option"
+    ],
+    "rows": [
+      20,
+      21,
+      28,
+      25,
+      27
+    ]
+  },
+  "steps": [
+    {
+      "h": "Which kind is it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 3,
+          "short": "Specific: an intense fear of one thing or situation, usually with avoidance."
+        },
+        {
+          "row": 6,
+          "short": "Social anxiety: a lasting, overwhelming fear of social situations."
+        },
+        {
+          "row": 5,
+          "short": "Agoraphobia: fear of places where it might be hard to escape, or where something could go wrong."
+        },
+        {
+          "row": 13,
+          "short": "It is often set off by crowds, open spaces, public transport or shops."
+        },
+        {
+          "row": 14,
+          "short": "Some people can't go outside at all."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "A phobia is a type of anxiety condition, usually set off by one particular thing or situation, such as animals or heights."
+        },
+        {
+          "row": 4,
+          "short": "Some are triggered only by contact with the feared thing, such as animals, flying, heights, small spaces or blood."
+        }
+      ]
+    },
+    {
+      "h": "What do you ask?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Is the fear marked, and does it cause distress, stop them doing things or make them avoid it?"
+        },
+        {
+          "row": 10,
+          "short": "It can bring dizziness, palpitations, chest tightness, nausea and a fear of dying."
+        },
+        {
+          "row": 16,
+          "short": "Social anxiety is more than shyness: it doesn't go away, and it affects daily life."
+        },
+        {
+          "row": 17,
+          "short": "Look for depression, generalised anxiety and panic disorder alongside social anxiety."
+        },
+        {
+          "row": 15,
+          "short": "Panic disorder or a phobia? Ask what they fear, whether attacks are expected, and what they avoid."
+        },
+        {
+          "row": 18,
+          "short": "With a fear of needles or blood, ask whether they are avoiding health care."
+        }
+      ],
+      "more": [
+        {
+          "row": 12,
+          "short": "Social anxiety: avoiding group conversations, eating with others and parties, and worrying about blushing."
+        },
+        {
+          "row": 19,
+          "short": "Agoraphobia is diagnosed by asking about worries and physical symptoms, which also helps to find what may be causing them."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Specific phobia: psychological treatment, above all exposure."
+        },
+        {
+          "row": 21,
+          "short": "Going step by step is easier to bear, and there is no evidence that going all in works better."
+        },
+        {
+          "row": 23,
+          "short": "Fear of blood or needles: tensing the muscles during exposure is often used to make fainting less likely."
+        },
+        {
+          "row": 28,
+          "short": "Medicines generally do little for a specific phobia."
+        },
+        {
+          "row": 25,
+          "short": "Social anxiety: CBT is generally the best treatment. An SSRI is another option."
+        },
+        {
+          "row": 26,
+          "short": "Agoraphobia: a talking therapy, usually CBT, before medicine or a specialist."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "For specific phobias, virtual reality exposure is well tolerated, although exposure to the real situation remains the gold standard."
+        },
+        {
+          "row": 24,
+          "short": "Exposure therapy is based on the idea that repeated contact with the feared thing reduces fear."
+        },
+        {
+          "row": 27,
+          "short": "A selective serotonin reuptake inhibitor is an option, but it is usually not used in children and young people."
+        }
+      ]
+    },
+    {
+      "h": "Why does it start, and why does it stay?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Many follow a frightening event. They usually start in a child, a teenager or a young adult."
+        },
+        {
+          "row": 8,
+          "short": "It is likelier with a frightening childhood experience, or a relative with a phobia."
+        },
+        {
+          "row": 29,
+          "short": "In social anxiety, habits such as avoiding eye contact feel safe, but keep the fear going."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "With blood, injury or injections, blood pressure and heart rate increase and then drop suddenly, resulting in fainting."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Phobias",
+          "url": "https://www.nhs.uk/mental-health/conditions/phobias/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "For a specific phobia, exposure is the treatment of choice.",
+    "Medicines do little for a specific phobia.",
+    "Fear of needles can keep people away from health care."
+  ],
+  "remember_rows": [
+    [
+      20
+    ],
+    [
+      28
+    ],
+    [
+      18
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "How long symptoms must last for a diagnosis"
+    },
+    {
+      "t": "The number of therapy sessions"
+    },
+    {
+      "t": "Drug doses"
+    },
+    {
+      "t": "Phobias in autistic people"
+    },
+    {
+      "t": "How long symptoms must last before you can call it a phobia"
+    },
+    {
+      "t": "Ruling out a physical cause the first time someone has palpitations or chest tightness"
+    },
+    {
+      "t": "Asking about suicidal thoughts"
+    },
+    {
+      "t": "Phobias in autistic people"
+    }
+  ],
+  "trim": true
+}
