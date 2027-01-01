@@ -1,0 +1,212 @@
+{
+ "topic": "Dexamethasone",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "dexa-sba-tumour",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What is it for?",
+   "stem": "A 59-year-old man has taken dexamethasone for swelling around brain metastases for ten weeks. He now struggles to rise from a chair and climb stairs. His arms and legs are weak near the shoulders and hips. Sensation, reflexes, bladder function and creatine kinase are normal, and he has no pain.",
+   "task": "What is the most likely cause of his weakness?",
+   "options": [
+    {
+     "t": "Steroid myopathy",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Polymyositis",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "His creatine kinase is normal."
+    },
+    {
+     "t": "Spinal cord compression",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "His sensation, reflexes and bladder function are normal, and his arms are weak too."
+    },
+    {
+     "t": "Guillain-Barré syndrome",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "His reflexes are normal and the weakness is near the shoulders and hips."
+    },
+    {
+     "t": "Growth of the metastases",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "Weakness near the shoulders and hips after weeks of dexamethasone fits a drug effect."
+    }
+   ],
+   "idea": "Dexamethasone toxicity includes myopathy, and rises with cumulative dose and duration."
+  },
+  {
+   "id": "dexa-sba-croup",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What is it for?",
+   "stem": "A 2-year-old boy has had a runny nose for two days and a barking cough since last night. He is playing and drinking. He has no stridor at rest and no chest recession. Temperature is 37.8 °C, respiratory rate 28 breaths per minute and oxygen saturation 98% in air.",
+   "task": "What is the most appropriate treatment?",
+   "options": [
+    {
+     "t": "A single dose of oral dexamethasone",
+     "role": "key",
+     "rows": [
+      8
+     ]
+    },
+    {
+     "t": "A single dose of nebulised adrenaline",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This is for more severe croup; he has no stridor at rest or recession."
+    },
+    {
+     "t": "A short course of oral amoxicillin",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "This picture fits croup, which is usually viral and treated with a steroid."
+    },
+    {
+     "t": "A short course of inhaled salbutamol",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "This relaxes the lower airways and does not reduce swelling in the larynx."
+    },
+    {
+     "t": "Fluids and rest without any medicine",
+     "role": "do not",
+     "rows": [
+      8
+     ],
+     "why": "A corticosteroid is the mainstay for all patients with croup, including mild cases."
+    }
+   ],
+   "idea": "Corticosteroids, most commonly dexamethasone, are the mainstay of treatment for all patients with croup."
+  },
+  {
+   "id": "dexa-sba-thirst",
+   "kind": "why",
+   "answer_first": true,
+   "story_step": "What can it do?",
+   "stem": "A 66-year-old man has taken dexamethasone for three weeks for a brain metastasis. He is thirsty, passing a lot of urine and getting up at night to do so. Capillary glucose is 19.4 mmol/L and ketones are normal. HbA1c was normal before treatment. Calcium and sodium are normal.",
+   "task": "Which mechanism best explains his symptoms?",
+   "options": [
+    {
+     "t": "Increased gluconeogenesis in the liver",
+     "role": "key",
+     "rows": [
+      16,
+      15
+     ]
+    },
+    {
+     "t": "Reduced vasopressin from the pituitary",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "Diabetes insipidus from a pituitary metastasis causes thirst, but not high glucose."
+    },
+    {
+     "t": "Increased calcium release from bone",
+     "role": "elsewhere",
+     "rows": [
+      16
+     ],
+     "why": "High calcium from bone metastases causes thirst, but his calcium is normal."
+    },
+    {
+     "t": "Reduced cortisol from the adrenal cortex",
+     "role": "do not",
+     "rows": [
+      27,
+      16
+     ],
+     "why": "Adrenal suppression can occur, but too little glucocorticoid lowers glucose."
+    },
+    {
+     "t": "Increased sodium retention by the kidney",
+     "role": "do not",
+     "rows": [
+      5
+     ],
+     "why": "Dexamethasone has no mineralocorticoid activity, and his sodium is normal."
+    }
+   ],
+   "idea": "Glucocorticoids cause high blood glucose, by inhibiting insulin secretion, increasing insulin resistance in peripheral tissues and stimulating gluconeogenesis in the liver."
+  },
+  {
+   "id": "dexa-sba-chickenpox",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "Who should you worry about?",
+   "stem": "A 57-year-old woman has taken dexamethasone daily for a month as part of treatment for myeloma. Her grandson stayed with her yesterday and has woken today with chickenpox. She does not think she has ever had it. She feels well, has no rash and phones the ward for advice.",
+   "task": "What is the most appropriate advice?",
+   "options": [
+    {
+     "t": "Have an urgent assessment today",
+     "role": "key",
+     "rows": [
+      18,
+      17
+     ]
+    },
+    {
+     "t": "Come in if a rash appears",
+     "role": "do not",
+     "rows": [
+      18,
+      17
+     ],
+     "why": "Possible exposure needs urgent contact; waiting risks severe infection."
+    },
+    {
+     "t": "Stop dexamethasone today",
+     "role": "do not",
+     "rows": [
+      28,
+      27
+     ],
+     "why": "Stopping suddenly can cause withdrawal symptoms or make the condition worse."
+    },
+    {
+     "t": "Have a chickenpox vaccine",
+     "role": "do not",
+     "rows": [
+      22
+     ],
+     "why": "This is a live vaccine, which is a concern while the immune system is weakened."
+    },
+    {
+     "t": "Mention it at her next clinic",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "The advice is to contact a doctor urgently after possible exposure."
+    }
+   ],
+   "idea": "People taking dexamethasone should avoid contact with anyone who has shingles, chickenpox or measles, and contact their doctor urgently if they may have been exposed."
+  }
+ ]
+}
