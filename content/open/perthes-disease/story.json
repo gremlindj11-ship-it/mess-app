@@ -1,0 +1,248 @@
+{
+  "topic": "Perthes disease",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers loss of blood supply to the femoral head, limp and pain, limited hip movement, X-ray and MRI, containment, surgery and prognosis.",
+  "not_covered": "The gaps list X-ray grading in detail, how often to repeat X-rays, limits on sport, and exact ages for surgery.",
+  "idea": "Perthes disease affects a child's growing hip, and how it turns out depends on age, how much of the femoral head is involved and how round it stays while it heals.",
+  "idea_rows": [
+    28
+  ],
+  "predict": {
+    "q": "A child has a limp from Perthes disease. Which hip movements are most limited?",
+    "opts": [
+      "Abduction and internal rotation",
+      "Flexion and extension",
+      "External rotation and adduction"
+    ],
+    "a": 0,
+    "step": 0,
+    "why": "Hip movement is limited, especially abduction and internal rotation.",
+    "rows": [
+      12
+    ]
+  },
+  "explain": {
+    "q": "How does Perthes disease show itself?",
+    "check": [
+      "A limp, with hip pain spreading to the thigh and knee, though it can be painless",
+      "Limited abduction and internal rotation",
+      "Sometimes a shorter leg"
+    ],
+    "rows": [
+      10,
+      12,
+      13
+    ]
+  },
+  "steps": [
+    {
+      "h": "What do you see?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 10,
+          "short": "A limp, with hip pain spreading to the thigh and knee. Sometimes the limp is painless."
+        },
+        {
+          "row": 12,
+          "short": "The hip won't move fully, especially abduction and internal rotation."
+        },
+        {
+          "row": 13,
+          "short": "In some, the leg is shorter."
+        },
+        {
+          "row": 7,
+          "short": "Boys get it several times more often than girls."
+        }
+      ],
+      "more": [
+        {
+          "row": 8,
+          "short": "Perthes disease usually starts between the ages of 3 and 12, with a peak between 5 and 7 years."
+        },
+        {
+          "row": 9,
+          "short": "In a study from the Liverpool area, Perthes disease was more common in lower social classes."
+        },
+        {
+          "row": 11,
+          "short": "Clinical signs of Legg-Calvé-Perthes disease are hip as well as knee pain, reluctance to move, and limited range of motion, especially in abduction and internal rotation of the hip joint."
+        }
+      ]
+    },
+    {
+      "h": "What else could the limp be?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 16,
+          "short": "A child with sudden pain in the hip, knee or thigh: call 999 or go to A&E."
+        },
+        {
+          "row": 17,
+          "short": "A limping child who can't bear weight, or is unwell with a fever, needs emergency assessment."
+        },
+        {
+          "row": 18,
+          "short": "On X-ray, look-alikes include transient synovitis, epiphyseal dysplasia and juvenile arthritis (more in the full wording)."
+        },
+        {
+          "row": 19,
+          "short": "Perthes is rare in children much younger or older than usual, so think again."
+        }
+      ]
+    },
+    {
+      "h": "How do you prove it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 14,
+          "short": "Plain X-rays are the main test, but they can be normal early on."
+        },
+        {
+          "row": 33,
+          "short": "MRI helps early, when signs don't yet show on X-ray."
+        }
+      ]
+    },
+    {
+      "h": "What is happening to the bone?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 32,
+          "short": "It is avascular necrosis: bone at the top of the femur dies."
+        },
+        {
+          "row": 4,
+          "short": "Dead bone is weaker, so it can be squashed out of shape by normal loads."
+        },
+        {
+          "row": 27,
+          "short": "It heals by itself, in stages, over years."
+        },
+        {
+          "row": 6,
+          "short": "Nobody knows the cause. It probably has several."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Legg-Calvé-Perthes disease (LCPD) is an avascular osteonecrosis of the proximal femoral epiphysis and a subsequent ossification disorder in children with skeletal immaturity."
+        },
+        {
+          "row": 5,
+          "short": "A classification of Legg-Calvé-Perthes disease proposed in 1922 has four stages: osteonecrosis stage, fragmentation stage, reossification stage, and healed stage."
+        }
+      ]
+    },
+    {
+      "h": "How do you treat it?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "There is no treatment for the cause, so the main aim is to keep the head contained in its socket."
+        },
+        {
+          "row": 34,
+          "short": "Young children often do well without surgery. It may be needed if there are head-at-risk signs or movement is being lost."
+        },
+        {
+          "row": 31,
+          "short": "Rest and anti-inflammatories may ease a painful or stiff hip."
+        },
+        {
+          "row": 25,
+          "short": "Containment surgery is usually for older children with severe collapse."
+        },
+        {
+          "row": 26,
+          "short": "It isn't settled whether surgery beats other care: there are no randomised trials."
+        },
+        {
+          "row": 23,
+          "short": "In general, surgery is not necessary at early stages with full, painless range of motion and low radiological risk."
+        }
+      ],
+      "more": [
+        {
+          "row": 21,
+          "short": "Surgery aims to improve containment, to restore hip function and prevent further damage leading to premature osteoarthritis."
+        },
+        {
+          "row": 24,
+          "short": "Patients with hip pain or stiffness should rest for 5 to 7 days, and nonsteroidal anti-inflammatory drugs may be prescribed."
+        }
+      ]
+    },
+    {
+      "h": "How will it turn out?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 28,
+          "short": "It depends on how much of the head is involved, the child's age and how round it stays."
+        },
+        {
+          "row": 30,
+          "short": "In general, younger children do better than older ones, and adolescents have a poor outlook."
+        }
+      ],
+      "more": [
+        {
+          "row": 29,
+          "short": "In general, patients five to seven years old have a better prognosis than older ones, and adolescents have a poor prognosis."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Limping in children",
+          "url": "https://www.nhs.uk/conditions/limp-in-children/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Abduction and internal rotation of the hip are the movements most limited.",
+    "The outlook depends on age, how much is involved and how round the head stays.",
+    "There are no randomised trials showing whether surgery works better."
+  ],
+  "remember_rows": [
+    [
+      12
+    ],
+    [
+      28
+    ],
+    [
+      26
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "X-ray grading systems in detail"
+    },
+    {
+      "t": "How often to repeat X-rays"
+    },
+    {
+      "t": "Limits on sport and running"
+    },
+    {
+      "t": "Exact ages at which surgery is offered"
+    }
+  ],
+  "trim": true
+}
