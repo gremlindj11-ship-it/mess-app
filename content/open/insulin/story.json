@@ -1,0 +1,243 @@
+{
+  "topic": "Insulin",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers how insulin lowers glucose and potassium, the types and regimens, hypoglycaemia and injection site problems, interactions, and why insulin is not stopped in illness.",
+  "not_covered": "The gaps list doses, treating a mild hypo, timing around meals and blood glucose targets.",
+  "idea": "Insulin lets glucose into cells and holds back fat breakdown. Too much causes a hypo. None at all lets ketones build up.",
+  "idea_rows": [
+    2,
+    9,
+    17
+  ],
+  "steps": [
+    {
+      "h": "How does it work?",
+      "section": "Pathophysiology",
+      "pts": [
+        {
+          "row": 2,
+          "short": "In muscle, it brings glucose transporters to the cell surface. Glucose goes in, and blood glucose falls."
+        },
+        {
+          "row": 3,
+          "short": "In fat, it stores fat and stops it being broken down."
+        },
+        {
+          "row": 24,
+          "short": "It moves potassium into cells too, so insulin with glucose treats acute hyperkalaemia."
+        },
+        {
+          "row": 4,
+          "short": "That is why a variable rate infusion runs with potassium as well as glucose."
+        }
+      ]
+    },
+    {
+      "h": "Who needs it, and which one?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 7,
+          "short": "Type 1 diabetes: for life. Type 2: may be needed when other medicines haven't worked."
+        },
+        {
+          "row": 8,
+          "short": "Basal-bolus: a rapid one with meals, on top of a longer-acting one."
+        },
+        {
+          "row": 6,
+          "short": "A mixed insulin is an intermediate and a rapid or short one together."
+        }
+      ],
+      "more": [
+        {
+          "row": 5,
+          "short": "Rapid: aspart, lispro. Short: soluble. Intermediate: NPH. Long: glargine, detemir, degludec. Ultra-long: icodec."
+        }
+      ]
+    },
+    {
+      "h": "When it goes wrong",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 9,
+          "short": "Too much: a hypo. If severe, confusion, a seizure or loss of consciousness."
+        },
+        {
+          "row": 28,
+          "short": "A severe hypo: call an ambulance."
+        },
+        {
+          "row": 25,
+          "short": "Unconscious: nothing to eat or drink. They can't swallow safely."
+        },
+        {
+          "row": 26,
+          "short": "Recovery position, and glucagon straight away if there is some and someone knows how."
+        },
+        {
+          "row": 22,
+          "short": "Hypo symptoms while driving: stop driving."
+        },
+        {
+          "row": 10,
+          "short": "Weight gain, swollen legs, and fatty lumps where they inject."
+        }
+      ],
+      "more": [
+        {
+          "row": 11,
+          "short": "Amyloid can build up at the site too, and it blocks absorption."
+        },
+        {
+          "row": 13,
+          "short": "Moving away from a lump suddenly can cause a hypo. Get advice first, and check glucose closely."
+        },
+        {
+          "row": 12,
+          "short": "So rotate the site within the same area."
+        },
+        {
+          "row": 27,
+          "short": "No glucagon, nobody who can use it, or they've been drinking alcohol: an ambulance."
+        }
+      ]
+    },
+    {
+      "h": "Before you prescribe",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 21,
+          "short": "Check the strength. Some insulins are more concentrated than standard."
+        },
+        {
+          "row": 14,
+          "short": "Kidney failure: insulin lasts longer, so hypos can be severe."
+        },
+        {
+          "row": 16,
+          "short": "Ask about other diabetes drugs, beta blockers, clarithromycin, ACE inhibitors and the pill."
+        },
+        {
+          "row": 15,
+          "short": "Fine with breastfeeding. In pregnancy the dose may need to change."
+        }
+      ]
+    },
+    {
+      "h": "In hospital, and when ill",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 17,
+          "short": "Vomiting or diarrhoea: do not stop insulin unless a doctor says so. Ketones can build up. The dose may need adjusting."
+        },
+        {
+          "row": 18,
+          "short": "A gap around a variable rate infusion can do the same, so a modified basal dose is often continued."
+        },
+        {
+          "row": 19,
+          "short": "On an infusion, check capillary glucose again and again, or a hypo can be missed."
+        },
+        {
+          "row": 20,
+          "short": "Sliding scale injections alone don't give good control. They only react once glucose is already high."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Insulin",
+          "url": "https://www.nhs.uk/medicines/insulin/"
+        }
+      ]
+    },
+    {
+      "h": "What if something goes wrong?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 31,
+          "short": "Swollen lips, throat or tongue, a tight throat, or struggling to breathe: call 999."
+        },
+        {
+          "row": 29,
+          "short": "Took too much? They need advice from their diabetes team, or NHS 111."
+        },
+        {
+          "row": 30,
+          "short": "Missed a dose: follow the advice of their diabetes team, and never double up."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Vomiting: keep the insulin going, but the dose may need adjusting.",
+    "Change from a lumpy site carefully. It can cause a hypo.",
+    "Sliding scale injections alone only chase the glucose."
+  ],
+  "moves": [
+    {
+      "move": "mechanism first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Insulin doses and blood glucose targets"
+    },
+    {
+      "t": "How to treat a mild hypo"
+    },
+    {
+      "t": "How long before a meal each insulin is given"
+    },
+    {
+      "t": "How to adjust doses for exercise"
+    },
+    {
+      "t": "What to do for a severe hypo, until those facts are checked"
+    }
+  ],
+  "predict": {
+    "q": "Someone with type 1 diabetes is vomiting and can't eat. Should they skip their insulin?",
+    "opts": [
+      "Yes, with no food they'd go hypo",
+      "Yes, until they can eat",
+      "No, keep taking it, though the dose may change"
+    ],
+    "a": 2,
+    "step": 4,
+    "why": "Without insulin, glucose can rise and ketones can build up, even when they are not eating. The dose may need adjusting.",
+    "rows": [
+      17
+    ]
+  },
+  "explain": {
+    "q": "Why should insulin not be stopped during vomiting?",
+    "check": [
+      "Glucose can rise",
+      "Ketones can build up",
+      "The dose may need adjusting instead"
+    ],
+    "rows": [
+      17
+    ]
+  },
+  "remember_rows": [
+    [
+      17
+    ],
+    [
+      13
+    ],
+    [
+      20
+    ]
+  ],
+  "trim": true
+}

@@ -1,0 +1,274 @@
+{
+ "topic": "Head and neck cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "hnc-sba-node",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What about a lump in the neck?",
+   "stem": "A 58-year-old man has had a painless lump in the right side of his neck for 6 weeks. He has never smoked. It is firm, 3 cm across and below the angle of the jaw. No abnormality is seen in his mouth, and nasendoscopy in the neck lump clinic is normal.",
+   "task": "What is the most appropriate next investigation?",
+   "options": [
+    {
+     "t": "Ultrasound-guided needle sampling",
+     "role": "key",
+     "rows": [
+      18
+     ]
+    },
+    {
+     "t": "Open excision of the node",
+     "role": "do not",
+     "rows": [
+      18
+     ],
+     "why": "Sampling is right, but it is best done with a needle under ultrasound guidance."
+    },
+    {
+     "t": "PET-CT of the whole body",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      18
+     ],
+     "why": "A fair guess. This looks for a hidden primary once squamous cell carcinoma has been confirmed in the node."
+    },
+    {
+     "t": "Panendoscopy with bilateral tonsillectomy",
+     "role": "elsewhere",
+     "rows": [
+      20,
+      18
+     ],
+     "why": "This also comes after squamous cell carcinoma has been confirmed in the node."
+    },
+    {
+     "t": "CT of the neck and chest",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      18
+     ],
+     "why": "CT is used to image a cancer once it is known. It would not show what the lump is."
+    }
+   ],
+   "idea": "He has a firm neck lump and no primary has been found, but nobody knows yet what the lump is. The node should be sampled first, and ultrasound-guided needle sampling is the best way. A PET-CT and tonsillectomy come later, if it shows squamous cell carcinoma."
+  },
+  {
+   "id": "hnc-sba-npc",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What do they notice?",
+   "stem": "A 47-year-old man born in Hong Kong has had blocked hearing in his left ear for 3 months. He has a blocked nose on the left with occasional nosebleeds. There is fluid behind the left eardrum. Two firm lumps are felt high in the left side of his neck. His voice and swallowing are normal.",
+   "task": "Which diagnosis best explains all of these findings?",
+   "options": [
+    {
+     "t": "Nasopharyngeal carcinoma",
+     "role": "key",
+     "rows": [
+      15
+     ]
+    },
+    {
+     "t": "Laryngeal carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      12,
+      15
+     ],
+     "why": "This can cause a neck lump, but its most common symptoms include a hoarse voice and painful or difficult swallowing. His are normal."
+    },
+    {
+     "t": "HPV-related tonsil carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      15
+     ],
+     "why": "A fair guess for a neck lump at his age, but it is a tumour at the Eustachian tube that explains the fluid in his ear."
+    },
+    {
+     "t": "Oral cavity carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      5,
+      15
+     ],
+     "why": "It is a tumour at the opening of the Eustachian tube, behind the nose, that explains the fluid in his ear."
+    },
+    {
+     "t": "Spread from a lung carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      15
+     ],
+     "why": "Lung tumours are more common in people with head and neck cancer, but this would not explain the fluid in his ear."
+    }
+   ],
+   "idea": "He has fluid behind one eardrum with hearing loss, a blocked nose on the same side and lumps in his neck. A nasopharyngeal tumour can block the opening of the Eustachian tube, which leads to otitis media with effusion. That would explain his ear."
+  },
+  {
+   "id": "hnc-sba-hoarse",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What do they notice?",
+   "stem": "A 66-year-old woman who smokes 20 cigarettes a day has had left earache for seven weeks. Her ear canal, eardrum and hearing are normal, and her dentist has found no cause. Over the same time her voice has become husky, and it now hurts to swallow. She has lost 4 kg.",
+   "task": "What is the most likely cause of her earache?",
+   "options": [
+    {
+     "t": "Laryngeal cancer",
+     "role": "key",
+     "rows": [
+      12,
+      13,
+      3
+     ]
+    },
+    {
+     "t": "Nasopharyngeal cancer",
+     "role": "elsewhere",
+     "rows": [
+      15,
+      12
+     ],
+     "why": "A fair guess, but it affects the ear by blocking the Eustachian tube, which causes fluid and hearing loss. Hers are normal."
+    },
+    {
+     "t": "Acid reflux",
+     "role": "elsewhere",
+     "rows": [
+      29,
+      12
+     ],
+     "why": "Other conditions often cause these symptoms, but hers have lasted seven weeks with weight loss, and she smokes."
+    },
+    {
+     "t": "Middle ear infection",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      12
+     ],
+     "why": "Her eardrum and hearing are normal, and this would not explain her voice or painful swallowing."
+    },
+    {
+     "t": "Jaw joint pain",
+     "role": "elsewhere",
+     "rows": [
+      13,
+      12
+     ],
+     "why": "This would not explain her husky voice or weight loss."
+    }
+   ],
+   "idea": "Her ear is normal, so the pain is probably coming from somewhere else. She also has a husky voice that has not gone away, painful swallowing and weight loss, and she smokes. All of these, and persistent earache, are symptoms of laryngeal cancer."
+  },
+  {
+   "id": "hnc-sba-unknown",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "What about a lump in the neck?",
+   "stem": "A 61-year-old man has a neck node that contains squamous cell carcinoma. Examination of the mouth, throat, larynx and skin is normal. CT of the neck and chest shows no primary tumour. He is otherwise well.",
+   "task": "Which scan should be done next?",
+   "options": [
+    {
+     "t": "PET-CT of the whole body",
+     "role": "key",
+     "rows": [
+      20,
+      19
+     ]
+    },
+    {
+     "t": "MRI of the head and neck",
+     "role": "elsewhere",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "A fair guess, as MRI is used to image a primary that has been found. For an unknown primary the scan is PET-CT."
+    },
+    {
+     "t": "Ultrasound of the neck",
+     "role": "elsewhere",
+     "rows": [
+      18,
+      20
+     ],
+     "why": "This guides sampling of the node, which has already been done."
+    },
+    {
+     "t": "CT of the abdomen and pelvis",
+     "role": "elsewhere",
+     "rows": [
+      20
+     ],
+     "why": "For an unknown primary the scan is a whole-body PET-CT."
+    },
+    {
+     "t": "Repeat CT of the neck next month",
+     "role": "do not",
+     "rows": [
+      19,
+      20
+     ],
+     "why": "CT has not found the primary, and for an unknown primary the scan is PET-CT."
+    }
+   ],
+   "idea": "His node contains squamous cell carcinoma, but examination and CT have not found where it started. That is a cancer with an unknown primary. These patients should have a whole-body PET-CT, as well as panendoscopy with biopsies and bilateral tonsillectomy."
+  },
+  {
+   "id": "hnc-sba-smoke",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "How do you help them through it?",
+   "stem": "A 63-year-old man is about to start radiotherapy with cisplatin for cancer of the tongue base. He smokes 15 cigarettes a day and asks why the team keeps telling him to stop now that he already has cancer. He eats well and has no pain.",
+   "task": "Which risk of radiotherapy is greater if he keeps smoking?",
+   "options": [
+    {
+     "t": "Osteoradionecrosis of the jaw",
+     "role": "key",
+     "rows": [
+      27
+     ]
+    },
+    {
+     "t": "Loss of thyroid function",
+     "role": "do not",
+     "rows": [
+      27
+     ],
+     "why": "Continued smoking is linked with bone damage and hospital care, not with thyroid failure."
+    },
+    {
+     "t": "Reactivation of Epstein-Barr virus",
+     "role": "elsewhere",
+     "rows": [
+      7
+     ],
+     "why": "This virus is linked to the cause of nasopharyngeal carcinoma, not to side effects."
+    },
+    {
+     "t": "Otitis media with effusion",
+     "role": "elsewhere",
+     "rows": [
+      15
+     ],
+     "why": "This comes from a tumour blocking the Eustachian tube."
+    },
+    {
+     "t": "Leukoplakia of the cheeks",
+     "role": "elsewhere",
+     "rows": [
+      8
+     ],
+     "why": "This is a premalignant lesion, not a side effect of radiotherapy."
+    }
+   ],
+   "idea": "People with head and neck cancer who keep smoking during radiotherapy are more likely to develop osteoradionecrosis and to need hospital care during treatment."
+  }
+ ]
+}
