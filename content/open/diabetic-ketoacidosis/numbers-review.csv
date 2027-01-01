@@ -37,3 +37,16 @@ row,figure,where,verdict,why
 53,3.0 mmol,pmc12080986 b8.s2,rejected,"gemini: While the source mentions a ketone concentration >3.0 mmol/L and DKA criteria, it does not support the statement's claim regarding >90% sensitivity and specificity."
 54,7.3,pmc10289692 b50.s2,rejected,"gemini: The source specifies arterial pH, whereas the statement claims UK guidelines use venous pH."
 63,3 mmol,pmc13284666 b10.s4,rejected,"gemini: The source gives a bicarbonate concentration cutoff of <18.0 mmol/L, whereas the statement claims it is below 15 mmol/L."
+19,3.0 mmol,pmc13284666 b10.s4,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.068, below 0.15; not sent to the judge"
+19,7.3,pmc5375966 b13.s1,rejected,"filter: filter (Xenova/nli-deberta-v3-xsmall): support score 0.026, below 0.15; not sent to the judge"
+8,2,pmc13284666 b10.s4,rejected,"llama: The source sentence mentions ketonuria of 2+ or more, but the statement's figure is 2, which is not clearly related to the source sentence's information."
+19,3.0 mmol,pmc5375966 b11.s2,rejected,"llama: The source sentence mentions a level >3 mmol/L for ketoacidosis, but the statement's context is about hyperosmolar hyperglycaemic state with beta-hydroxybutyrate below 3.0 mmol/L, which is a different"
+44,first hour,pmc10416834 b26.s1,accepted,two checkers: gemini and llama
+54,7.3,pmc11343900 b63.s3,rejected,"llama: The source sentence mentions pH ≥7.3 in the context of not having acidosis, which is different from using a pH below 7.3 for diagnosing acidosis."
+60,3.5 mmol,pmc13284666 b22.s8,accepted,two checkers: gemini and llama
+60,10 mmol,pmc13284666 b22.s7,accepted,two checkers: gemini and llama
+61,first hour,pmc10416834 b26.s1,accepted,two checkers: gemini and llama
+62,14 mmol,pmc13284666 b20.s6,accepted,two checkers: gemini and llama
+64,0.6 mmol,pmc13284666 b25.s16,accepted,two checkers: gemini and llama
+64,7.3,pmc13284666 b25.s16,accepted,two checkers: gemini and llama
+64,18 mmol,pmc12080986 b18.s2,accepted,two checkers: gemini and llama
