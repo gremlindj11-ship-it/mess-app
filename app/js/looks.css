@@ -1,0 +1,21 @@
+/* Look-ups (js/looks.js): the page, and your answers on a topic and on a log. */
+.lkp{max-width:720px}.lkp h1{margin:0 0 14px;font-size:clamp(28px,4vw,40px);outline:0}
+.lkp textarea{font-size:17px;line-height:1.45;field-sizing:content}
+.lkp .lkq{display:block;width:100%;margin:0;padding:14px 16px;border:0;border-radius:var(--r-card);resize:none;min-height:56px;background:var(--warm);color:var(--onwarm);font-family:inherit;font-size:20px;font-weight:600;line-height:1.35}
+.lkq:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+.lkp .tlink{min-height:44px;margin:0}.lkp .lkq+p{margin:0}.lkgoes{display:flex;flex-wrap:wrap;align-items:center;gap:0 8px;margin:4px 0}
+.lookbox{margin:4px 0 12px}
+.lkfolds{margin:4px 0 18px;border-bottom:1px solid var(--line)}.lkfold{border-top:1px solid var(--line)}
+.lkfold>button,.lookrow{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;min-height:48px;padding:10px 2px;border:0;background:none;color:var(--text);font:inherit;text-align:left;cursor:pointer;overflow-wrap:anywhere}
+.lkfold>button span,.lookrow span{min-width:0}.lkfold.on>button{font-weight:600}
+.lkfold i{flex:none;width:9px;height:9px;margin-right:6px;border:solid var(--muted);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}.lkfold.on i{transform:translateY(2px) rotate(225deg)}
+.lkfold .nlist{padding-bottom:14px}
+.lookrow{border-top:1px solid var(--line)}.lookrow small{flex:none;color:var(--muted);font-size:14px}
+.lkfold>button:focus-visible,.lookrow:focus-visible,.lkmine:focus-visible{outline:2px solid var(--mark);outline-offset:-2px}
+.lkwarn{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:8px;padding:6px 14px;border-radius:var(--r-ctl);background:var(--warm);color:var(--onwarm)}.lkwarn:empty,#lkwhere:empty{display:none}.lkwarn p{margin:0;font-weight:500}.lkwarn .tlink{flex:none;color:inherit}
+#lkwhere{margin:8px 0 0}.lkgo{align-items:center;gap:18px;margin:14px 0 30px}.lkgo .btn{min-height:48px;padding:0 28px}
+.lkrest h2{margin:0 0 6px;font-size:17px}.lkrest summary{display:inline-flex;align-items:center}
+.lkmine{display:block;width:100%;margin:8px 0;padding:12px 14px;border:0;border-radius:var(--r-card);background:color-mix(in srgb,var(--text) 6%,var(--surface));color:var(--text);font:inherit;font-size:15px;text-align:left;cursor:pointer;overflow-wrap:anywhere}
+.lkmine b{display:block;font-weight:600}.lkmine span{display:block;margin-top:4px;white-space:pre-line}.lkmine small{display:block;margin-top:6px;color:var(--muted);font-size:13px}
+.lknote{margin-top:18px}.lknote h3{margin:0;font-size:16px}
+@media(min-width:1000px){.lkp{max-width:1180px}.lktwo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:start}.lktwo>:last-child{position:sticky;top:20px}.lkp #lka{min-height:130px}}

@@ -1,0 +1,254 @@
+{
+  "topic": "Obesity",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "public sector information under the Open Government Licence v3.0 and open-access review papers",
+  "covers": "It covers what obesity is, why it develops, how excess fat harms the body, how it is measured, and lifestyle, medicine and surgical treatment.",
+  "not_covered": "The gaps list obesity in children, pregnancy, exact prescribing rules for weight loss medicines and long-term follow-up after surgery.",
+  "idea": "Extra fat does more than strain the joints. It raises the risk of diabetes, heart disease and some cancers, and it can get in the way of breathing.",
+  "idea_rows": [
+    14,
+    17
+  ],
+  "predict": {
+    "q": "A very muscular rugby player has a BMI in the obese range. Is that enough to say they have obesity?",
+    "opts": [
+      "Yes, BMI measures body fat directly",
+      "Yes, unless they feel breathless",
+      "No, BMI can't tell muscle from fat"
+    ],
+    "a": 2,
+    "step": 0,
+    "why": "The BMI calculator cannot tell muscle from fat, so a very muscular person may be placed in the obese category without a lot of body fat.",
+    "rows": [
+      6
+    ]
+  },
+  "explain": {
+    "q": "What can BMI miss, and what would you offer someone with obesity?",
+    "check": [
+      "It can't tell muscle from fat",
+      "Measure the waist too",
+      "Weight management programmes, medicines or surgery, alongside diet and activity"
+    ],
+    "rows": [
+      6,
+      3,
+      21,
+      24
+    ]
+  },
+  "steps": [
+    {
+      "h": "How do you measure it?",
+      "section": "Investigations",
+      "pts": [
+        {
+          "row": 3,
+          "short": "BMI and waist circumference."
+        },
+        {
+          "row": 30,
+          "short": "South Asian, Chinese, other Asian, Middle Eastern, Black African and African-Caribbean people are at risk at a lower BMI."
+        },
+        {
+          "row": 6,
+          "short": "BMI can't tell muscle from fat."
+        },
+        {
+          "row": 7,
+          "short": "It also misses where the fat is. Fat around the organs does the metabolic harm."
+        }
+      ],
+      "more": [
+        {
+          "row": 2,
+          "short": "Overweight and obesity are when a person has more body fat than their body needs."
+        },
+        {
+          "row": 4,
+          "short": "For most adults, obesity is a BMI of 30 or more."
+        },
+        {
+          "row": 5,
+          "short": "In people from a South Asian, Chinese, other Asian, Middle Eastern, Black African or African–Caribbean background, a BMI of 27.5 or higher is obese."
+        }
+      ]
+    },
+    {
+      "h": "What else could be causing it?",
+      "section": "Presentation",
+      "pts": [
+        {
+          "row": 11,
+          "short": "Ask about an underactive thyroid, Cushing's syndrome and polyendocrine metabolic ovarian syndrome."
+        },
+        {
+          "row": 12,
+          "short": "Check the drugs: olanzapine, some antidepressants and steroids all promote weight gain."
+        },
+        {
+          "row": 8,
+          "short": "Mostly it is many things at once: biology, mood, behaviour and surroundings."
+        },
+        {
+          "row": 10,
+          "short": "A genetic leptin problem is rare. Most people with obesity have high leptin."
+        }
+      ],
+      "more": [
+        {
+          "row": 9,
+          "short": "Leptin, secreted by white fat, promotes satiety and energy expenditure. Mutations in leptin or its receptor cause overeating and severe obesity."
+        }
+      ]
+    },
+    {
+      "h": "What does it do to the body?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 17,
+          "short": "It raises the risk of type 2 diabetes, heart disease, stroke, high blood pressure, some cancers, osteoarthritis and fatty liver."
+        },
+        {
+          "row": 14,
+          "short": "Belly fat stops the diaphragm moving freely, which leads towards sleep apnoea."
+        },
+        {
+          "row": 15,
+          "short": "Obesity hypoventilation: long-term high carbon dioxide, and a higher risk of dying from right heart failure."
+        },
+        {
+          "row": 16,
+          "short": "Breathlessness, tiredness, joint and back pain, snoring and low mood."
+        },
+        {
+          "row": 18,
+          "short": "Weight stigma may affect self-esteem, so choose your words."
+        },
+        {
+          "row": 13,
+          "short": "Fat around the organs releases cytokines and fatty acids that block insulin."
+        }
+      ]
+    },
+    {
+      "h": "What do you offer?",
+      "section": "Management",
+      "pts": [
+        {
+          "row": 20,
+          "short": "Start with this: losing even a small amount can improve health."
+        },
+        {
+          "row": 19,
+          "short": "Fewer calories than the body uses, and more activity."
+        },
+        {
+          "row": 21,
+          "short": "A GP can refer for a programme, medicines or surgery."
+        },
+        {
+          "row": 23,
+          "short": "Semaglutide, tirzepatide and liraglutide cut appetite. Orlistat cuts how much fat is absorbed."
+        },
+        {
+          "row": 24,
+          "short": "Medicines usually go alongside diet and lifestyle advice, with support after they stop."
+        },
+        {
+          "row": 32,
+          "short": "Surgery may be offered at a very high BMI, or a high one with a condition that weight loss could improve."
+        }
+      ],
+      "more": [
+        {
+          "row": 22,
+          "short": "Programmes might include coaching, cognitive behavioural therapy, group support, online exercise classes and healthy eating advice."
+        },
+        {
+          "row": 27,
+          "short": "Surgery may be offered at a BMI of 40 or over, or 35 or over with conditions that weight loss could improve, such as type 2 diabetes."
+        },
+        {
+          "row": 28,
+          "short": "In obesity, weight loss surgery may be offered with a BMI of 40 or over, or a BMI of 35 or over with other conditions that weight loss could improve."
+        }
+      ]
+    },
+    {
+      "h": "What can the treatments do?",
+      "section": "Complications",
+      "pts": [
+        {
+          "row": 26,
+          "short": "Orlistat can cause fatty stools and faecal incontinence, so people often stop it."
+        },
+        {
+          "row": 31,
+          "short": "Semaglutide mostly upsets the gut. Rarely it can cause pancreatitis, gallbladder disease or kidney problems."
+        },
+        {
+          "row": 29,
+          "short": "Gastric bypass can cause dumping syndrome and vitamin deficiencies and, rarely, a leak."
+        }
+      ],
+      "more": [
+        {
+          "row": 25,
+          "short": "Semaglutide commonly causes nausea, vomiting, diarrhoea and constipation. Rare but serious events may include acute pancreatitis and gallbladder disease."
+        }
+      ],
+      "read_more": [
+        {
+          "t": "NHS: Obesity",
+          "url": "https://www.nhs.uk/conditions/obesity/"
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "BMI can't tell muscle from fat.",
+    "Obesity raises the risk of type 2 diabetes, heart disease, stroke and some cancers.",
+    "Weight loss medicines usually go alongside diet and lifestyle advice."
+  ],
+  "remember_rows": [
+    [
+      6
+    ],
+    [
+      17
+    ],
+    [
+      24
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 1
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Obesity in children and young people"
+    },
+    {
+      "t": "Weight management in pregnancy"
+    },
+    {
+      "t": "Exact prescribing rules for weight loss medicines"
+    },
+    {
+      "t": "Long-term follow-up after bariatric surgery"
+    },
+    {
+      "t": "Weight loss injections in pregnancy, and contraception"
+    },
+    {
+      "t": "How to change a drug that causes weight gain, with whoever prescribed it"
+    }
+  ],
+  "trim": true
+}
