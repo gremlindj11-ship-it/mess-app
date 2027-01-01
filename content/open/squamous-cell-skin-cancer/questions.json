@@ -1,0 +1,283 @@
+{
+ "topic": "Squamous cell skin cancer",
+ "writer": "claude",
+ "written": "2026-12-22",
+ "questions": [
+  {
+   "id": "scc-sba-diagnosis",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "What does it look like?",
+   "stem": "A 72-year-old roofer has a lesion on the rim of his ear that has enlarged over four months. It is painless but bleeds when he dries his face. There is a rough, red plaque with an ulcerated centre.",
+   "task": "What is the most likely diagnosis?",
+   "options": [
+    {
+     "t": "Invasive squamous cell carcinoma",
+     "role": "key",
+     "rows": [
+      12,
+      13
+     ]
+    },
+    {
+     "t": "Nodular basal cell carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      12
+     ],
+     "why": "This typically looks pearly or translucent with raised, rolled borders."
+    },
+    {
+     "t": "Squamous cell carcinoma in situ",
+     "role": "elsewhere",
+     "rows": [
+      11,
+      12
+     ],
+     "why": "Bowen disease is a rough patch or slightly raised plaque; central ulceration and easy bleeding point to invasion."
+    },
+    {
+     "t": "Actinic keratosis",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      12
+     ],
+     "why": "This is a small, rough, scaly lesion that is more easily felt than seen; this one is ulcerated and growing."
+    },
+    {
+     "t": "Keratoacanthoma",
+     "role": "elsewhere",
+     "rows": [
+      14,
+      12
+     ],
+     "why": "This has a large central keratin plug rather than an ulcer."
+    }
+   ],
+   "idea": "His lesion is a rough, red plaque with an ulcerated centre, has grown over four months and bleeds when he dries his face. Invasive squamous cell carcinoma is a slightly raised, rough, red papule or plaque, frequently with central ulceration, that bleeds easily even after mild trauma."
+  },
+  {
+   "id": "scc-sba-parotid",
+   "kind": "tell apart",
+   "answer_first": true,
+   "story_step": "How do you prove it?",
+   "stem": "A 69-year-old woman had an invasive squamous cell carcinoma removed from her left temple three months ago. At follow-up the scar is clean and flat. There is a firm, painless 2 cm lump beneath normal skin just in front of her left ear. The rest of her skin shows several small rough, scaly spots on the forehead.",
+   "task": "What is the most likely explanation for the lump?",
+   "options": [
+    {
+     "t": "Spread to a parotid lymph node",
+     "role": "key",
+     "rows": [
+      28,
+      16,
+      27
+     ]
+    },
+    {
+     "t": "A second primary squamous cell carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      27,
+      12
+     ],
+     "why": "Follow-up does look for a new skin cancer, but that is a rough, red papule or plaque on the skin. This lump lies beneath normal skin."
+    },
+    {
+     "t": "Basal cell carcinoma",
+     "role": "elsewhere",
+     "rows": [
+      17,
+      16
+     ],
+     "why": "This is typically a pearly papule or nodule on the skin with rolled borders, and it rarely spreads."
+    },
+    {
+     "t": "Keratoacanthoma",
+     "role": "elsewhere",
+     "rows": [
+      14
+     ],
+     "why": "This is a rough, raised papule on a red base with a central keratin plug, not a lump beneath normal skin."
+    },
+    {
+     "t": "Actinic keratosis",
+     "role": "elsewhere",
+     "rows": [
+      10
+     ],
+     "why": "The rough, scaly spots on her forehead fit this. It is a small surface lesion that is more easily felt than seen, not a 2 cm lump under the skin."
+    }
+   ],
+   "idea": "Her lump is under normal skin in front of the ear, on the same side as a squamous cell carcinoma of the temple. This cancer sometimes spreads, and regional lymph nodes, particularly the cervical and parotid nodes, are the most frequent sites. Follow-up is there to detect exactly this."
+  },
+  {
+   "id": "scc-sba-margin",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How do you treat it?",
+   "stem": "A 66-year-old man had a squamous cell carcinoma removed from his lip. Histology reports a poorly differentiated tumour that extends to the deep margin. There are no palpable lymph nodes. He is fit and well.",
+   "task": "What is the most appropriate next step?",
+   "options": [
+    {
+     "t": "Re-excision of the site",
+     "role": "key",
+     "rows": [
+      24,
+      22
+     ]
+    },
+    {
+     "t": "Post-operative radiotherapy",
+     "role": "elsewhere",
+     "rows": [
+      24
+     ],
+     "why": "This is recommended when re-excision is not possible."
+    },
+    {
+     "t": "Topical fluorouracil cream",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "This can treat Bowen disease, which is in situ; his tumour is invasive."
+    },
+    {
+     "t": "Clinical follow-up alone",
+     "role": "do not",
+     "rows": [
+      27,
+      24
+     ],
+     "why": "Follow-up looks for recurrence, but tumour at the margin needs treatment first."
+    },
+    {
+     "t": "Imaging of the lymph nodes",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      24
+     ],
+     "why": "This can treat Bowen disease, which is in situ; his tumour is invasive."
+    }
+   ],
+   "idea": "His tumour is on the lip and poorly differentiated, which makes it high risk, and it reaches the deep margin. For high-risk tumours with positive margins, re-excision is recommended whenever possible; radiotherapy is for when it is not."
+  },
+  {
+   "id": "scc-sba-transplant",
+   "kind": "safety",
+   "answer_first": true,
+   "story_step": "How do you prove it?",
+   "stem": "A 58-year-old man who takes tacrolimus and mycophenolate after a kidney transplant has a crusted, ulcerated lump on the back of his hand. It has doubled in size in two months and bleeds when knocked. He assumes it is a stubborn wart.",
+   "task": "What is the most appropriate management?",
+   "options": [
+    {
+     "t": "Urgent referral for biopsy",
+     "role": "key",
+     "rows": [
+      18,
+      19,
+      6
+     ]
+    },
+    {
+     "t": "Review after a course of wart treatment",
+     "role": "do not",
+     "rows": [
+      6,
+      19
+     ],
+     "why": "His medicines raise his risk of squamous cell carcinoma, and the lesion needs histology."
+    },
+    {
+     "t": "Topical fluorouracil for Bowen disease",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      12,
+      19
+     ],
+     "why": "This can treat in situ disease; an ulcerated, bleeding lump suggests invasion and needs histology first."
+    },
+    {
+     "t": "Topical imiquimod for actinic keratosis",
+     "role": "elsewhere",
+     "rows": [
+      10,
+      12,
+      19
+     ],
+     "why": "Actinic keratosis is small, rough and scaly; this lump is ulcerated and growing."
+    },
+    {
+     "t": "Primary radiotherapy to the hand",
+     "role": "elsewhere",
+     "rows": [
+      25,
+      19
+     ],
+     "why": "This may be considered in patients who cannot have surgery, once the diagnosis is made."
+    }
+   ],
+   "idea": "He takes immunosuppressants after a transplant, and his lump is ulcerated, bleeds when knocked and has doubled in two months. Immunosuppressive therapy raises the risk of squamous cell carcinoma, a GP may refer urgently when symptoms could be cancer, and the diagnosis is made definitively by histology."
+  },
+  {
+   "id": "scc-sba-frail",
+   "kind": "next step",
+   "answer_first": true,
+   "story_step": "How do you treat it?",
+   "stem": "A 91-year-old woman with severe heart failure and dementia has a biopsy-proven invasive squamous cell carcinoma of the scalp that bleeds daily. There are no palpable lymph nodes. The surgical and anaesthetic teams judge that she is not eligible for an operation.",
+   "task": "Which primary treatment should be considered?",
+   "options": [
+    {
+     "t": "Radiotherapy",
+     "role": "key",
+     "rows": [
+      25
+     ]
+    },
+    {
+     "t": "Wide local excision",
+     "role": "elsewhere",
+     "rows": [
+      22,
+      23,
+      25
+     ],
+     "why": "This is first line for resectable disease, but she is not eligible for surgery."
+    },
+    {
+     "t": "Topical fluorouracil",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "This can treat Bowen disease, which has not invaded."
+    },
+    {
+     "t": "Topical imiquimod",
+     "role": "elsewhere",
+     "rows": [
+      26,
+      25
+     ],
+     "why": "This can treat Bowen disease, which has not invaded."
+    },
+    {
+     "t": "Lymph node imaging",
+     "role": "elsewhere",
+     "rows": [
+      21,
+      25
+     ],
+     "why": "This may be considered for staging; it does not treat the tumour."
+    }
+   ],
+   "idea": "She is frail, with severe heart failure and dementia, and the teams judge her not eligible for surgery. Radiotherapy may be considered as primary treatment for cutaneous squamous cell carcinoma in patients like her."
+  }
+ ]
+}
