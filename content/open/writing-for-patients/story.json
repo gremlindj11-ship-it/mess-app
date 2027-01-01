@@ -1,0 +1,125 @@
+{
+  "topic": "Writing for patients",
+  "shape": "mechanism",
+  "writer": "claude",
+  "from": "open-access articles",
+  "covers": "It covers what readability is, how it is measured, and what goes wrong in medicine leaflets.",
+  "not_covered": "The gaps list what no open source covered.",
+  "trim": true,
+  "idea": "Patients use written information to make real decisions about their medicine. Both the words and the look of the page decide how much gets through.",
+  "idea_rows": [
+    3,
+    4,
+    8
+  ],
+  "predict": {
+    "q": "Your leaflet gets a good score on a readability formula. Is it easy to read?",
+    "opts": [
+      "Yes, the formula covers everything",
+      "Not necessarily",
+      "Yes, as long as the words are short"
+    ],
+    "a": 1,
+    "step": 1,
+    "why": "Readability formulas ignore sentence structure, how the text is organised, and what the reader already knows.",
+    "rows": [
+      6
+    ]
+  },
+  "explain": {
+    "q": "Why can a leaflet with a good readability score still be hard to follow?",
+    "check": [
+      "Formulas ignore sentence structure, how the text is organised and what the reader already knows",
+      "Font size, highlighting, colours and graphics matter too"
+    ],
+    "rows": [
+      3,
+      6
+    ]
+  },
+  "steps": [
+    {
+      "h": "Why it matters",
+      "pts": [
+        {
+          "row": 8,
+          "short": "Patients use written medicine information to learn about their medicine, decide whether to take it, reassure themselves and follow their treatment."
+        },
+        {
+          "row": 2,
+          "short": "Readability predicts how easily a reader can give meaning to words and phrases."
+        }
+      ]
+    },
+    {
+      "h": "What a formula can miss",
+      "bridge": "Ease of reading can be given a score, but look at what goes into it.",
+      "pts": [
+        {
+          "row": 5,
+          "short": "Formulas that measure readability include SMOG (Simple Measure of Gobbledygook) and the Flesch-Kincaid grade level."
+        },
+        {
+          "row": 6,
+          "short": "Readability formulas ignore sentence structure, how the text is organised, and what the reader already knows."
+        },
+        {
+          "row": 9,
+          "short": "Commonly used readability formulas do not give accurate results in some languages, such as Arabic."
+        }
+      ]
+    },
+    {
+      "h": "What to look at yourself",
+      "bridge": "What the formula leaves out is left to you.",
+      "pts": [
+        {
+          "row": 4,
+          "short": "The language side of readability includes how long words are and how familiar they are to readers with a given level of education."
+        },
+        {
+          "row": 3,
+          "short": "The visual side of readability involves font size, highlighting, colours and graphics."
+        },
+        {
+          "row": 7,
+          "short": "Common problems in medicine leaflets: complex text, low readability, small font, long sentences and few illustrations."
+        }
+      ]
+    }
+  ],
+  "remember": [
+    "Look at words and layout, not only the score.",
+    "Avoid small font and long sentences.",
+    "A readability formula doesn't know what the reader already knows."
+  ],
+  "remember_rows": [
+    [
+      3,
+      4
+    ],
+    [
+      7
+    ],
+    [
+      6
+    ]
+  ],
+  "moves": [
+    {
+      "move": "cause first",
+      "step": 2
+    }
+  ],
+  "gaps": [
+    {
+      "t": "Which reading age to aim for in the UK"
+    },
+    {
+      "t": "Testing a leaflet with patients"
+    },
+    {
+      "t": "Translated and easy-read versions"
+    }
+  ]
+}
